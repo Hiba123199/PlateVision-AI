@@ -1,0 +1,138 @@
+# PlateVision AI - Global Configuration
+# All paths are relative to the project root directory.
+
+project:
+  name: "PlateVision AI"
+  seed: 42
+
+paths:
+  raw_dir: "data/raw"
+  raw_images_dir: "data/raw/images"
+  raw_annotations_dir: "data/raw/annotations"
+  processed_dir: "data/processed"
+  yolo_dir: "data/yolo"
+  plates_dir: "data/plates"
+  characters_dir: "data/characters"
+  models_dir: "models"
+  results_dir: "results"
+  figures_dir: "results/figures"
+  reports_dir: "results/reports"
+
+dataset:
+  kaggle_slug: "andrewmvd/car-plate-detection"
+  split_ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  classes:
+    0: "licence"
+  image_extensions:
+    - ".png"
+    - ".jpg"
+    - ".jpeg"
+    - ".bmp"
+    - ".webp"
+
+preprocessing:
+  target_size: [320, 320]  # [width, height]
+  letterbox_color: [114, 114, 114]
+  morphology:
+    apply_opening: false
+    apply_closing: false
+    kernel_size: [3, 3]
+    kernel_shape: "rect"  # rect, ellipse, cross
+    iterations: 1
+
+yolo:
+  data_yaml: "data/yolo/data.yaml"
+  model_variant: "yolov8n.pt"
+  pretrained_dir: "models/pretrained"
+  runs_dir: "results/yolo_runs"
+  best_model_path: "models/best.pt"
+  imgsz: 320
+  device: "cpu"
+  epochs: 50
+  smoke_test_epochs: 3
+  batch: 8
+  patience: 10
+  workers: 0
+  cache: "ram"
+  lr0: 0.01
+  close_mosaic: 10
+  cpu_threads: 4
+  conf_threshold: 0.28
+  iou_threshold: 0.45
+
+plate_extraction:
+  predicted_dir: "data/plates/predicted"
+  ground_truth_dir: "data/plates/ground_truth"
+  padding_px: 0
+  min_crop_size: 4
+
+segmentation:
+  source_plates: "ground_truth"  # ground_truth (clean training set) or predicted
+  min_plate_width: 28
+  min_plate_height: 12
+  normalized_plate_height: 96
+  apply_clahe: true
+  clahe_clip_limit: 2.5
+  clahe_tile_grid: [8, 4]
+  denoise_method: "gaussian"  # gaussian, median, bilateral
+  denoise_kernel: 3
+  adaptive_block_size: 19
+  adaptive_c: 5
+  adaptive_fine_block_size: 15
+  adaptive_fine_c: 8
+  enable_fallback: true
+  morph_open_kernel: [2, 2]
+  morph_close_kernel: [2, 2]
+  char_filters:
+    min_height_ratio: 0.22
+    max_height_ratio: 0.92
+    min_aspect_ratio: 0.12
+    max_aspect_ratio: 1.15
+    min_width_px: 4
+    min_height_px: 14
+    min_fill_ratio: 0.12
+    max_fill_ratio: 0.95
+    max_width_ratio: 0.35
+    border_margin_px: 2
+    row_cluster_factor: 0.45
+  char_target_size: [32, 32]
+  char_pad_color: 255  # white background, dark character ink
+
+character_labeling:
+  easyocr_model_dir: "models/easyocr"
+  allowlist: "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+  accept_conf_threshold: 0.55
+  ambiguous_conf_threshold: 0.75
+  ambiguous_chars: ["0", "O", "1", "I", "2", "Z", "5", "S", "8", "B", "6", "G"]
+  min_chars_per_plate: 2
+  max_chars_per_plate: 12
+  review_queue_dir: "data/characters/review_queue"
+  manual_validation_csv: "data/characters/manual_validation.csv"
+
+hog:
+  image_size: [32, 32]
+  orientations: 9
+  pixels_per_cell: [8, 8]
+  cells_per_block: [2, 2]
+  block_norm: "L2-Hys"
+  transform_sqrt: true
+  augment_train: true
+  min_train_samples_per_class: 8
+  features_output_npz: "data/characters/hog_features.npz"
+
+knn:
+  model_output_path: "models/knn_character_classifier.joblib"
+  n_neighbors_grid: [1, 3, 5, 7, 9, 11, 15, 21]
+  metrics_grid: ["euclidean", "manhattan", "cosine"]
+  weights_grid: ["uniform", "distance"]
+  use_scaler_grid: [false, true]
+  n_jobs: 1
+
+evaluation:
+  output_dir: "results/evaluation"
+  test_references_csv: "data/plates/ground_truth/test_plate_references.csv"
+  iou_match_threshold: 0.50
+  small_plate_max_height_px: 25

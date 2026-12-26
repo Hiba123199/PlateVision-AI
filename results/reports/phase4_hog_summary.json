@@ -1,0 +1,349 @@
+{
+  "status": "PASSED",
+  "features_npz_path": "data/characters/hog_features.npz",
+  "npz_file_size_kb": 1091.66,
+  "hog_parameters": {
+    "image_size": [
+      32,
+      32
+    ],
+    "orientations": 9,
+    "pixels_per_cell": [
+      8,
+      8
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys",
+    "transform_sqrt": true
+  },
+  "feature_dimension": 324,
+  "num_classes_present": 33,
+  "classes_present": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y"
+  ],
+  "label_to_idx": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "A": 10,
+    "B": 11,
+    "C": 12,
+    "D": 13,
+    "E": 14,
+    "F": 15,
+    "G": 16,
+    "H": 17,
+    "I": 18,
+    "J": 19,
+    "K": 20,
+    "L": 21,
+    "M": 22,
+    "N": 23,
+    "P": 24,
+    "R": 25,
+    "S": 26,
+    "T": 27,
+    "U": 28,
+    "V": 29,
+    "W": 30,
+    "X": 31,
+    "Y": 32
+  },
+  "splits": {
+    "train": {
+      "X_shape": [
+        1072,
+        324
+      ],
+      "y_shape": [
+        1072
+      ],
+      "dtype": "float32",
+      "unique_classes": 33,
+      "mean_l2_norm": 3.0,
+      "std_l2_norm": 0.0
+    },
+    "val": {
+      "X_shape": [
+        176,
+        324
+      ],
+      "y_shape": [
+        176
+      ],
+      "dtype": "float32",
+      "unique_classes": 25,
+      "mean_l2_norm": 2.9971,
+      "std_l2_norm": 0.0222
+    },
+    "test": {
+      "X_shape": [
+        235,
+        324
+      ],
+      "y_shape": [
+        235
+      ],
+      "dtype": "float32",
+      "unique_classes": 27,
+      "mean_l2_norm": 3.0,
+      "std_l2_norm": 0.0
+    }
+  },
+  "total_samples": 1483,
+  "train_augmentation": {
+    "enabled": true,
+    "min_train_samples_per_class": 8,
+    "augmented_samples_added_total": 27,
+    "augmented_samples_by_class": {
+      "G": 2,
+      "I": 6,
+      "S": 6,
+      "U": 7,
+      "W": 5,
+      "Y": 1
+    }
+  },
+  "quality_issues_count": 0,
+  "quality_issues": [],
+  "class_balance": {
+    "train_min_count": 8,
+    "train_median_count": 22.0,
+    "train_max_count": 145,
+    "train_imbalance_ratio": 18.12,
+    "rare_train_classes_lt_5": [],
+    "unseen_in_train_but_in_eval": [],
+    "classes_missing_in_val": [
+      "D",
+      "G",
+      "I",
+      "J",
+      "S",
+      "T",
+      "U",
+      "W"
+    ],
+    "classes_missing_in_test": [
+      "I",
+      "L",
+      "S",
+      "T",
+      "W",
+      "Y"
+    ]
+  },
+  "exact_char_hash_overlap": {
+    "train_vs_val_exact_char_hashes": 0,
+    "train_vs_test_exact_char_hashes": 0,
+    "val_vs_test_exact_char_hashes": 0
+  },
+  "counts_per_class": {
+    "0": {
+      "train": 59,
+      "val": 13,
+      "test": 16
+    },
+    "1": {
+      "train": 145,
+      "val": 36,
+      "test": 26
+    },
+    "2": {
+      "train": 96,
+      "val": 16,
+      "test": 12
+    },
+    "3": {
+      "train": 49,
+      "val": 2,
+      "test": 7
+    },
+    "4": {
+      "train": 46,
+      "val": 7,
+      "test": 21
+    },
+    "5": {
+      "train": 62,
+      "val": 12,
+      "test": 18
+    },
+    "6": {
+      "train": 70,
+      "val": 11,
+      "test": 14
+    },
+    "7": {
+      "train": 34,
+      "val": 4,
+      "test": 3
+    },
+    "8": {
+      "train": 40,
+      "val": 8,
+      "test": 7
+    },
+    "9": {
+      "train": 17,
+      "val": 8,
+      "test": 12
+    },
+    "A": {
+      "train": 36,
+      "val": 3,
+      "test": 10
+    },
+    "B": {
+      "train": 43,
+      "val": 1,
+      "test": 8
+    },
+    "C": {
+      "train": 22,
+      "val": 5,
+      "test": 2
+    },
+    "D": {
+      "train": 38,
+      "val": 0,
+      "test": 4
+    },
+    "E": {
+      "train": 36,
+      "val": 5,
+      "test": 15
+    },
+    "F": {
+      "train": 9,
+      "val": 6,
+      "test": 4
+    },
+    "G": {
+      "train": 8,
+      "val": 0,
+      "test": 1
+    },
+    "H": {
+      "train": 32,
+      "val": 2,
+      "test": 12
+    },
+    "I": {
+      "train": 8,
+      "val": 0,
+      "test": 0
+    },
+    "J": {
+      "train": 14,
+      "val": 0,
+      "test": 2
+    },
+    "K": {
+      "train": 17,
+      "val": 3,
+      "test": 8
+    },
+    "L": {
+      "train": 21,
+      "val": 8,
+      "test": 0
+    },
+    "M": {
+      "train": 24,
+      "val": 2,
+      "test": 7
+    },
+    "N": {
+      "train": 18,
+      "val": 7,
+      "test": 3
+    },
+    "P": {
+      "train": 19,
+      "val": 5,
+      "test": 8
+    },
+    "R": {
+      "train": 35,
+      "val": 6,
+      "test": 10
+    },
+    "S": {
+      "train": 8,
+      "val": 0,
+      "test": 0
+    },
+    "T": {
+      "train": 14,
+      "val": 0,
+      "test": 0
+    },
+    "U": {
+      "train": 8,
+      "val": 0,
+      "test": 3
+    },
+    "V": {
+      "train": 16,
+      "val": 2,
+      "test": 1
+    },
+    "W": {
+      "train": 8,
+      "val": 0,
+      "test": 0
+    },
+    "X": {
+      "train": 12,
+      "val": 2,
+      "test": 1
+    },
+    "Y": {
+      "train": 8,
+      "val": 2,
+      "test": 0
+    }
+  }
+}

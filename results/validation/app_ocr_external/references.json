@@ -1,0 +1,55 @@
+[
+  {
+    "file": "clio-bordeaux.jpg",
+    "vehicle": "Renault Clio à Bordeaux",
+    "target_box_normalized": [0.54, 0.53, 0.73, 0.60],
+    "reference": "FF554MG",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio,_Bordeaux.jpg",
+    "author": "Jack Soley",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image": "Original de Wikimedia Commons"
+  },
+  {
+    "file": "transit-nl.jpg",
+    "vehicle": "Ford Transit à Veenendaal",
+    "target_box_normalized": [0.21, 0.76, 0.33, 0.85],
+    "reference": "92RKH3",
+    "source": "https://commons.wikimedia.org/wiki/File:1978_Ford_Transit_(26511474304).jpg",
+    "author": "Niels de Wit",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "image": "Version 1280 px de Wikimedia Commons"
+  },
+  {
+    "file": "clio-fr.jpg",
+    "vehicle": "Renault Clio IV RS de présentation",
+    "target_box_normalized": [0.82, 0.56, 0.94, 0.73],
+    "reference": null,
+    "negative_case": "Inscription Renault Sport à la place de la plaque",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_IV_RS_rear_2013-06-15.jpg",
+    "author": "Navigator84",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "image": "Original de Wikimedia Commons"
+  },
+  {
+    "file": "clio-tce.jpg",
+    "vehicle": "Renault Clio Dynamique TCe",
+    "target_box_normalized": [0.077, 0.59, 0.207, 0.73],
+    "reference": null,
+    "negative_case": "Plaque masquée en jaune",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Renault_Clio_Dynamique_S_NAV_TCE_900cc_Rear.jpg",
+    "author": "Vauxford",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image": "Original de Wikimedia Commons"
+  },
+  {
+    "file": "clio-uk.jpg",
+    "vehicle": "Renault Clio Iconic à Leamington Spa",
+    "target_box_normalized": [0.13, 0.54, 0.23, 0.65],
+    "reference": null,
+    "negative_case": "Emplacement de la plaque vide",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_Rear.jpg",
+    "author": "Vauxford",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image": "Original de Wikimedia Commons"
+  }
+]

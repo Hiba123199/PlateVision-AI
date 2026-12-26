@@ -1,0 +1,2234 @@
+{
+  "phase2_detection": {
+    "weights_path": "models/best.pt",
+    "imgsz": 320,
+    "device": "cpu",
+    "ultralytics_eval": {
+      "val": {
+        "precision": 0.8939,
+        "recall": 0.8799,
+        "f1_score": 0.8868,
+        "mAP50": 0.9287,
+        "mAP50_95": 0.5231,
+        "ultralytics_speed_ms_per_img": {
+          "preprocess": 0.86,
+          "inference": 36.21,
+          "loss": 0.0,
+          "postprocess": 1.13
+        }
+      },
+      "test": {
+        "precision": 0.9399,
+        "recall": 0.7534,
+        "f1_score": 0.8364,
+        "mAP50": 0.8615,
+        "mAP50_95": 0.4882,
+        "ultralytics_speed_ms_per_img": {
+          "preprocess": 0.66,
+          "inference": 43.4,
+          "loss": 0.0,
+          "postprocess": 0.62
+        }
+      }
+    },
+    "end_to_end_test_eval": {
+      "split": "test",
+      "num_images": 65,
+      "conf_threshold": 0.25,
+      "iou_match_threshold": 0.5,
+      "total_ground_truth_plates": 73,
+      "total_predicted_plates": 76,
+      "confusion_counts": {
+        "TP": 61,
+        "FP": 15,
+        "FN": 12
+      },
+      "precision": 0.8026,
+      "recall": 0.8356,
+      "f1_score": 0.8188,
+      "inference_latency_ms": {
+        "mean": 54.3,
+        "median": 49.97,
+        "p95": 77.8,
+        "min": 41.37,
+        "max": 114.91
+      },
+      "fps_cpu": 18.42
+    },
+    "figures": {
+      "learning_curves": "results\\figures\\yolov8_learning_curves.png",
+      "confusion_matrix": "results\\figures\\yolov8_confusion_matrix.png"
+    }
+  },
+  "phase5_knn": {
+    "model_path": "models/knn_character_classifier.joblib",
+    "model_file_size_kb": 870.98,
+    "best_params": {
+      "n_neighbors": 3,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": true
+    },
+    "hyperparameter_search": {
+      "total_trials": 96,
+      "search_time_sec": 6.236,
+      "top_10_trials": [
+        {
+          "n_neighbors": 3,
+          "metric": "manhattan",
+          "weights": "distance",
+          "use_scaler": true,
+          "val_accuracy": 0.8807,
+          "val_f1_macro": 0.793,
+          "val_f1_weighted": 0.8795,
+          "fit_time_ms": 10.87,
+          "val_infer_time_ms": 38.28
+        },
+        {
+          "n_neighbors": 1,
+          "metric": "manhattan",
+          "weights": "uniform",
+          "use_scaler": true,
+          "val_accuracy": 0.8693,
+          "val_f1_macro": 0.7322,
+          "val_f1_weighted": 0.8625,
+          "fit_time_ms": 10.41,
+          "val_infer_time_ms": 171.92
+        },
+        {
+          "n_neighbors": 1,
+          "metric": "manhattan",
+          "weights": "distance",
+          "use_scaler": true,
+          "val_accuracy": 0.8693,
+          "val_f1_macro": 0.7322,
+          "val_f1_weighted": 0.8625,
+          "fit_time_ms": 10.05,
+          "val_infer_time_ms": 40.75
+        },
+        {
+          "n_neighbors": 3,
+          "metric": "manhattan",
+          "weights": "distance",
+          "use_scaler": false,
+          "val_accuracy": 0.8636,
+          "val_f1_macro": 0.7614,
+          "val_f1_weighted": 0.8684,
+          "fit_time_ms": 1.81,
+          "val_infer_time_ms": 40.03
+        },
+        {
+          "n_neighbors": 3,
+          "metric": "cosine",
+          "weights": "distance",
+          "use_scaler": true,
+          "val_accuracy": 0.8523,
+          "val_f1_macro": 0.753,
+          "val_f1_weighted": 0.8477,
+          "fit_time_ms": 16.38,
+          "val_infer_time_ms": 18.41
+        },
+        {
+          "n_neighbors": 3,
+          "metric": "cosine",
+          "weights": "uniform",
+          "use_scaler": true,
+          "val_accuracy": 0.8523,
+          "val_f1_macro": 0.7381,
+          "val_f1_weighted": 0.844,
+          "fit_time_ms": 13.79,
+          "val_infer_time_ms": 15.57
+        },
+        {
+          "n_neighbors": 1,
+          "metric": "manhattan",
+          "weights": "uniform",
+          "use_scaler": false,
+          "val_accuracy": 0.8523,
+          "val_f1_macro": 0.7261,
+          "val_f1_weighted": 0.8477,
+          "fit_time_ms": 1.44,
+          "val_infer_time_ms": 150.56
+        },
+        {
+          "n_neighbors": 1,
+          "metric": "manhattan",
+          "weights": "distance",
+          "use_scaler": false,
+          "val_accuracy": 0.8523,
+          "val_f1_macro": 0.7261,
+          "val_f1_weighted": 0.8477,
+          "fit_time_ms": 1.88,
+          "val_infer_time_ms": 43.09
+        },
+        {
+          "n_neighbors": 3,
+          "metric": "euclidean",
+          "weights": "uniform",
+          "use_scaler": true,
+          "val_accuracy": 0.8523,
+          "val_f1_macro": 0.7211,
+          "val_f1_weighted": 0.8441,
+          "fit_time_ms": 10.63,
+          "val_infer_time_ms": 7.56
+        },
+        {
+          "n_neighbors": 3,
+          "metric": "euclidean",
+          "weights": "distance",
+          "use_scaler": true,
+          "val_accuracy": 0.8523,
+          "val_f1_macro": 0.7036,
+          "val_f1_weighted": 0.8515,
+          "fit_time_ms": 12.62,
+          "val_infer_time_ms": 9.02
+        }
+      ]
+    },
+    "validation_metrics": {
+      "num_samples": 176,
+      "accuracy": 0.8807,
+      "precision_macro": 0.8572,
+      "precision_weighted": 0.9016,
+      "recall_macro": 0.7696,
+      "recall_weighted": 0.8807,
+      "f1_macro": 0.793,
+      "f1_weighted": 0.8795
+    },
+    "test_metrics": {
+      "num_samples": 235,
+      "accuracy": 0.7702,
+      "precision_macro": 0.7043,
+      "precision_weighted": 0.8248,
+      "recall_macro": 0.627,
+      "recall_weighted": 0.7702,
+      "f1_macro": 0.6313,
+      "f1_weighted": 0.7741
+    },
+    "cpu_inference_latency": {
+      "batch_total_ms": 70.0,
+      "batch_ms_per_char": 0.2979,
+      "single_char_mean_ms": 2.0371,
+      "single_char_median_ms": 1.9056,
+      "single_char_p95_ms": 2.902,
+      "single_chars_per_sec": 490.9,
+      "est_7char_plate_ms": 14.26
+    },
+    "test_confusion_analysis": {
+      "total_errors": 54,
+      "total_samples": 235,
+      "top_confused_pairs": [
+        {
+          "true_char": "0",
+          "predicted_char": "D",
+          "count": 4,
+          "example_paths": [
+            "data/characters/test/0/Cars129_gt_0_c05_88.png",
+            "data/characters/test/0/Cars216_gt_0_c00_100.png",
+            "data/characters/test/0/Cars216_gt_0_c05_100.png"
+          ]
+        },
+        {
+          "true_char": "8",
+          "predicted_char": "B",
+          "count": 4,
+          "example_paths": [
+            "data/characters/test/8/Cars111_gt_0_c09_97.png",
+            "data/characters/test/8/Cars259_gt_0_c09_99.png",
+            "data/characters/test/8/Cars4_gt_0_c03_96.png"
+          ]
+        },
+        {
+          "true_char": "R",
+          "predicted_char": "8",
+          "count": 4,
+          "example_paths": [
+            "data/characters/test/R/Cars130_gt_0_c01_100.png",
+            "data/characters/test/R/Cars245_gt_0_c05_100.png",
+            "data/characters/test/R/Cars285_gt_0_c05_100.png"
+          ]
+        },
+        {
+          "true_char": "M",
+          "predicted_char": "1",
+          "count": 3,
+          "example_paths": [
+            "data/characters/test/M/Cars113_gt_0_c01_74.png",
+            "data/characters/test/M/Cars180_gt_0_c00_82.png",
+            "data/characters/test/M/Cars361_gt_0_c01_97.png"
+          ]
+        },
+        {
+          "true_char": "3",
+          "predicted_char": "8",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/3/Cars212_gt_0_c06_100.png",
+            "data/characters/test/3/Cars212_gt_0_c08_100.png"
+          ]
+        },
+        {
+          "true_char": "3",
+          "predicted_char": "B",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/3/Cars384_gt_0_c04_96.png",
+            "data/characters/test/3/Cars388_gt_0_c04_91.png"
+          ]
+        },
+        {
+          "true_char": "4",
+          "predicted_char": "A",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/4/Cars244_gt_0_c02_70.png",
+            "data/characters/test/4/Cars76_gt_0_c09_89.png"
+          ]
+        },
+        {
+          "true_char": "6",
+          "predicted_char": "1",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/6/Cars13_gt_0_c05_100.png",
+            "data/characters/test/6/Cars68_gt_0_c05_99.png"
+          ]
+        },
+        {
+          "true_char": "6",
+          "predicted_char": "8",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/6/Cars245_gt_0_c03_99.png",
+            "data/characters/test/6/Cars285_gt_0_c03_100.png"
+          ]
+        },
+        {
+          "true_char": "9",
+          "predicted_char": "3",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/9/Cars111_gt_0_c08_100.png",
+            "data/characters/test/9/Cars259_gt_0_c08_100.png"
+          ]
+        },
+        {
+          "true_char": "9",
+          "predicted_char": "8",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/9/Cars245_gt_0_c06_100.png",
+            "data/characters/test/9/Cars270_gt_0_c05_87.png"
+          ]
+        },
+        {
+          "true_char": "E",
+          "predicted_char": "B",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/E/Cars216_gt_0_c02_68.png",
+            "data/characters/test/E/Cars76_gt_0_c08_99.png"
+          ]
+        },
+        {
+          "true_char": "U",
+          "predicted_char": "0",
+          "count": 2,
+          "example_paths": [
+            "data/characters/test/U/Cars234_gt_0_c02_90.png",
+            "data/characters/test/U/Cars328_gt_0_c02_91.png"
+          ]
+        },
+        {
+          "true_char": "0",
+          "predicted_char": "1",
+          "count": 1,
+          "example_paths": [
+            "data/characters/test/0/Cars129_gt_0_c00_98.png"
+          ]
+        },
+        {
+          "true_char": "1",
+          "predicted_char": "D",
+          "count": 1,
+          "example_paths": [
+            "data/characters/test/1/Cars266_gt_2_c07_95.png"
+          ]
+        }
+      ],
+      "lookalike_pairs_analysis": {
+        "O/0": {
+          "O_count_in_split": 0,
+          "0_count_in_split": 16,
+          "O_predicted_as_0": 0,
+          "0_predicted_as_O": 0,
+          "total_mutual_confusions": 0,
+          "both_classes_present_in_split": false
+        },
+        "B/8": {
+          "B_count_in_split": 8,
+          "8_count_in_split": 7,
+          "B_predicted_as_8": 0,
+          "8_predicted_as_B": 4,
+          "total_mutual_confusions": 4,
+          "both_classes_present_in_split": true
+        },
+        "I/1": {
+          "I_count_in_split": 0,
+          "1_count_in_split": 26,
+          "I_predicted_as_1": 0,
+          "1_predicted_as_I": 0,
+          "total_mutual_confusions": 0,
+          "both_classes_present_in_split": false
+        }
+      }
+    },
+    "val_confusion_analysis": {
+      "total_errors": 21,
+      "total_samples": 176,
+      "top_confused_pairs": [
+        {
+          "true_char": "7",
+          "predicted_char": "1",
+          "count": 3,
+          "example_paths": [
+            "data/characters/val/7/Cars159_gt_0_c03_95.png",
+            "data/characters/val/7/Cars287_gt_0_c02_97.png",
+            "data/characters/val/7/Cars34_gt_0_c03_99.png"
+          ]
+        },
+        {
+          "true_char": "C",
+          "predicted_char": "0",
+          "count": 3,
+          "example_paths": [
+            "data/characters/val/C/Cars287_gt_0_c03_57.png",
+            "data/characters/val/C/Cars426_gt_0_c01_64.png",
+            "data/characters/val/C/Cars72_gt_0_c03_59.png"
+          ]
+        },
+        {
+          "true_char": "0",
+          "predicted_char": "B",
+          "count": 2,
+          "example_paths": [
+            "data/characters/val/0/Cars382_gt_0_c00_87.png",
+            "data/characters/val/0/Cars426_gt_0_c00_92.png"
+          ]
+        },
+        {
+          "true_char": "1",
+          "predicted_char": "D",
+          "count": 2,
+          "example_paths": [
+            "data/characters/val/1/Cars397_gt_0_c02_91.png",
+            "data/characters/val/1/Cars55_gt_0_c02_94.png"
+          ]
+        },
+        {
+          "true_char": "F",
+          "predicted_char": "E",
+          "count": 2,
+          "example_paths": [
+            "data/characters/val/F/Cars19_gt_0_c01_72.png",
+            "data/characters/val/F/Cars217_gt_0_c01_100.png"
+          ]
+        },
+        {
+          "true_char": "0",
+          "predicted_char": "7",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/0/Cars264_gt_0_c07_92.png"
+          ]
+        },
+        {
+          "true_char": "1",
+          "predicted_char": "2",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/1/Cars43_gt_0_c01_76.png"
+          ]
+        },
+        {
+          "true_char": "3",
+          "predicted_char": "5",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/3/Cars17_gt_0_c05_98.png"
+          ]
+        },
+        {
+          "true_char": "9",
+          "predicted_char": "0",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/9/Cars66_gt_0_c00_94.png"
+          ]
+        },
+        {
+          "true_char": "B",
+          "predicted_char": "8",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/B/Cars185_gt_0_c02_100.png"
+          ]
+        },
+        {
+          "true_char": "E",
+          "predicted_char": "1",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/E/Cars348_gt_0_c00_76.png"
+          ]
+        },
+        {
+          "true_char": "F",
+          "predicted_char": "P",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/F/Cars37_gt_0_c00_100.png"
+          ]
+        },
+        {
+          "true_char": "H",
+          "predicted_char": "1",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/H/Cars304_gt_0_c04_75.png"
+          ]
+        },
+        {
+          "true_char": "V",
+          "predicted_char": "0",
+          "count": 1,
+          "example_paths": [
+            "data/characters/val/V/Cars77_gt_0_c04_96.png"
+          ]
+        }
+      ],
+      "lookalike_pairs_analysis": {
+        "O/0": {
+          "O_count_in_split": 0,
+          "0_count_in_split": 13,
+          "O_predicted_as_0": 0,
+          "0_predicted_as_O": 0,
+          "total_mutual_confusions": 0,
+          "both_classes_present_in_split": false
+        },
+        "B/8": {
+          "B_count_in_split": 1,
+          "8_count_in_split": 8,
+          "B_predicted_as_8": 1,
+          "8_predicted_as_B": 0,
+          "total_mutual_confusions": 1,
+          "both_classes_present_in_split": true
+        },
+        "I/1": {
+          "I_count_in_split": 0,
+          "1_count_in_split": 36,
+          "I_predicted_as_1": 0,
+          "1_predicted_as_I": 0,
+          "total_mutual_confusions": 0,
+          "both_classes_present_in_split": false
+        }
+      }
+    },
+    "per_class_test_report": {
+      "0": {
+        "precision": 0.7333333333333333,
+        "recall": 0.6875,
+        "f1-score": 0.7096774193548387,
+        "support": 16.0
+      },
+      "1": {
+        "precision": 0.7272727272727273,
+        "recall": 0.9230769230769231,
+        "f1-score": 0.8135593220338984,
+        "support": 26.0
+      },
+      "2": {
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1-score": 0.8181818181818182,
+        "support": 12.0
+      },
+      "3": {
+        "precision": 0.6,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.5,
+        "support": 7.0
+      },
+      "4": {
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.95,
+        "support": 21.0
+      },
+      "5": {
+        "precision": 1.0,
+        "recall": 0.9444444444444444,
+        "f1-score": 0.9714285714285714,
+        "support": 18.0
+      },
+      "6": {
+        "precision": 0.9,
+        "recall": 0.6428571428571429,
+        "f1-score": 0.75,
+        "support": 14.0
+      },
+      "7": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "8": {
+        "precision": 0.2,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.2727272727272727,
+        "support": 7.0
+      },
+      "9": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 12.0
+      },
+      "A": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "B": {
+        "precision": 0.47058823529411764,
+        "recall": 1.0,
+        "f1-score": 0.64,
+        "support": 8.0
+      },
+      "C": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "D": {
+        "precision": 0.3333333333333333,
+        "recall": 0.75,
+        "f1-score": 0.46153846153846156,
+        "support": 4.0
+      },
+      "E": {
+        "precision": 0.9166666666666666,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.8148148148148148,
+        "support": 15.0
+      },
+      "F": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1-score": 0.4,
+        "support": 4.0
+      },
+      "G": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "H": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9166666666666666,
+        "support": 12.0
+      },
+      "J": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "K": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+      },
+      "M": {
+        "precision": 0.75,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.5454545454545454,
+        "support": 7.0
+      },
+      "N": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 3.0
+      },
+      "P": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 8.0
+      },
+      "R": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 10.0
+      },
+      "U": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "V": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "W": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "X": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.7702127659574468,
+      "macro avg": {
+        "precision": 0.7042886851710382,
+        "recall": 0.6269650488400488,
+        "f1-score": 0.6313219530206587,
+        "support": 235.0
+      },
+      "weighted avg": {
+        "precision": 0.8248293953300211,
+        "recall": 0.7702127659574468,
+        "f1-score": 0.774098382355709,
+        "support": 235.0
+      }
+    },
+    "figures": {
+      "k_curve": "results/figures/knn_k_curve.png",
+      "confusion_matrix": "results/figures/knn_confusion_matrix.png"
+    }
+  },
+  "phase6_pipeline": {
+    "num_test_images": 12,
+    "status_breakdown": {
+      "no_plate_detected": 2,
+      "segmentation_failed": 1,
+      "success": 9
+    },
+    "total_plates_detected": 13,
+    "total_plates_recognized": 12,
+    "edge_case_no_plate": {
+      "status": "no_plate_detected",
+      "num_plates_detected": 0,
+      "total_ms": 56.95
+    },
+    "timing_summary_ms": {
+      "mean_detection_ms": 65.81,
+      "mean_segmentation_ms": 4.77,
+      "mean_recognition_ms": 14.75,
+      "mean_total_ms": 88.27,
+      "median_total_ms": 86.57,
+      "p95_total_ms": 111.38,
+      "fps_cpu": 11.33
+    },
+    "figures": {
+      "grid": "results/figures/pipeline_end_to_end_samples.png",
+      "detail": "results/figures/pipeline_detail_breakdown.png"
+    },
+    "results": [
+      {
+        "image_id": "Cars248",
+        "status": "success",
+        "image_size": [
+          400,
+          300
+        ],
+        "num_plates_detected": 1,
+        "timing_ms": {
+          "detection_ms": 59.83,
+          "extraction_ms": 0.04,
+          "segmentation_ms": 3.22,
+          "recognition_ms": 16.75,
+          "total_ms": 82.7
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              185.0,
+              143.0,
+              312.0,
+              196.0
+            ],
+            "detection_confidence": 0.8352,
+            "crop_size": [
+              127,
+              53
+            ],
+            "status": "recognized",
+            "plate_text": "1H121E1433",
+            "num_characters": 10,
+            "characters": [
+              {
+                "char": "1",
+                "confidence": 0.6619,
+                "bbox_xywh": [
+                  10,
+                  26,
+                  14,
+                  32
+                ]
+              },
+              {
+                "char": "H",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  30,
+                  24,
+                  14,
+                  32
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  52,
+                  23,
+                  8,
+                  30
+                ]
+              },
+              {
+                "char": "2",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  67,
+                  21,
+                  12,
+                  31
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 0.6412,
+                "bbox_xywh": [
+                  87,
+                  19,
+                  13,
+                  30
+                ]
+              },
+              {
+                "char": "E",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  105,
+                  17,
+                  13,
+                  30
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  125,
+                  15,
+                  7,
+                  29
+                ]
+              },
+              {
+                "char": "4",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  138,
+                  13,
+                  11,
+                  29
+                ]
+              },
+              {
+                "char": "3",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  156,
+                  12,
+                  11,
+                  28
+                ]
+              },
+              {
+                "char": "3",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  172,
+                  10,
+                  11,
+                  28
+                ]
+              }
+            ],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 3.22,
+            "recognition_ms": 16.75
+          }
+        ]
+      },
+      {
+        "image_id": "Cars244",
+        "status": "success",
+        "image_size": [
+          400,
+          300
+        ],
+        "num_plates_detected": 1,
+        "timing_ms": {
+          "detection_ms": 83.85,
+          "extraction_ms": 0.14,
+          "segmentation_ms": 7.34,
+          "recognition_ms": 18.69,
+          "total_ms": 112.83
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              3.0,
+              79.0,
+              350.0,
+              168.0
+            ],
+            "detection_confidence": 0.4427,
+            "crop_size": [
+              347,
+              89
+            ],
+            "status": "recognized",
+            "plate_text": "21680121",
+            "num_characters": 8,
+            "characters": [
+              {
+                "char": "2",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  31,
+                  15,
+                  32,
+                  56
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  69,
+                  13,
+                  17,
+                  56
+                ]
+              },
+              {
+                "char": "6",
+                "confidence": 0.6584,
+                "bbox_xywh": [
+                  93,
+                  49,
+                  22,
+                  23
+                ]
+              },
+              {
+                "char": "8",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  121,
+                  11,
+                  33,
+                  56
+                ]
+              },
+              {
+                "char": "0",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  161,
+                  9,
+                  34,
+                  57
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  200,
+                  9,
+                  18,
+                  57
+                ]
+              },
+              {
+                "char": "2",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  244,
+                  8,
+                  33,
+                  57
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 0.6796,
+                "bbox_xywh": [
+                  283,
+                  7,
+                  29,
+                  57
+                ]
+              }
+            ],
+            "extraction_ms": 0.14,
+            "segmentation_ms": 7.34,
+            "recognition_ms": 18.69
+          }
+        ]
+      },
+      {
+        "image_id": "Cars275",
+        "status": "segmentation_failed",
+        "image_size": [
+          400,
+          215
+        ],
+        "num_plates_detected": 1,
+        "timing_ms": {
+          "detection_ms": 97.07,
+          "extraction_ms": 0.04,
+          "segmentation_ms": 2.66,
+          "recognition_ms": 0.0,
+          "total_ms": 102.68
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              98.0,
+              147.0,
+              163.0,
+              168.0
+            ],
+            "detection_confidence": 0.7319,
+            "crop_size": [
+              65,
+              21
+            ],
+            "status": "segmentation_empty",
+            "plate_text": "",
+            "num_characters": 0,
+            "characters": [],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 2.66,
+            "recognition_ms": 0.0
+          }
+        ]
+      },
+      {
+        "image_id": "Cars143",
+        "status": "success",
+        "image_size": [
+          400,
+          267
+        ],
+        "num_plates_detected": 2,
+        "timing_ms": {
+          "detection_ms": 66.68,
+          "extraction_ms": 0.07,
+          "segmentation_ms": 9.35,
+          "recognition_ms": 22.61,
+          "total_ms": 101.72
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              316.0,
+              193.0,
+              353.0,
+              210.0
+            ],
+            "detection_confidence": 0.6888,
+            "crop_size": [
+              37,
+              17
+            ],
+            "status": "recognized",
+            "plate_text": "N210111",
+            "num_characters": 7,
+            "characters": [
+              {
+                "char": "N",
+                "confidence": 0.6716,
+                "bbox_xywh": [
+                  3,
+                  12,
+                  42,
+                  42
+                ]
+              },
+              {
+                "char": "2",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  51,
+                  21,
+                  22,
+                  34
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  78,
+                  21,
+                  9,
+                  34
+                ]
+              },
+              {
+                "char": "0",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  93,
+                  21,
+                  20,
+                  33
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  134,
+                  21,
+                  18,
+                  34
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  152,
+                  42,
+                  6,
+                  20
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 0.6745,
+                "bbox_xywh": [
+                  163,
+                  25,
+                  4,
+                  22
+                ]
+              }
+            ],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 4.78,
+            "recognition_ms": 13.52
+          },
+          {
+            "plate_index": 1,
+            "bbox_xyxy": [
+              94.0,
+              194.0,
+              131.0,
+              208.0
+            ],
+            "detection_confidence": 0.679,
+            "crop_size": [
+              37,
+              14
+            ],
+            "status": "recognized",
+            "plate_text": "EU44",
+            "num_characters": 4,
+            "characters": [
+              {
+                "char": "E",
+                "confidence": 0.6583,
+                "bbox_xywh": [
+                  35,
+                  17,
+                  24,
+                  50
+                ]
+              },
+              {
+                "char": "U",
+                "confidence": 0.3958,
+                "bbox_xywh": [
+                  70,
+                  20,
+                  25,
+                  40
+                ]
+              },
+              {
+                "char": "4",
+                "confidence": 0.348,
+                "bbox_xywh": [
+                  98,
+                  19,
+                  47,
+                  41
+                ]
+              },
+              {
+                "char": "4",
+                "confidence": 0.738,
+                "bbox_xywh": [
+                  149,
+                  19,
+                  19,
+                  41
+                ]
+              }
+            ],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 4.56,
+            "recognition_ms": 9.1
+          }
+        ]
+      },
+      {
+        "image_id": "Cars103",
+        "status": "no_plate_detected",
+        "image_size": [
+          400,
+          196
+        ],
+        "num_plates_detected": 0,
+        "timing_ms": {
+          "detection_ms": 73.43,
+          "extraction_ms": 0.0,
+          "segmentation_ms": 0.0,
+          "recognition_ms": 0.0,
+          "total_ms": 75.58
+        },
+        "plates": []
+      },
+      {
+        "image_id": "Cars266",
+        "status": "success",
+        "image_size": [
+          400,
+          225
+        ],
+        "num_plates_detected": 2,
+        "timing_ms": {
+          "detection_ms": 66.33,
+          "extraction_ms": 0.08,
+          "segmentation_ms": 9.11,
+          "recognition_ms": 32.11,
+          "total_ms": 110.19
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              95.0,
+              103.0,
+              163.0,
+              123.0
+            ],
+            "detection_confidence": 0.6987,
+            "crop_size": [
+              68,
+              20
+            ],
+            "status": "recognized",
+            "plate_text": "H110H8384",
+            "num_characters": 9,
+            "characters": [
+              {
+                "char": "H",
+                "confidence": 0.6463,
+                "bbox_xywh": [
+                  34,
+                  17,
+                  12,
+                  19
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  50,
+                  18,
+                  5,
+                  18
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  57,
+                  17,
+                  6,
+                  19
+                ]
+              },
+              {
+                "char": "0",
+                "confidence": 0.6495,
+                "bbox_xywh": [
+                  85,
+                  24,
+                  17,
+                  35
+                ]
+              },
+              {
+                "char": "H",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  108,
+                  23,
+                  19,
+                  36
+                ]
+              },
+              {
+                "char": "8",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  150,
+                  25,
+                  20,
+                  34
+                ]
+              },
+              {
+                "char": "3",
+                "confidence": 0.6537,
+                "bbox_xywh": [
+                  174,
+                  24,
+                  19,
+                  35
+                ]
+              },
+              {
+                "char": "8",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  198,
+                  24,
+                  20,
+                  35
+                ]
+              },
+              {
+                "char": "4",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  223,
+                  24,
+                  19,
+                  35
+                ]
+              }
+            ],
+            "extraction_ms": 0.03,
+            "segmentation_ms": 4.32,
+            "recognition_ms": 14.04
+          },
+          {
+            "plate_index": 1,
+            "bbox_xyxy": [
+              20.0,
+              147.0,
+              75.0,
+              179.0
+            ],
+            "detection_confidence": 0.598,
+            "crop_size": [
+              55,
+              32
+            ],
+            "status": "recognized",
+            "plate_text": "6TN0501265",
+            "num_characters": 10,
+            "characters": [
+              {
+                "char": "6",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  15,
+                  13,
+                  21,
+                  22
+                ]
+              },
+              {
+                "char": "T",
+                "confidence": 0.6862,
+                "bbox_xywh": [
+                  44,
+                  12,
+                  15,
+                  26
+                ]
+              },
+              {
+                "char": "N",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  62,
+                  12,
+                  16,
+                  25
+                ]
+              },
+              {
+                "char": "0",
+                "confidence": 0.6749,
+                "bbox_xywh": [
+                  92,
+                  12,
+                  16,
+                  25
+                ]
+              },
+              {
+                "char": "5",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  112,
+                  11,
+                  15,
+                  26
+                ]
+              },
+              {
+                "char": "0",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  26,
+                  40,
+                  16,
+                  26
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 0.3476,
+                "bbox_xywh": [
+                  56,
+                  40,
+                  15,
+                  26
+                ]
+              },
+              {
+                "char": "2",
+                "confidence": 0.6565,
+                "bbox_xywh": [
+                  75,
+                  40,
+                  15,
+                  26
+                ]
+              },
+              {
+                "char": "6",
+                "confidence": 0.6707,
+                "bbox_xywh": [
+                  93,
+                  40,
+                  15,
+                  26
+                ]
+              },
+              {
+                "char": "5",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  112,
+                  40,
+                  15,
+                  26
+                ]
+              }
+            ],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 4.79,
+            "recognition_ms": 18.07
+          }
+        ]
+      },
+      {
+        "image_id": "Cars130",
+        "status": "success",
+        "image_size": [
+          400,
+          267
+        ],
+        "num_plates_detected": 1,
+        "timing_ms": {
+          "detection_ms": 63.79,
+          "extraction_ms": 0.04,
+          "segmentation_ms": 5.21,
+          "recognition_ms": 16.78,
+          "total_ms": 88.83
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              91.0,
+              109.0,
+              165.0,
+              134.0
+            ],
+            "detection_confidence": 0.7256,
+            "crop_size": [
+              74,
+              25
+            ],
+            "status": "recognized",
+            "plate_text": "HR28BR9044",
+            "num_characters": 10,
+            "characters": [
+              {
+                "char": "H",
+                "confidence": 0.6798,
+                "bbox_xywh": [
+                  8,
+                  25,
+                  23,
+                  29
+                ]
+              },
+              {
+                "char": "R",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  30,
+                  27,
+                  22,
+                  28
+                ]
+              },
+              {
+                "char": "2",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  59,
+                  29,
+                  17,
+                  28
+                ]
+              },
+              {
+                "char": "8",
+                "confidence": 0.6652,
+                "bbox_xywh": [
+                  77,
+                  30,
+                  17,
+                  29
+                ]
+              },
+              {
+                "char": "B",
+                "confidence": 0.674,
+                "bbox_xywh": [
+                  101,
+                  32,
+                  21,
+                  28
+                ]
+              },
+              {
+                "char": "R",
+                "confidence": 0.6835,
+                "bbox_xywh": [
+                  122,
+                  34,
+                  23,
+                  29
+                ]
+              },
+              {
+                "char": "9",
+                "confidence": 0.6958,
+                "bbox_xywh": [
+                  153,
+                  36,
+                  17,
+                  28
+                ]
+              },
+              {
+                "char": "0",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  171,
+                  37,
+                  17,
+                  29
+                ]
+              },
+              {
+                "char": "4",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  188,
+                  39,
+                  17,
+                  28
+                ]
+              },
+              {
+                "char": "4",
+                "confidence": 0.6813,
+                "bbox_xywh": [
+                  206,
+                  40,
+                  17,
+                  29
+                ]
+              }
+            ],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 5.21,
+            "recognition_ms": 16.78
+          }
+        ]
+      },
+      {
+        "image_id": "Cars196",
+        "status": "success",
+        "image_size": [
+          400,
+          259
+        ],
+        "num_plates_detected": 1,
+        "timing_ms": {
+          "detection_ms": 55.84,
+          "extraction_ms": 0.03,
+          "segmentation_ms": 3.51,
+          "recognition_ms": 10.56,
+          "total_ms": 72.83
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              107.0,
+              126.0,
+              143.0,
+              144.0
+            ],
+            "detection_confidence": 0.2631,
+            "crop_size": [
+              36,
+              18
+            ],
+            "status": "recognized",
+            "plate_text": "141D1",
+            "num_characters": 5,
+            "characters": [
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  6,
+                  31,
+                  9,
+                  24
+                ]
+              },
+              {
+                "char": "4",
+                "confidence": 0.3511,
+                "bbox_xywh": [
+                  24,
+                  26,
+                  16,
+                  25
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  40,
+                  33,
+                  10,
+                  26
+                ]
+              },
+              {
+                "char": "D",
+                "confidence": 0.6659,
+                "bbox_xywh": [
+                  52,
+                  27,
+                  28,
+                  33
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  87,
+                  38,
+                  5,
+                  19
+                ]
+              }
+            ],
+            "extraction_ms": 0.03,
+            "segmentation_ms": 3.51,
+            "recognition_ms": 10.56
+          }
+        ]
+      },
+      {
+        "image_id": "Cars227",
+        "status": "no_plate_detected",
+        "image_size": [
+          400,
+          267
+        ],
+        "num_plates_detected": 0,
+        "timing_ms": {
+          "detection_ms": 56.11,
+          "extraction_ms": 0.0,
+          "segmentation_ms": 0.0,
+          "recognition_ms": 0.0,
+          "total_ms": 58.65
+        },
+        "plates": []
+      },
+      {
+        "image_id": "Cars113",
+        "status": "success",
+        "image_size": [
+          400,
+          300
+        ],
+        "num_plates_detected": 1,
+        "timing_ms": {
+          "detection_ms": 51.37,
+          "extraction_ms": 0.05,
+          "segmentation_ms": 3.46,
+          "recognition_ms": 12.32,
+          "total_ms": 69.88
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              151.0,
+              109.0,
+              298.0,
+              215.0
+            ],
+            "detection_confidence": 0.5412,
+            "crop_size": [
+              147,
+              106
+            ],
+            "status": "recognized",
+            "plate_text": "1PEA6H1",
+            "num_characters": 7,
+            "characters": [
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  10,
+                  26,
+                  13,
+                  29
+                ]
+              },
+              {
+                "char": "P",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  26,
+                  24,
+                  12,
+                  29
+                ]
+              },
+              {
+                "char": "E",
+                "confidence": 0.3504,
+                "bbox_xywh": [
+                  42,
+                  23,
+                  12,
+                  28
+                ]
+              },
+              {
+                "char": "A",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  58,
+                  22,
+                  10,
+                  28
+                ]
+              },
+              {
+                "char": "6",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  72,
+                  20,
+                  11,
+                  28
+                ]
+              },
+              {
+                "char": "H",
+                "confidence": 0.6655,
+                "bbox_xywh": [
+                  86,
+                  19,
+                  13,
+                  28
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  102,
+                  18,
+                  9,
+                  28
+                ]
+              }
+            ],
+            "extraction_ms": 0.05,
+            "segmentation_ms": 3.46,
+            "recognition_ms": 12.32
+          }
+        ]
+      },
+      {
+        "image_id": "Cars28",
+        "status": "success",
+        "image_size": [
+          600,
+          425
+        ],
+        "num_plates_detected": 1,
+        "timing_ms": {
+          "detection_ms": 58.36,
+          "extraction_ms": 0.04,
+          "segmentation_ms": 4.73,
+          "recognition_ms": 16.7,
+          "total_ms": 84.32
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              543.0,
+              364.0,
+              600.0,
+              384.0
+            ],
+            "detection_confidence": 0.433,
+            "crop_size": [
+              57,
+              20
+            ],
+            "status": "recognized",
+            "plate_text": "AP014L1J81",
+            "num_characters": 10,
+            "characters": [
+              {
+                "char": "A",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  6,
+                  36,
+                  20,
+                  30
+                ]
+              },
+              {
+                "char": "P",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  27,
+                  34,
+                  17,
+                  31
+                ]
+              },
+              {
+                "char": "0",
+                "confidence": 0.3527,
+                "bbox_xywh": [
+                  54,
+                  31,
+                  15,
+                  31
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  81,
+                  28,
+                  13,
+                  31
+                ]
+              },
+              {
+                "char": "4",
+                "confidence": 0.3371,
+                "bbox_xywh": [
+                  107,
+                  26,
+                  19,
+                  31
+                ]
+              },
+              {
+                "char": "L",
+                "confidence": 0.3383,
+                "bbox_xywh": [
+                  126,
+                  25,
+                  16,
+                  28
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  140,
+                  23,
+                  10,
+                  30
+                ]
+              },
+              {
+                "char": "J",
+                "confidence": 0.3367,
+                "bbox_xywh": [
+                  161,
+                  20,
+                  17,
+                  30
+                ]
+              },
+              {
+                "char": "8",
+                "confidence": 0.6663,
+                "bbox_xywh": [
+                  190,
+                  17,
+                  16,
+                  30
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  214,
+                  12,
+                  12,
+                  33
+                ]
+              }
+            ],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 4.73,
+            "recognition_ms": 16.7
+          }
+        ]
+      },
+      {
+        "image_id": "Cars173",
+        "status": "success",
+        "image_size": [
+          400,
+          226
+        ],
+        "num_plates_detected": 2,
+        "timing_ms": {
+          "detection_ms": 57.12,
+          "extraction_ms": 0.08,
+          "segmentation_ms": 8.67,
+          "recognition_ms": 30.52,
+          "total_ms": 99.07
+        },
+        "plates": [
+          {
+            "plate_index": 0,
+            "bbox_xyxy": [
+              171.0,
+              113.0,
+              250.0,
+              168.0
+            ],
+            "detection_confidence": 0.8027,
+            "crop_size": [
+              79,
+              55
+            ],
+            "status": "recognized",
+            "plate_text": "1H119031",
+            "num_characters": 8,
+            "characters": [
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  3,
+                  34,
+                  7,
+                  46
+                ]
+              },
+              {
+                "char": "H",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  12,
+                  30,
+                  12,
+                  32
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 0.6824,
+                "bbox_xywh": [
+                  27,
+                  29,
+                  13,
+                  33
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  40,
+                  28,
+                  12,
+                  33
+                ]
+              },
+              {
+                "char": "9",
+                "confidence": 0.6688,
+                "bbox_xywh": [
+                  62,
+                  27,
+                  11,
+                  32
+                ]
+              },
+              {
+                "char": "0",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  75,
+                  26,
+                  11,
+                  32
+                ]
+              },
+              {
+                "char": "3",
+                "confidence": 0.3404,
+                "bbox_xywh": [
+                  89,
+                  26,
+                  10,
+                  31
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  103,
+                  26,
+                  7,
+                  31
+                ]
+              }
+            ],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 3.67,
+            "recognition_ms": 14.12
+          },
+          {
+            "plate_index": 1,
+            "bbox_xyxy": [
+              182.0,
+              141.0,
+              400.0,
+              216.0
+            ],
+            "detection_confidence": 0.4022,
+            "crop_size": [
+              218,
+              75
+            ],
+            "status": "recognized",
+            "plate_text": "11151HLLAN",
+            "num_characters": 10,
+            "characters": [
+              {
+                "char": "1",
+                "confidence": 0.6767,
+                "bbox_xywh": [
+                  164,
+                  3,
+                  19,
+                  32
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  6,
+                  39,
+                  10,
+                  41
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  16,
+                  37,
+                  19,
+                  43
+                ]
+              },
+              {
+                "char": "5",
+                "confidence": 0.3703,
+                "bbox_xywh": [
+                  38,
+                  36,
+                  23,
+                  44
+                ]
+              },
+              {
+                "char": "1",
+                "confidence": 0.6452,
+                "bbox_xywh": [
+                  72,
+                  31,
+                  20,
+                  46
+                ]
+              },
+              {
+                "char": "H",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  95,
+                  29,
+                  24,
+                  47
+                ]
+              },
+              {
+                "char": "L",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  118,
+                  27,
+                  36,
+                  46
+                ]
+              },
+              {
+                "char": "L",
+                "confidence": 0.4245,
+                "bbox_xywh": [
+                  152,
+                  24,
+                  23,
+                  46
+                ]
+              },
+              {
+                "char": "A",
+                "confidence": 1.0,
+                "bbox_xywh": [
+                  177,
+                  21,
+                  24,
+                  47
+                ]
+              },
+              {
+                "char": "N",
+                "confidence": 0.68,
+                "bbox_xywh": [
+                  197,
+                  18,
+                  29,
+                  47
+                ]
+              }
+            ],
+            "extraction_ms": 0.04,
+            "segmentation_ms": 5.0,
+            "recognition_ms": 16.41
+          }
+        ]
+      }
+    ]
+  }
+}

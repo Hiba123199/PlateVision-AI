@@ -1,0 +1,8244 @@
+{
+  "partition": "holdout",
+  "detected": 9,
+  "cases": [
+    {
+      "image": "Cars149",
+      "text": "7VIG263",
+      "detection_iou": 0.8574366663679528,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 7,
+          "segments": 7,
+          "matches": 7,
+          "iou_sum": 4.955668,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "ms": 84.41589999711141
+        },
+        "candidate": {
+          "reference": 7,
+          "segments": 7,
+          "matches": 7,
+          "iou_sum": 5.557465,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "score_geometry": 9.06992200110188,
+          "ms": 56.97089999739546
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 7,
+            "segments": 7,
+            "matches": 7,
+            "iou_sum": 4.384978,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 8.566361159559394
+          },
+          "gaussien/dark_on_light": {
+            "reference": 7,
+            "segments": 7,
+            "matches": 7,
+            "iou_sum": 5.742329,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 8.904342587064916
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 7,
+            "segments": 7,
+            "matches": 7,
+            "iou_sum": 5.557465,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 9.06992200110188
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 7,
+            "segments": 7,
+            "matches": 7,
+            "iou_sum": 5.578653,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 9.043770580296895
+          },
+          "otsu/light_on_dark": {
+            "reference": 7,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 7,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 7,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 4,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                3
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "score_geometry": 2.78272555029719
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 7,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 4,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                3,
+                4
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 2.7410834327247664
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 7,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                2
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 4.0680435128016725
+          }
+        },
+        "chosen": "gaussien_fin/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          210,
+          179,
+          247,
+          206
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 7,
+          "segments": 7,
+          "matches": 7,
+          "iou_sum": 4.959715,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "ms": 6.870599987450987
+        },
+        "candidate": {
+          "reference": 7,
+          "segments": 7,
+          "matches": 7,
+          "iou_sum": 5.448921,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "score_geometry": 8.986401823418952,
+          "ms": 32.17219999351073
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 7,
+            "segments": 7,
+            "matches": 7,
+            "iou_sum": 4.621776,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 8.858184922434923
+          },
+          "gaussien/dark_on_light": {
+            "reference": 7,
+            "segments": 7,
+            "matches": 7,
+            "iou_sum": 5.605254,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 8.956793444509586
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 7,
+            "segments": 7,
+            "matches": 7,
+            "iou_sum": 5.448921,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 8.986401823418952
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 7,
+            "segments": 7,
+            "matches": 7,
+            "iou_sum": 5.686064,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 8.927470518221917
+          },
+          "otsu/light_on_dark": {
+            "reference": 7,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 7,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 7,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 7,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 7,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                3
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 2.701479077663876
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 7,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                3
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 3.042261964400584
+          }
+        },
+        "chosen": "gaussien_fin/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          210,
+          180,
+          244,
+          205
+        ],
+        "candidate_rows": 1
+      }
+    },
+    {
+      "image": "Cars170",
+      "text": "983",
+      "detection_iou": 0.6032406541992776,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 3,
+          "segments": 5,
+          "matches": 3,
+          "iou_sum": 2.116642,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            []
+          ],
+          "ms": 4.262700007529929
+        },
+        "candidate": {
+          "reference": 3,
+          "segments": 3,
+          "matches": 0,
+          "iou_sum": 0,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 1,
+          "parasites": 1,
+          "order_inversions": 0,
+          "pairs": [],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          "score_geometry": 3.4328808322392415,
+          "ms": 26.00680000614375
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 3,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/dark_on_light": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              []
+            ],
+            "score_geometry": 3.067558624553325
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 1,
+            "iou_sum": 0.516083,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              []
+            ],
+            "score_geometry": 3.3642622864918255
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 3,
+            "iou_sum": 1.824392,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "score_geometry": 2.939252947689364
+          },
+          "otsu/light_on_dark": {
+            "reference": 3,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 3,
+            "segments": 2,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                2
+              ]
+            ],
+            "score_geometry": 2.0996509656160995
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 1,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                2
+              ]
+            ],
+            "score_geometry": 3.169951677509737
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 1,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                2
+              ]
+            ],
+            "score_geometry": 3.4328808322392415
+          }
+        },
+        "chosen": "contraste_local/light_on_dark",
+        "rectification": "rotation",
+        "candidate_crop": [
+          316,
+          186,
+          348,
+          228
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 3,
+          "segments": 4,
+          "matches": 3,
+          "iou_sum": 1.841252,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 1,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            []
+          ],
+          "ms": 4.31219999154564
+        },
+        "candidate": {
+          "reference": 3,
+          "segments": 4,
+          "matches": 0,
+          "iou_sum": 0,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 1,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            []
+          ],
+          "score_geometry": 4.603748814677385,
+          "ms": 30.071100001805462
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 3,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              []
+            ],
+            "score_geometry": 4.603748814677385
+          },
+          "gaussien/dark_on_light": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              []
+            ],
+            "score_geometry": 2.9755045591949174
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "score_geometry": 3.1535282801598585
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "score_geometry": 3.130416174577939
+          },
+          "otsu/light_on_dark": {
+            "reference": 3,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 3,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              []
+            ],
+            "score_geometry": 3.6692521259219304
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 3,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              []
+            ],
+            "score_geometry": 3.69205522398438
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 3,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 3,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              []
+            ],
+            "score_geometry": 3.4972747210265602
+          }
+        },
+        "chosen": "otsu/dark_on_light",
+        "rectification": "rotation",
+        "candidate_crop": [
+          310,
+          188,
+          351,
+          236
+        ],
+        "candidate_rows": 1
+      }
+    },
+    {
+      "image": "Cars220",
+      "text": "PG55585",
+      "detection_iou": 0.8260107373726304,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 7,
+          "segments": 10,
+          "matches": 7,
+          "iou_sum": 5.149132,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 3,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "linked_references": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            []
+          ],
+          "ms": 7.8212999942479655
+        },
+        "candidate": {
+          "reference": 7,
+          "segments": 9,
+          "matches": 7,
+          "iou_sum": 5.551062,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            []
+          ],
+          "score_geometry": 10.8409779409326,
+          "ms": 106.26390000106767
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 7,
+            "segments": 6,
+            "matches": 6,
+            "iou_sum": 4.041805,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 1,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 6.596421502249885
+          },
+          "gaussien/dark_on_light": {
+            "reference": 7,
+            "segments": 8,
+            "matches": 7,
+            "iou_sum": 5.67837,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 9.538640941686266
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 7,
+            "segments": 9,
+            "matches": 7,
+            "iou_sum": 5.690282,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              []
+            ],
+            "score_geometry": 10.803876591805752
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 7,
+            "segments": 9,
+            "matches": 7,
+            "iou_sum": 5.551062,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              []
+            ],
+            "score_geometry": 10.8409779409326
+          },
+          "otsu/light_on_dark": {
+            "reference": 7,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 7,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 7,
+            "segments": 2,
+            "matches": 1,
+            "iou_sum": 0.512983,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ]
+            ],
+            "score_geometry": 1.9295382124077773
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 7,
+            "segments": 4,
+            "matches": 1,
+            "iou_sum": 0.536981,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                6,
+                3
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 4.0637185448180215
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 7,
+            "segments": 2,
+            "matches": 1,
+            "iou_sum": 0.522397,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ]
+            ],
+            "score_geometry": 2.0000967462550796
+          }
+        },
+        "chosen": "contraste_local/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          139,
+          166,
+          191,
+          184
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 7,
+          "segments": 9,
+          "matches": 7,
+          "iou_sum": 4.907423,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "linked_references": [
+            [],
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "ms": 6.705899999360554
+        },
+        "candidate": {
+          "reference": 7,
+          "segments": 9,
+          "matches": 7,
+          "iou_sum": 5.688225,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            []
+          ],
+          "score_geometry": 10.805982678020719,
+          "ms": 93.04710000287741
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 7,
+            "segments": 5,
+            "matches": 4,
+            "iou_sum": 2.729231,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            "score_geometry": 5.580571964755794
+          },
+          "gaussien/dark_on_light": {
+            "reference": 7,
+            "segments": 8,
+            "matches": 7,
+            "iou_sum": 5.767969,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 9.490222317589916
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 7,
+            "segments": 9,
+            "matches": 7,
+            "iou_sum": 5.688225,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              []
+            ],
+            "score_geometry": 10.805982678020719
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 7,
+            "segments": 9,
+            "matches": 7,
+            "iou_sum": 5.619223,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              []
+            ],
+            "score_geometry": 10.539758436674099
+          },
+          "otsu/light_on_dark": {
+            "reference": 7,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 7,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 7,
+            "segments": 2,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                0
+              ]
+            ],
+            "score_geometry": 1.830292739432158
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 7,
+            "segments": 2,
+            "matches": 1,
+            "iou_sum": 0.519791,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                6,
+                1
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                6
+              ]
+            ],
+            "score_geometry": 1.8861005738880914
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 7,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 7,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "gaussien_fin/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          140,
+          165,
+          188,
+          185
+        ],
+        "candidate_rows": 1
+      }
+    },
+    {
+      "image": "Cars22",
+      "text": "YAMRAJ",
+      "detection_iou": 0.7464204330366747,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 6,
+          "segments": 9,
+          "matches": 0,
+          "iou_sum": 0,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 5,
+          "parasites": 8,
+          "order_inversions": 0,
+          "pairs": [],
+          "linked_references": [
+            [],
+            [],
+            [
+              1
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "ms": 10.99640000029467
+        },
+        "candidate": {
+          "reference": 6,
+          "segments": 11,
+          "matches": 3,
+          "iou_sum": 1.85151,
+          "exact_layout": 0,
+          "split_glyphs": 5,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "score_geometry": 13.181451547588239,
+          "ms": 128.7391999940155
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 6,
+            "segments": 9,
+            "matches": 4,
+            "iou_sum": 2.577238,
+            "exact_layout": 0,
+            "split_glyphs": 3,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 10.008258853463124
+          },
+          "gaussien/dark_on_light": {
+            "reference": 6,
+            "segments": 10,
+            "matches": 5,
+            "iou_sum": 3.127432,
+            "exact_layout": 0,
+            "split_glyphs": 4,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                9
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 12.493520916099722
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 6,
+            "segments": 10,
+            "matches": 5,
+            "iou_sum": 3.210095,
+            "exact_layout": 0,
+            "split_glyphs": 4,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                9
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 12.531996663903058
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 6,
+            "segments": 11,
+            "matches": 3,
+            "iou_sum": 1.85151,
+            "exact_layout": 0,
+            "split_glyphs": 5,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 13.181451547588239
+          },
+          "otsu/light_on_dark": {
+            "reference": 6,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 6,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 6,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 4,
+            "parasites": 3,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              [],
+              [
+                4,
+                5
+              ]
+            ],
+            "score_geometry": 3.778002768065267
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 6,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "contraste_local/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          204,
+          102,
+          263,
+          118
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 6,
+          "segments": 6,
+          "matches": 3,
+          "iou_sum": 1.932382,
+          "exact_layout": 0,
+          "split_glyphs": 2,
+          "merged_segments": 0,
+          "missing_glyphs": 2,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              5
+            ]
+          ],
+          "ms": 6.624700006796047
+        },
+        "candidate": {
+          "reference": 6,
+          "segments": 10,
+          "matches": 3,
+          "iou_sum": 1.911747,
+          "exact_layout": 0,
+          "split_glyphs": 4,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "score_geometry": 11.47230610863549,
+          "ms": 129.8259000031976
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 6,
+            "segments": 7,
+            "matches": 4,
+            "iou_sum": 2.780657,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 0,
+            "missing_glyphs": 1,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 6.357262835723011
+          },
+          "gaussien/dark_on_light": {
+            "reference": 6,
+            "segments": 7,
+            "matches": 3,
+            "iou_sum": 1.935781,
+            "exact_layout": 0,
+            "split_glyphs": 3,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 7.524750098053521
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 6,
+            "segments": 9,
+            "matches": 4,
+            "iou_sum": 2.862591,
+            "exact_layout": 0,
+            "split_glyphs": 3,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 9.3301853825136
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 6,
+            "segments": 10,
+            "matches": 3,
+            "iou_sum": 1.911747,
+            "exact_layout": 0,
+            "split_glyphs": 4,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                5,
+                9
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 11.47230610863549
+          },
+          "otsu/light_on_dark": {
+            "reference": 6,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 6,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 6,
+            "segments": 7,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 1,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 7.171289276917645
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 6,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "contraste_local/dark_on_light",
+        "rectification": "perspective",
+        "candidate_crop": [
+          203,
+          101,
+          260,
+          120
+        ],
+        "candidate_rows": 1
+      }
+    },
+    {
+      "image": "Cars304",
+      "text": "HNYCHIL3",
+      "detection_iou": 0.894840953915218,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 8,
+          "segments": 8,
+          "matches": 8,
+          "iou_sum": 5.07017,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ]
+          ],
+          "ms": 6.662200001301244
+        },
+        "candidate": {
+          "reference": 8,
+          "segments": 8,
+          "matches": 3,
+          "iou_sum": 1.793109,
+          "exact_layout": 0,
+          "split_glyphs": 2,
+          "merged_segments": 0,
+          "missing_glyphs": 2,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "score_geometry": 10.452351424997767,
+          "ms": 37.67119999974966
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 8,
+            "segments": 8,
+            "matches": 3,
+            "iou_sum": 1.793109,
+            "exact_layout": 0,
+            "split_glyphs": 2,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 10.452351424997767
+          },
+          "gaussien/dark_on_light": {
+            "reference": 8,
+            "segments": 8,
+            "matches": 8,
+            "iou_sum": 6.110954,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                7
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ],
+            "score_geometry": 10.325678619866018
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 8,
+            "segments": 8,
+            "matches": 8,
+            "iou_sum": 6.078392,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                7
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ],
+            "score_geometry": 10.391139537492727
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 8,
+            "segments": 8,
+            "matches": 8,
+            "iou_sum": 5.827967,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                7
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ],
+            "score_geometry": 10.345696853534063
+          },
+          "otsu/light_on_dark": {
+            "reference": 8,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 8,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 8,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 3,
+            "missing_glyphs": 2,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "score_geometry": 2.983547321378089
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 8,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 5,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0
+              ],
+              [],
+              [
+                4,
+                5
+              ],
+              []
+            ],
+            "score_geometry": 3.7263431416807005
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 8,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 2,
+            "missing_glyphs": 2,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                3
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                6,
+                7
+              ]
+            ],
+            "score_geometry": 3.3806798834386225
+          }
+        },
+        "chosen": "otsu/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          139,
+          109,
+          226,
+          161
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 8,
+          "segments": 8,
+          "matches": 8,
+          "iou_sum": 5.07152,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ]
+          ],
+          "ms": 6.124400009866804
+        },
+        "candidate": {
+          "reference": 8,
+          "segments": 8,
+          "matches": 8,
+          "iou_sum": 5.632009,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ]
+          ],
+          "score_geometry": 10.585710535911943,
+          "ms": 40.34400000819005
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 8,
+            "segments": 6,
+            "matches": 4,
+            "iou_sum": 2.384961,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "score_geometry": 7.831730198373054
+          },
+          "gaussien/dark_on_light": {
+            "reference": 8,
+            "segments": 8,
+            "matches": 8,
+            "iou_sum": 5.821383,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                7
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ],
+            "score_geometry": 10.5585605794869
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 8,
+            "segments": 8,
+            "matches": 8,
+            "iou_sum": 5.838969,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                7
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ],
+            "score_geometry": 10.431273652521803
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 8,
+            "segments": 8,
+            "matches": 8,
+            "iou_sum": 5.632009,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                7
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ],
+            "score_geometry": 10.585710535911943
+          },
+          "otsu/light_on_dark": {
+            "reference": 8,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 8,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 8,
+            "segments": 6,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 8,
+            "parasites": 6,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              [],
+              [],
+              [],
+              []
+            ],
+            "score_geometry": 4.197162729177254
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 8,
+            "segments": 9,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 8,
+            "parasites": 9,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              []
+            ],
+            "score_geometry": 6.007111914979236
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 8,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 8,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "contraste_local/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          137,
+          110,
+          224,
+          159
+        ],
+        "candidate_rows": 1
+      }
+    },
+    {
+      "image": "Cars407",
+      "text": "PETES",
+      "detection_iou": 0.7596947368421044,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 5,
+          "segments": 7,
+          "matches": 4,
+          "iou_sum": 2.47204,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            []
+          ],
+          "ms": 6.66050000290852
+        },
+        "candidate": {
+          "reference": 5,
+          "segments": 6,
+          "matches": 5,
+          "iou_sum": 3.058387,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 1,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "score_geometry": 6.207255827722134,
+          "ms": 49.116700000013225
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 5,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/dark_on_light": {
+            "reference": 5,
+            "segments": 5,
+            "matches": 5,
+            "iou_sum": 3.131789,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            "score_geometry": 5.90890769109436
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 5,
+            "segments": 5,
+            "matches": 5,
+            "iou_sum": 3.146212,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            "score_geometry": 6.035872706729149
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 5,
+            "segments": 6,
+            "matches": 5,
+            "iou_sum": 3.058387,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            "score_geometry": 6.207255827722134
+          },
+          "otsu/light_on_dark": {
+            "reference": 5,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 5,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 5,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 5,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "contraste_local/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          309,
+          181,
+          348,
+          204
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 5,
+          "segments": 7,
+          "matches": 5,
+          "iou_sum": 3.27908,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            []
+          ],
+          "ms": 6.605200003832579
+        },
+        "candidate": {
+          "reference": 5,
+          "segments": 6,
+          "matches": 5,
+          "iou_sum": 3.01911,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 1,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "score_geometry": 6.7080610156235165,
+          "ms": 59.92600000172388
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 5,
+            "segments": 2,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              []
+            ],
+            "score_geometry": 1.691601242755212
+          },
+          "gaussien/dark_on_light": {
+            "reference": 5,
+            "segments": 5,
+            "matches": 5,
+            "iou_sum": 3.219251,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            "score_geometry": 6.253147928217717
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 5,
+            "segments": 5,
+            "matches": 5,
+            "iou_sum": 3.125237,
+            "exact_layout": 1,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            "score_geometry": 6.401098568846835
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 5,
+            "segments": 6,
+            "matches": 5,
+            "iou_sum": 3.01911,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            "score_geometry": 6.7080610156235165
+          },
+          "otsu/light_on_dark": {
+            "reference": 5,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 5,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 5,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                2
+              ],
+              [],
+              []
+            ],
+            "score_geometry": 4.073841964776884
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 5,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "contraste_local/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          311,
+          182,
+          344,
+          203
+        ],
+        "candidate_rows": 1
+      }
+    },
+    {
+      "image": "Cars67",
+      "text": "MH14BN7077",
+      "detection_iou": 0.7727065528102951,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 10,
+          "segments": 11,
+          "matches": 3,
+          "iou_sum": 1.774042,
+          "exact_layout": 0,
+          "split_glyphs": 1,
+          "merged_segments": 0,
+          "missing_glyphs": 3,
+          "parasites": 3,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ],
+            [],
+            [],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "ms": 16.862400007084943
+        },
+        "candidate": {
+          "reference": 10,
+          "segments": 16,
+          "matches": 2,
+          "iou_sum": 1.022707,
+          "exact_layout": 0,
+          "split_glyphs": 5,
+          "merged_segments": 1,
+          "missing_glyphs": 1,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              14
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [],
+            [
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ]
+          ],
+          "score_geometry": 15.350707084744627,
+          "ms": 214.58090000669472
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 10,
+            "segments": 6,
+            "matches": 4,
+            "iou_sum": 2.652159,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 5,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                2
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                9,
+                5
+              ]
+            ],
+            "linked_references": [
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 6.4887465153519095
+          },
+          "gaussien/dark_on_light": {
+            "reference": 10,
+            "segments": 11,
+            "matches": 8,
+            "iou_sum": 5.44749,
+            "exact_layout": 0,
+            "split_glyphs": 2,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 12.307785237507215
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 10,
+            "segments": 14,
+            "matches": 7,
+            "iou_sum": 4.646313,
+            "exact_layout": 0,
+            "split_glyphs": 5,
+            "merged_segments": 1,
+            "missing_glyphs": 1,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                13
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 14.89883575134629
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 10,
+            "segments": 13,
+            "matches": 5,
+            "iou_sum": 3.160482,
+            "exact_layout": 0,
+            "split_glyphs": 4,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                9,
+                12
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 14.485061502375668
+          },
+          "otsu/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 10,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 6,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 2.6336292883383043
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 10,
+            "segments": 16,
+            "matches": 2,
+            "iou_sum": 1.022707,
+            "exact_layout": 0,
+            "split_glyphs": 5,
+            "merged_segments": 1,
+            "missing_glyphs": 1,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                3,
+                6
+              ],
+              [
+                7,
+                14
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ]
+            ],
+            "score_geometry": 15.350707084744627
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 10,
+            "segments": 7,
+            "matches": 1,
+            "iou_sum": 0.514918,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                6,
+                3
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 4.7592177546303684
+          }
+        },
+        "chosen": "gaussien_fin/light_on_dark",
+        "rectification": "perspective",
+        "candidate_crop": [
+          182,
+          220,
+          335,
+          251
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 10,
+          "segments": 10,
+          "matches": 4,
+          "iou_sum": 2.370289,
+          "exact_layout": 0,
+          "split_glyphs": 1,
+          "merged_segments": 0,
+          "missing_glyphs": 2,
+          "parasites": 1,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "ms": 8.508200000505894
+        },
+        "candidate": {
+          "reference": 10,
+          "segments": 13,
+          "matches": 7,
+          "iou_sum": 5.575696,
+          "exact_layout": 0,
+          "split_glyphs": 3,
+          "merged_segments": 0,
+          "missing_glyphs": 1,
+          "parasites": 1,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              5
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "score_geometry": 12.933766165803421,
+          "ms": 73.91560000542086
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 10,
+            "segments": 9,
+            "matches": 3,
+            "iou_sum": 2.049629,
+            "exact_layout": 0,
+            "split_glyphs": 2,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                2
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                9,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                7
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 7.985351287586058
+          },
+          "gaussien/dark_on_light": {
+            "reference": 10,
+            "segments": 9,
+            "matches": 6,
+            "iou_sum": 4.779491,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                9,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 8.596265450869218
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 10,
+            "segments": 13,
+            "matches": 7,
+            "iou_sum": 5.575696,
+            "exact_layout": 0,
+            "split_glyphs": 3,
+            "merged_segments": 0,
+            "missing_glyphs": 1,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                9,
+                12
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 12.933766165803421
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 10,
+            "segments": 11,
+            "matches": 6,
+            "iou_sum": 4.681018,
+            "exact_layout": 0,
+            "split_glyphs": 2,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                2
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ]
+            ],
+            "linked_references": [
+              [
+                1
+              ],
+              [],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                3
+              ],
+              [
+                5
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 10.033136467373827
+          },
+          "otsu/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 10,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 1,
+            "missing_glyphs": 8,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              []
+            ],
+            "score_geometry": 2.7050848705941113
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "gaussien_fin/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          189,
+          217,
+          331,
+          254
+        ],
+        "candidate_rows": 1
+      }
+    },
+    {
+      "image": "Cars77",
+      "text": "HR26CU6799",
+      "detection_iou": 0.7943979858491568,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 10,
+          "segments": 10,
+          "matches": 10,
+          "iou_sum": 6.867522,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "ms": 10.877099994104356
+        },
+        "candidate": {
+          "reference": 10,
+          "segments": 11,
+          "matches": 5,
+          "iou_sum": 3.328143,
+          "exact_layout": 0,
+          "split_glyphs": 2,
+          "merged_segments": 1,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "score_geometry": 11.428143937186203,
+          "ms": 72.10940000368282
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 10,
+            "segments": 11,
+            "matches": 5,
+            "iou_sum": 3.328143,
+            "exact_layout": 0,
+            "split_glyphs": 2,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                7,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 11.428143937186203
+          },
+          "gaussien/dark_on_light": {
+            "reference": 10,
+            "segments": 8,
+            "matches": 6,
+            "iou_sum": 4.708576,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 2,
+            "missing_glyphs": 2,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "linked_references": [
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              []
+            ],
+            "score_geometry": 8.233927236784965
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 10,
+            "segments": 9,
+            "matches": 8,
+            "iou_sum": 6.028109,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 2,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                9,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 11.082655707873405
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 10,
+            "segments": 9,
+            "matches": 8,
+            "iou_sum": 5.919811,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                9,
+                7
+              ]
+            ],
+            "linked_references": [
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              []
+            ],
+            "score_geometry": 9.697966542081698
+          },
+          "otsu/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "otsu/dark_on_light",
+        "rectification": "rotation",
+        "candidate_crop": [
+          225,
+          148,
+          313,
+          181
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 10,
+          "segments": 10,
+          "matches": 10,
+          "iou_sum": 7.138848,
+          "exact_layout": 1,
+          "split_glyphs": 0,
+          "merged_segments": 0,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "ms": 7.301999998162501
+        },
+        "candidate": {
+          "reference": 10,
+          "segments": 10,
+          "matches": 7,
+          "iou_sum": 4.621187,
+          "exact_layout": 0,
+          "split_glyphs": 3,
+          "merged_segments": 3,
+          "missing_glyphs": 0,
+          "parasites": 0,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "score_geometry": 12.804054077851038,
+          "ms": 151.26379999856
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 10,
+            "segments": 8,
+            "matches": 7,
+            "iou_sum": 4.593668,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 3,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                9,
+                7
+              ]
+            ],
+            "linked_references": [
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 9.66549200144578
+          },
+          "gaussien/dark_on_light": {
+            "reference": 10,
+            "segments": 10,
+            "matches": 6,
+            "iou_sum": 3.994451,
+            "exact_layout": 0,
+            "split_glyphs": 3,
+            "merged_segments": 3,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                8,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 11.901646336117269
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 10,
+            "segments": 10,
+            "matches": 6,
+            "iou_sum": 4.26028,
+            "exact_layout": 0,
+            "split_glyphs": 3,
+            "merged_segments": 3,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                8,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 12.623936751862086
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 10,
+            "segments": 10,
+            "matches": 7,
+            "iou_sum": 4.621187,
+            "exact_layout": 0,
+            "split_glyphs": 3,
+            "merged_segments": 3,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                8,
+                8
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "score_geometry": 12.804054077851038
+          },
+          "otsu/light_on_dark": {
+            "reference": 10,
+            "segments": 2,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 8,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "score_geometry": 1.7954197275641026
+          },
+          "gaussien/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 10,
+            "segments": 9,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 1,
+            "missing_glyphs": 6,
+            "parasites": 5,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [
+                0
+              ],
+              [],
+              [],
+              [],
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [],
+              [],
+              [
+                8,
+                9
+              ]
+            ],
+            "score_geometry": 6.4470663153804235
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 10,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 10,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          }
+        },
+        "chosen": "contraste_local/dark_on_light",
+        "rectification": "perspective",
+        "candidate_crop": [
+          224,
+          151,
+          314,
+          184
+        ],
+        "candidate_rows": 1
+      }
+    },
+    {
+      "image": "Cars81",
+      "text": "ROY9",
+      "detection_iou": 0.7452080338768267,
+      "detected": true,
+      "reference": {
+        "active": {
+          "reference": 4,
+          "segments": 5,
+          "matches": 1,
+          "iou_sum": 0.670405,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 1,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              2,
+              2
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            []
+          ],
+          "ms": 4.26629999128636
+        },
+        "candidate": {
+          "reference": 4,
+          "segments": 5,
+          "matches": 2,
+          "iou_sum": 1.13046,
+          "exact_layout": 0,
+          "split_glyphs": 1,
+          "merged_segments": 1,
+          "missing_glyphs": 0,
+          "parasites": 1,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "linked_references": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            []
+          ],
+          "score_geometry": 6.107940360254288,
+          "ms": 32.44070000073407
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 4,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/dark_on_light": {
+            "reference": 4,
+            "segments": 3,
+            "matches": 2,
+            "iou_sum": 1.138039,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "linked_references": [
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "score_geometry": 3.5359923822238826
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 4,
+            "segments": 5,
+            "matches": 2,
+            "iou_sum": 1.13046,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 1,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              []
+            ],
+            "score_geometry": 6.107940360254288
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 4,
+            "segments": 4,
+            "matches": 2,
+            "iou_sum": 1.10929,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "score_geometry": 5.085282615230241
+          },
+          "otsu/light_on_dark": {
+            "reference": 4,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 4,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 3,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              []
+            ],
+            "score_geometry": 3.3150593508262696
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 4,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 3,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              []
+            ],
+            "score_geometry": 3.196877789951981
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 4,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              []
+            ],
+            "score_geometry": 4.069778937517297
+          }
+        },
+        "chosen": "gaussien_fin/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          295,
+          97,
+          329,
+          128
+        ],
+        "candidate_rows": 1
+      },
+      "yolo": {
+        "active": {
+          "reference": 4,
+          "segments": 6,
+          "matches": 1,
+          "iou_sum": 0.628185,
+          "exact_layout": 0,
+          "split_glyphs": 0,
+          "merged_segments": 1,
+          "missing_glyphs": 0,
+          "parasites": 3,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              2,
+              3
+            ]
+          ],
+          "linked_references": [
+            [],
+            [],
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            []
+          ],
+          "ms": 4.5476999948732555
+        },
+        "candidate": {
+          "reference": 4,
+          "segments": 6,
+          "matches": 2,
+          "iou_sum": 1.116324,
+          "exact_layout": 0,
+          "split_glyphs": 1,
+          "merged_segments": 1,
+          "missing_glyphs": 0,
+          "parasites": 2,
+          "order_inversions": 0,
+          "pairs": [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "linked_references": [
+            [],
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            []
+          ],
+          "score_geometry": 6.420031742455588,
+          "ms": 42.34869999345392
+        },
+        "hypotheses": {
+          "otsu/dark_on_light": {
+            "reference": 4,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/dark_on_light": {
+            "reference": 4,
+            "segments": 3,
+            "matches": 2,
+            "iou_sum": 1.129673,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "linked_references": [
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "score_geometry": 3.9285004432774104
+          },
+          "gaussien_fin/dark_on_light": {
+            "reference": 4,
+            "segments": 6,
+            "matches": 2,
+            "iou_sum": 1.116324,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              []
+            ],
+            "score_geometry": 6.420031742455588
+          },
+          "contraste_local/dark_on_light": {
+            "reference": 4,
+            "segments": 4,
+            "matches": 3,
+            "iou_sum": 1.600746,
+            "exact_layout": 0,
+            "split_glyphs": 1,
+            "merged_segments": 1,
+            "missing_glyphs": 0,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "linked_references": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "score_geometry": 4.929124965632803
+          },
+          "otsu/light_on_dark": {
+            "reference": 4,
+            "segments": 0,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 0,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [],
+            "score_geometry": 0.0
+          },
+          "gaussien/light_on_dark": {
+            "reference": 4,
+            "segments": 3,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 4,
+            "parasites": 3,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              []
+            ],
+            "score_geometry": 3.162262730108968
+          },
+          "gaussien_fin/light_on_dark": {
+            "reference": 4,
+            "segments": 4,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 2,
+            "parasites": 2,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [
+                0
+              ],
+              [
+                2
+              ],
+              []
+            ],
+            "score_geometry": 3.622257122946585
+          },
+          "contraste_local/light_on_dark": {
+            "reference": 4,
+            "segments": 5,
+            "matches": 0,
+            "iou_sum": 0,
+            "exact_layout": 0,
+            "split_glyphs": 0,
+            "merged_segments": 0,
+            "missing_glyphs": 3,
+            "parasites": 4,
+            "order_inversions": 0,
+            "pairs": [],
+            "linked_references": [
+              [],
+              [],
+              [
+                0
+              ],
+              [],
+              []
+            ],
+            "score_geometry": 4.76093894239725
+          }
+        },
+        "chosen": "gaussien_fin/dark_on_light",
+        "rectification": "aucun",
+        "candidate_crop": [
+          290,
+          99,
+          329,
+          126
+        ],
+        "candidate_rows": 1
+      }
+    }
+  ],
+  "summary": {
+    "reference/active": {
+      "reference": 60,
+      "segments": 72,
+      "matches": 43,
+      "iou_sum": 29.075621,
+      "exact_layout": 3,
+      "split_glyphs": 1,
+      "merged_segments": 1,
+      "missing_glyphs": 8,
+      "parasites": 20,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.5972222222222222,
+      "recall": 0.7166666666666667,
+      "f1": 0.6515151515151515,
+      "mean_matched_iou": 0.6761772325581396,
+      "median_ms": 7.8212999942479655
+    },
+    "reference/candidate": {
+      "reference": 60,
+      "segments": 76,
+      "matches": 34,
+      "iou_sum": 23.292842999999998,
+      "exact_layout": 1,
+      "split_glyphs": 15,
+      "merged_segments": 3,
+      "missing_glyphs": 4,
+      "parasites": 7,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.4473684210526316,
+      "recall": 0.5666666666666667,
+      "f1": 0.5,
+      "mean_matched_iou": 0.6850836176470587,
+      "median_ms": 56.97089999739546
+    },
+    "yolo/active": {
+      "reference": 60,
+      "segments": 67,
+      "matches": 48,
+      "iou_sum": 32.128693999999996,
+      "exact_layout": 3,
+      "split_glyphs": 3,
+      "merged_segments": 1,
+      "missing_glyphs": 4,
+      "parasites": 9,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.7164179104477612,
+      "recall": 0.8,
+      "f1": 0.7559055118110236,
+      "mean_matched_iou": 0.6693477916666666,
+      "median_ms": 6.624700006796047
+    },
+    "yolo/candidate": {
+      "reference": 60,
+      "segments": 73,
+      "matches": 46,
+      "iou_sum": 33.01321900000001,
+      "exact_layout": 2,
+      "split_glyphs": 11,
+      "merged_segments": 5,
+      "missing_glyphs": 1,
+      "parasites": 8,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.6301369863013698,
+      "recall": 0.7666666666666667,
+      "f1": 0.6917293233082706,
+      "mean_matched_iou": 0.7176786739130436,
+      "median_ms": 59.92600000172388
+    }
+  },
+  "hypotheses": {
+    "reference/otsu/dark_on_light": {
+      "reference": 60,
+      "segments": 47,
+      "matches": 29,
+      "iou_sum": 18.777432,
+      "exact_layout": 1,
+      "split_glyphs": 7,
+      "merged_segments": 1,
+      "missing_glyphs": 20,
+      "parasites": 1,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.6170212765957447,
+      "recall": 0.48333333333333334,
+      "f1": 0.5420560747663551,
+      "mean_matched_iou": 0.6474976551724139
+    },
+    "reference/gaussien/dark_on_light": {
+      "reference": 60,
+      "segments": 63,
+      "matches": 48,
+      "iou_sum": 35.084979000000004,
+      "exact_layout": 3,
+      "split_glyphs": 7,
+      "merged_segments": 4,
+      "missing_glyphs": 4,
+      "parasites": 4,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.7619047619047619,
+      "recall": 0.8,
+      "f1": 0.7804878048780488,
+      "mean_matched_iou": 0.7309370625000001
+    },
+    "reference/gaussien_fin/dark_on_light": {
+      "reference": 60,
+      "segments": 70,
+      "matches": 50,
+      "iou_sum": 36.00341099999999,
+      "exact_layout": 3,
+      "split_glyphs": 11,
+      "merged_segments": 5,
+      "missing_glyphs": 1,
+      "parasites": 5,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "f1": 0.7692307692307693,
+      "mean_matched_iou": 0.7200682199999998
+    },
+    "reference/contraste_local/dark_on_light": {
+      "reference": 60,
+      "segments": 70,
+      "matches": 48,
+      "iou_sum": 33.881554,
+      "exact_layout": 3,
+      "split_glyphs": 10,
+      "merged_segments": 1,
+      "missing_glyphs": 4,
+      "parasites": 5,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.6857142857142857,
+      "recall": 0.8,
+      "f1": 0.7384615384615385,
+      "mean_matched_iou": 0.7058657083333334
+    },
+    "reference/otsu/light_on_dark": {
+      "reference": 60,
+      "segments": 0,
+      "matches": 0,
+      "iou_sum": 0,
+      "exact_layout": 0,
+      "split_glyphs": 0,
+      "merged_segments": 0,
+      "missing_glyphs": 60,
+      "parasites": 0,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_matched_iou": 0
+    },
+    "reference/gaussien/light_on_dark": {
+      "reference": 60,
+      "segments": 18,
+      "matches": 1,
+      "iou_sum": 0.512983,
+      "exact_layout": 0,
+      "split_glyphs": 0,
+      "merged_segments": 4,
+      "missing_glyphs": 45,
+      "parasites": 7,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.05555555555555555,
+      "recall": 0.016666666666666666,
+      "f1": 0.02564102564102564,
+      "mean_matched_iou": 0.512983
+    },
+    "reference/gaussien_fin/light_on_dark": {
+      "reference": 60,
+      "segments": 37,
+      "matches": 3,
+      "iou_sum": 1.559688,
+      "exact_layout": 0,
+      "split_glyphs": 6,
+      "merged_segments": 4,
+      "missing_glyphs": 39,
+      "parasites": 13,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.08108108108108109,
+      "recall": 0.05,
+      "f1": 0.061855670103092786,
+      "mean_matched_iou": 0.519896
+    },
+    "reference/contraste_local/light_on_dark": {
+      "reference": 60,
+      "segments": 24,
+      "matches": 2,
+      "iou_sum": 1.037315,
+      "exact_layout": 0,
+      "split_glyphs": 0,
+      "merged_segments": 2,
+      "missing_glyphs": 38,
+      "parasites": 4,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.08333333333333333,
+      "recall": 0.03333333333333333,
+      "f1": 0.047619047619047616,
+      "mean_matched_iou": 0.5186575
+    },
+    "yolo/otsu/dark_on_light": {
+      "reference": 60,
+      "segments": 48,
+      "matches": 29,
+      "iou_sum": 19.159921999999998,
+      "exact_layout": 1,
+      "split_glyphs": 4,
+      "merged_segments": 4,
+      "missing_glyphs": 18,
+      "parasites": 6,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.6041666666666666,
+      "recall": 0.48333333333333334,
+      "f1": 0.5370370370370371,
+      "mean_matched_iou": 0.6606869655172413
+    },
+    "yolo/gaussien/dark_on_light": {
+      "reference": 60,
+      "segments": 60,
+      "matches": 44,
+      "iou_sum": 32.253253,
+      "exact_layout": 3,
+      "split_glyphs": 7,
+      "merged_segments": 5,
+      "missing_glyphs": 5,
+      "parasites": 3,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.7333333333333333,
+      "recall": 0.7333333333333333,
+      "f1": 0.7333333333333333,
+      "mean_matched_iou": 0.7330284772727272
+    },
+    "yolo/gaussien_fin/dark_on_light": {
+      "reference": 60,
+      "segments": 70,
+      "matches": 46,
+      "iou_sum": 33.916243,
+      "exact_layout": 3,
+      "split_glyphs": 10,
+      "merged_segments": 5,
+      "missing_glyphs": 1,
+      "parasites": 6,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.6571428571428571,
+      "recall": 0.7666666666666667,
+      "f1": 0.7076923076923077,
+      "mean_matched_iou": 0.7373096304347826
+    },
+    "yolo/contraste_local/dark_on_light": {
+      "reference": 60,
+      "segments": 68,
+      "matches": 46,
+      "iou_sum": 32.771104,
+      "exact_layout": 2,
+      "split_glyphs": 10,
+      "merged_segments": 5,
+      "missing_glyphs": 2,
+      "parasites": 5,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.6764705882352942,
+      "recall": 0.7666666666666667,
+      "f1": 0.71875,
+      "mean_matched_iou": 0.7124153043478261
+    },
+    "yolo/otsu/light_on_dark": {
+      "reference": 60,
+      "segments": 2,
+      "matches": 0,
+      "iou_sum": 0,
+      "exact_layout": 0,
+      "split_glyphs": 0,
+      "merged_segments": 0,
+      "missing_glyphs": 58,
+      "parasites": 0,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_matched_iou": 0
+    },
+    "yolo/gaussien/light_on_dark": {
+      "reference": 60,
+      "segments": 14,
+      "matches": 0,
+      "iou_sum": 0,
+      "exact_layout": 0,
+      "split_glyphs": 0,
+      "merged_segments": 0,
+      "missing_glyphs": 59,
+      "parasites": 13,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_matched_iou": 0
+    },
+    "yolo/gaussien_fin/light_on_dark": {
+      "reference": 60,
+      "segments": 45,
+      "matches": 1,
+      "iou_sum": 0.519791,
+      "exact_layout": 0,
+      "split_glyphs": 2,
+      "merged_segments": 2,
+      "missing_glyphs": 42,
+      "parasites": 27,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.022222222222222223,
+      "recall": 0.016666666666666666,
+      "f1": 0.01904761904761905,
+      "mean_matched_iou": 0.519791
+    },
+    "yolo/contraste_local/light_on_dark": {
+      "reference": 60,
+      "segments": 11,
+      "matches": 0,
+      "iou_sum": 0,
+      "exact_layout": 0,
+      "split_glyphs": 0,
+      "merged_segments": 0,
+      "missing_glyphs": 56,
+      "parasites": 7,
+      "order_inversions": 0,
+      "plates": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "mean_matched_iou": 0
+    }
+  },
+  "chosen": {
+    "reference": {
+      "gaussien_fin/dark_on_light": 2,
+      "contraste_local/light_on_dark": 1,
+      "contraste_local/dark_on_light": 3,
+      "otsu/dark_on_light": 2,
+      "gaussien_fin/light_on_dark": 1
+    },
+    "yolo": {
+      "gaussien_fin/dark_on_light": 4,
+      "otsu/dark_on_light": 1,
+      "contraste_local/dark_on_light": 4
+    }
+  }
+}

@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project Data & Artifacts (raw/processed datasets, model weights, logs)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/yolo/*
+!data/yolo/.gitkeep
+data/plates/*
+!data/plates/.gitkeep
+data/characters/*
+!data/characters/.gitkeep
+
+models/*
+!models/.gitkeep
+*.pt
+*.onnx
+*.pkl
+*.joblib
+
+# Results & Logs (keep directory structure)
+results/figures/*
+!results/figures/.gitkeep
+runs/
+*.log
+
+# Testing & Cache
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+/data/license-plate-characters.v6i.yolov8/
+/results/.ultralytics/
+.streamlit/secrets.toml

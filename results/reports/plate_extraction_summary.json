@@ -1,0 +1,21 @@
+{
+  "padding_px": 0,
+  "predicted": {
+    "output_dir": "data/plates/predicted",
+    "total_extracted_plates": 479,
+    "by_split": {
+      "train": 332,
+      "val": 71,
+      "test": 76
+    }
+  },
+  "ground_truth": {
+    "output_dir": "data/plates/ground_truth",
+    "total_extracted_plates": 471,
+    "by_split": {
+      "train": 331,
+      "val": 67,
+      "test": 73
+    }
+  }
+}

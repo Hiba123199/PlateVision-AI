@@ -1,0 +1,1268 @@
+{
+  "method": "Streamlit AppTest file upload and button click",
+  "default": [
+    {
+      "file": "Cars1.png",
+      "reference": "PGMN112",
+      "origin": "Kaggle validation",
+      "target": {
+        "id": 1,
+        "bbox_xyxy_px": [
+          136,
+          125,
+          262,
+          158
+        ],
+        "detection_confidence": 0.765,
+        "status": "lecture_proposee",
+        "crop_size_px": [
+          126,
+          33
+        ],
+        "engine": "paddleocr",
+        "prediction": "PGMN112",
+        "accepted_text": "PGMN112",
+        "ocr_confidence": 0.9489158987998962,
+        "review_reasons": [],
+        "timing_ms": {
+          "extraction": 0.07660000119358301,
+          "preprocessing": 481.6990999970585,
+          "recognition": 104.99969999364112
+        },
+        "ocr_engines": {
+          "paddleocr": {
+            "views": {
+              "native": {
+                "text": "PGMN112",
+                "raw_lines": [
+                  "PGMN112"
+                ],
+                "confidence": 0.9489158987998962,
+                "line_count": 1,
+                "cpu_ms": 52.04520000552293
+              },
+              "opencv": {
+                "text": "PGMN112",
+                "raw_lines": [
+                  "PGMN112"
+                ],
+                "confidence": 0.9987049698829651,
+                "line_count": 1,
+                "cpu_ms": 52.95449998811819
+              }
+            },
+            "decision": {
+              "prediction": "PGMN112",
+              "published": "PGMN112",
+              "status": "lecture_proposee",
+              "reasons": [],
+              "score": 0.9489158987998962
+            }
+          }
+        }
+      },
+      "total_detections": 1,
+      "timing_ms": {
+        "detection_ms": 335.2698000089731,
+        "extraction_ms": 0.07660000119358301,
+        "preprocess_ms": 481.6990999970585,
+        "segmentation_ms": 0,
+        "recognition_ms": 104.99969999364112,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 925.4234999971231
+      },
+      "other_plates": []
+    },
+    {
+      "file": "Cars2.png",
+      "reference": null,
+      "origin": "Kaggle validation",
+      "target": {
+        "id": 1,
+        "bbox_xyxy_px": [
+          229,
+          173,
+          270,
+          195
+        ],
+        "detection_confidence": 0.7287,
+        "status": "a_verifier",
+        "crop_size_px": [
+          41,
+          22
+        ],
+        "engine": "paddleocr",
+        "prediction": "PREANUP",
+        "accepted_text": null,
+        "ocr_confidence": 0.9584430456161499,
+        "review_reasons": [
+          "vues_en_desaccord"
+        ],
+        "timing_ms": {
+          "extraction": 0.055900003644637764,
+          "preprocessing": 3.2540000102017075,
+          "recognition": 80.18820000870619
+        },
+        "ocr_engines": {
+          "paddleocr": {
+            "views": {
+              "native": {
+                "text": "PREANUP",
+                "raw_lines": [
+                  "PREANUP"
+                ],
+                "confidence": 0.9584430456161499,
+                "line_count": 1,
+                "cpu_ms": 40.18890000588726
+              },
+              "opencv": {
+                "text": "REANUP",
+                "raw_lines": [
+                  "REANUP"
+                ],
+                "confidence": 0.932607114315033,
+                "line_count": 1,
+                "cpu_ms": 39.99930000281893
+              }
+            },
+            "decision": {
+              "prediction": "PREANUP",
+              "published": null,
+              "status": "a_verifier",
+              "reasons": [
+                "vues_en_desaccord"
+              ],
+              "score": 0.9584430456161499
+            }
+          }
+        }
+      },
+      "total_detections": 1,
+      "timing_ms": {
+        "detection_ms": 68.09390000125859,
+        "extraction_ms": 0.055900003644637764,
+        "preprocess_ms": 3.2540000102017075,
+        "segmentation_ms": 0,
+        "recognition_ms": 80.18820000870619,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 154.70369999820832
+      },
+      "other_plates": []
+    },
+    {
+      "file": "Cars159.png",
+      "reference": "DL7CN5617",
+      "origin": "Kaggle validation",
+      "target": {
+        "id": 1,
+        "bbox_xyxy_px": [
+          150,
+          182,
+          259,
+          211
+        ],
+        "detection_confidence": 0.8349,
+        "status": "lecture_proposee",
+        "crop_size_px": [
+          109,
+          29
+        ],
+        "engine": "paddleocr",
+        "prediction": "DL7CN5617",
+        "accepted_text": "DL7CN5617",
+        "ocr_confidence": 0.9639566540718079,
+        "review_reasons": [],
+        "timing_ms": {
+          "extraction": 0.10720000136643648,
+          "preprocessing": 3.654700005427003,
+          "recognition": 95.23760000593029
+        },
+        "ocr_engines": {
+          "paddleocr": {
+            "views": {
+              "native": {
+                "text": "DL7CN5617",
+                "raw_lines": [
+                  "DL7C N 5617"
+                ],
+                "confidence": 0.9639566540718079,
+                "line_count": 1,
+                "cpu_ms": 49.665600003208965
+              },
+              "opencv": {
+                "text": "DL7CN5617",
+                "raw_lines": [
+                  "DL7C N 5617"
+                ],
+                "confidence": 0.9704213738441467,
+                "line_count": 1,
+                "cpu_ms": 45.572000002721325
+              }
+            },
+            "decision": {
+              "prediction": "DL7CN5617",
+              "published": "DL7CN5617",
+              "status": "lecture_proposee",
+              "reasons": [],
+              "score": 0.9639566540718079
+            }
+          }
+        }
+      },
+      "total_detections": 1,
+      "timing_ms": {
+        "detection_ms": 154.2500000068685,
+        "extraction_ms": 0.10720000136643648,
+        "preprocess_ms": 3.654700005427003,
+        "segmentation_ms": 0,
+        "recognition_ms": 95.23760000593029,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 261.1659999965923
+      },
+      "other_plates": []
+    },
+    {
+      "file": "Cars67.png",
+      "reference": "MH14BN7077",
+      "origin": "Kaggle validation",
+      "target": {
+        "id": 1,
+        "bbox_xyxy_px": [
+          195,
+          220,
+          325,
+          251
+        ],
+        "detection_confidence": 0.671,
+        "status": "lecture_proposee",
+        "crop_size_px": [
+          130,
+          31
+        ],
+        "engine": "paddleocr",
+        "prediction": "MH14BN7077",
+        "accepted_text": "MH14BN7077",
+        "ocr_confidence": 0.9885507225990295,
+        "review_reasons": [],
+        "timing_ms": {
+          "extraction": 0.06599999323952943,
+          "preprocessing": 3.772600000957027,
+          "recognition": 77.13039999362081
+        },
+        "ocr_engines": {
+          "paddleocr": {
+            "views": {
+              "native": {
+                "text": "MH14BN7077",
+                "raw_lines": [
+                  "MH 14 BN 7077"
+                ],
+                "confidence": 0.9885507225990295,
+                "line_count": 1,
+                "cpu_ms": 39.869999993243255
+              },
+              "opencv": {
+                "text": "MH14BN7077",
+                "raw_lines": [
+                  "MH 14 BN 7077"
+                ],
+                "confidence": 0.9899539351463318,
+                "line_count": 1,
+                "cpu_ms": 37.26040000037756
+              }
+            },
+            "decision": {
+              "prediction": "MH14BN7077",
+              "published": "MH14BN7077",
+              "status": "lecture_proposee",
+              "reasons": [],
+              "score": 0.9885507225990295
+            }
+          }
+        }
+      },
+      "total_detections": 1,
+      "timing_ms": {
+        "detection_ms": 136.32140000117943,
+        "extraction_ms": 0.06599999323952943,
+        "preprocess_ms": 3.772600000957027,
+        "segmentation_ms": 0,
+        "recognition_ms": 77.13039999362081,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 222.75899999658577
+      },
+      "other_plates": []
+    },
+    {
+      "file": "Cars220.png",
+      "reference": "PG55585",
+      "origin": "Kaggle validation",
+      "target": {
+        "id": 1,
+        "bbox_xyxy_px": [
+          142,
+          167,
+          186,
+          184
+        ],
+        "detection_confidence": 0.6659,
+        "status": "lecture_proposee",
+        "crop_size_px": [
+          44,
+          17
+        ],
+        "engine": "paddleocr",
+        "prediction": "P055585",
+        "accepted_text": "P055585",
+        "ocr_confidence": 0.941586434841156,
+        "review_reasons": [],
+        "timing_ms": {
+          "extraction": 0.05440000677481294,
+          "preprocessing": 3.6872000055154786,
+          "recognition": 106.65370000060648
+        },
+        "ocr_engines": {
+          "paddleocr": {
+            "views": {
+              "native": {
+                "text": "P055585",
+                "raw_lines": [
+                  "P055585"
+                ],
+                "confidence": 0.941586434841156,
+                "line_count": 1,
+                "cpu_ms": 50.55770000035409
+              },
+              "opencv": {
+                "text": "P055585",
+                "raw_lines": [
+                  "P055585"
+                ],
+                "confidence": 0.8926360011100769,
+                "line_count": 1,
+                "cpu_ms": 56.09600000025239
+              }
+            },
+            "decision": {
+              "prediction": "P055585",
+              "published": "P055585",
+              "status": "lecture_proposee",
+              "reasons": [],
+              "score": 0.941586434841156
+            }
+          }
+        }
+      },
+      "total_detections": 1,
+      "timing_ms": {
+        "detection_ms": 94.84350000275299,
+        "extraction_ms": 0.05440000677481294,
+        "preprocess_ms": 3.6872000055154786,
+        "segmentation_ms": 0,
+        "recognition_ms": 106.65370000060648,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 207.6290999975754
+      },
+      "other_plates": []
+    },
+    {
+      "file": "clio-bordeaux.jpg",
+      "vehicle": "Renault Clio à Bordeaux",
+      "target_box_normalized": [
+        0.54,
+        0.53,
+        0.73,
+        0.6
+      ],
+      "reference": "FF554MG",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio,_Bordeaux.jpg",
+      "author": "Jack Soley",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "image": "Original de Wikimedia Commons",
+      "origin": "Wikimedia Commons",
+      "target": {
+        "id": 1,
+        "bbox_xyxy_px": [
+          1909,
+          2497,
+          2512,
+          2714
+        ],
+        "detection_confidence": 0.7585,
+        "status": "a_verifier",
+        "crop_size_px": [
+          603,
+          217
+        ],
+        "engine": "paddleocr",
+        "prediction": "FF554MGG",
+        "accepted_text": null,
+        "ocr_confidence": 0.8507179617881775,
+        "review_reasons": [
+          "score_ocr_faible",
+          "vues_en_desaccord"
+        ],
+        "timing_ms": {
+          "extraction": 0.13509999553207308,
+          "preprocessing": 40.37300001073163,
+          "recognition": 110.69560000032652
+        },
+        "ocr_engines": {
+          "paddleocr": {
+            "views": {
+              "native": {
+                "text": "FF554MGG",
+                "raw_lines": [
+                  "FF-554-MG G"
+                ],
+                "confidence": 0.8507179617881775,
+                "line_count": 1,
+                "cpu_ms": 56.15109999780543
+              },
+              "opencv": {
+                "text": "FF54G",
+                "raw_lines": [
+                  "FF-54G "
+                ],
+                "confidence": 0.7740650177001953,
+                "line_count": 1,
+                "cpu_ms": 54.54450000252109
+              }
+            },
+            "decision": {
+              "prediction": "FF554MGG",
+              "published": null,
+              "status": "a_verifier",
+              "reasons": [
+                "score_ocr_faible",
+                "vues_en_desaccord"
+              ],
+              "score": 0.8507179617881775
+            }
+          }
+        }
+      },
+      "total_detections": 1,
+      "timing_ms": {
+        "detection_ms": 79.36100001097657,
+        "extraction_ms": 0.13509999553207308,
+        "preprocess_ms": 40.37300001073163,
+        "segmentation_ms": 0,
+        "recognition_ms": 110.69560000032652,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 319.29750001290813
+      },
+      "other_plates": []
+    },
+    {
+      "file": "transit-nl.jpg",
+      "vehicle": "Ford Transit à Veenendaal",
+      "target_box_normalized": [
+        0.21,
+        0.76,
+        0.33,
+        0.85
+      ],
+      "reference": "92RKH3",
+      "source": "https://commons.wikimedia.org/wiki/File:1978_Ford_Transit_(26511474304).jpg",
+      "author": "Niels de Wit",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "image": "Version 1280 px de Wikimedia Commons",
+      "origin": "Wikimedia Commons",
+      "target": {
+        "id": 1,
+        "bbox_xyxy_px": [
+          276,
+          660,
+          413,
+          718
+        ],
+        "detection_confidence": 0.6444,
+        "status": "lecture_proposee",
+        "crop_size_px": [
+          137,
+          58
+        ],
+        "engine": "paddleocr",
+        "prediction": "92RKH3",
+        "accepted_text": "92RKH3",
+        "ocr_confidence": 0.9296355247497559,
+        "review_reasons": [],
+        "timing_ms": {
+          "extraction": 0.05800000508315861,
+          "preprocessing": 6.720400007907301,
+          "recognition": 105.7470999949146
+        },
+        "ocr_engines": {
+          "paddleocr": {
+            "views": {
+              "native": {
+                "text": "92RKH3",
+                "raw_lines": [
+                  "92-RKH-3"
+                ],
+                "confidence": 0.9296355247497559,
+                "line_count": 1,
+                "cpu_ms": 53.849499992793426
+              },
+              "opencv": {
+                "text": "92RKH3",
+                "raw_lines": [
+                  "92-RKH-3"
+                ],
+                "confidence": 0.9266008138656616,
+                "line_count": 1,
+                "cpu_ms": 51.89760000212118
+              }
+            },
+            "decision": {
+              "prediction": "92RKH3",
+              "published": "92RKH3",
+              "status": "lecture_proposee",
+              "reasons": [],
+              "score": 0.9296355247497559
+            }
+          }
+        }
+      },
+      "total_detections": 3,
+      "timing_ms": {
+        "detection_ms": 104.40760001074523,
+        "extraction_ms": 0.24490001669619232,
+        "preprocess_ms": 64.16680001711939,
+        "segmentation_ms": 0,
+        "recognition_ms": 327.33899999584537,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 506.6882999963127
+      },
+      "other_plates": [
+        {
+          "id": 2,
+          "bbox_xyxy_px": [
+            0,
+            536,
+            52,
+            584
+          ],
+          "detection_confidence": 0.3923,
+          "status": "a_verifier",
+          "crop_size_px": [
+            52,
+            48
+          ],
+          "engine": "paddleocr",
+          "prediction": "XTSS",
+          "accepted_text": null,
+          "ocr_confidence": 0.8375730514526367,
+          "review_reasons": [
+            "score_ocr_faible",
+            "vues_en_desaccord",
+            "detection_fragile"
+          ],
+          "timing_ms": {
+            "extraction": 0.06920000305399299,
+            "preprocessing": 3.271100009442307,
+            "recognition": 108.82150000543334
+          },
+          "ocr_engines": {
+            "paddleocr": {
+              "views": {
+                "native": {
+                  "text": "XTSS",
+                  "raw_lines": [
+                    "-XT-SS"
+                  ],
+                  "confidence": 0.8375730514526367,
+                  "line_count": 1,
+                  "cpu_ms": 58.51630000688601
+                },
+                "opencv": {
+                  "text": "XS",
+                  "raw_lines": [
+                    "X-S"
+                  ],
+                  "confidence": 0.7256342768669128,
+                  "line_count": 1,
+                  "cpu_ms": 50.30519999854732
+                }
+              },
+              "decision": {
+                "prediction": "XTSS",
+                "published": null,
+                "status": "a_verifier",
+                "reasons": [
+                  "score_ocr_faible",
+                  "vues_en_desaccord",
+                  "detection_fragile"
+                ],
+                "score": 0.8375730514526367
+              }
+            }
+          }
+        },
+        {
+          "id": 3,
+          "bbox_xyxy_px": [
+            592,
+            233,
+            1182,
+            397
+          ],
+          "detection_confidence": 0.3269,
+          "status": "a_verifier",
+          "crop_size_px": [
+            590,
+            164
+          ],
+          "engine": "paddleocr",
+          "prediction": "DOON",
+          "accepted_text": null,
+          "ocr_confidence": 0.3161408305168152,
+          "review_reasons": [
+            "score_ocr_faible",
+            "vues_en_desaccord",
+            "detection_fragile"
+          ],
+          "timing_ms": {
+            "extraction": 0.11770000855904073,
+            "preprocessing": 54.17529999976978,
+            "recognition": 112.77039999549743
+          },
+          "ocr_engines": {
+            "paddleocr": {
+              "views": {
+                "native": {
+                  "text": "DOON",
+                  "raw_lines": [
+                    "DOON"
+                  ],
+                  "confidence": 0.3161408305168152,
+                  "line_count": 1,
+                  "cpu_ms": 57.71150000509806
+                },
+                "opencv": {
+                  "text": "MO0N",
+                  "raw_lines": [
+                    "MO0N"
+                  ],
+                  "confidence": 0.3263421654701233,
+                  "line_count": 1,
+                  "cpu_ms": 55.05889999039937
+                }
+              },
+              "decision": {
+                "prediction": "DOON",
+                "published": null,
+                "status": "a_verifier",
+                "reasons": [
+                  "score_ocr_faible",
+                  "vues_en_desaccord",
+                  "detection_fragile"
+                ],
+                "score": 0.3161408305168152
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "file": "clio-fr.jpg",
+      "vehicle": "Renault Clio IV RS de présentation",
+      "target_box_normalized": [
+        0.82,
+        0.56,
+        0.94,
+        0.73
+      ],
+      "reference": null,
+      "negative_case": "Inscription Renault Sport à la place de la plaque",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_IV_RS_rear_2013-06-15.jpg",
+      "author": "Navigator84",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "image": "Original de Wikimedia Commons",
+      "origin": "Wikimedia Commons",
+      "target": null,
+      "total_detections": 0,
+      "timing_ms": {
+        "detection_ms": 68.77399999939371,
+        "extraction_ms": 0,
+        "preprocess_ms": 0,
+        "segmentation_ms": 0,
+        "recognition_ms": 0,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 77.7315000013914
+      },
+      "other_plates": []
+    },
+    {
+      "file": "clio-tce.jpg",
+      "vehicle": "Renault Clio Dynamique TCe",
+      "target_box_normalized": [
+        0.077,
+        0.59,
+        0.207,
+        0.73
+      ],
+      "reference": null,
+      "negative_case": "Plaque masquée en jaune",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Renault_Clio_Dynamique_S_NAV_TCE_900cc_Rear.jpg",
+      "author": "Vauxford",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "image": "Original de Wikimedia Commons",
+      "origin": "Wikimedia Commons",
+      "target": {
+        "id": 1,
+        "bbox_xyxy_px": [
+          397,
+          1515,
+          922,
+          1779
+        ],
+        "detection_confidence": 0.582,
+        "status": "a_verifier",
+        "crop_size_px": [
+          525,
+          264
+        ],
+        "engine": "paddleocr",
+        "prediction": null,
+        "accepted_text": null,
+        "ocr_confidence": 0.0,
+        "review_reasons": [
+          "lecture_vide",
+          "score_ocr_faible",
+          "vues_en_desaccord"
+        ],
+        "timing_ms": {
+          "extraction": 0.1655999949434772,
+          "preprocessing": 25.63620000728406,
+          "recognition": 116.64229999587405
+        },
+        "ocr_engines": {
+          "paddleocr": {
+            "views": {
+              "native": {
+                "text": "",
+                "raw_lines": [
+                  ""
+                ],
+                "confidence": 0.0,
+                "line_count": 1,
+                "cpu_ms": 57.95820000639651
+              },
+              "opencv": {
+                "text": "I",
+                "raw_lines": [
+                  "I"
+                ],
+                "confidence": 0.41618770360946655,
+                "line_count": 1,
+                "cpu_ms": 58.684099989477545
+              }
+            },
+            "decision": {
+              "prediction": "",
+              "published": null,
+              "status": "a_verifier",
+              "reasons": [
+                "lecture_vide",
+                "score_ocr_faible",
+                "vues_en_desaccord"
+              ],
+              "score": 0.0
+            }
+          }
+        }
+      },
+      "total_detections": 1,
+      "timing_ms": {
+        "detection_ms": 137.9367000045022,
+        "extraction_ms": 0.1655999949434772,
+        "preprocess_ms": 25.63620000728406,
+        "segmentation_ms": 0,
+        "recognition_ms": 116.64229999587405,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 377.70510000700597
+      },
+      "other_plates": []
+    },
+    {
+      "file": "clio-uk.jpg",
+      "vehicle": "Renault Clio Iconic à Leamington Spa",
+      "target_box_normalized": [
+        0.13,
+        0.54,
+        0.23,
+        0.65
+      ],
+      "reference": null,
+      "negative_case": "Emplacement de la plaque vide",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_Rear.jpg",
+      "author": "Vauxford",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "image": "Original de Wikimedia Commons",
+      "origin": "Wikimedia Commons",
+      "target": null,
+      "total_detections": 0,
+      "timing_ms": {
+        "detection_ms": 105.49620000529103,
+        "extraction_ms": 0,
+        "preprocess_ms": 0,
+        "segmentation_ms": 0,
+        "recognition_ms": 0,
+        "easyocr_ms": 0,
+        "knn_ms": 0,
+        "total_ms": 190.48140000086278
+      },
+      "other_plates": []
+    }
+  ],
+  "comparison": [
+    {
+      "image": "Cars1.png",
+      "image_size_px": [
+        400,
+        248
+      ],
+      "status": "success",
+      "timing_ms": {
+        "detection_ms": 146.9022999954177,
+        "extraction_ms": 0.05,
+        "preprocess_ms": 6.823699994129129,
+        "segmentation_ms": 129.65,
+        "recognition_ms": 183.70710001909174,
+        "easyocr_ms": 291.3491000072099,
+        "knn_ms": 228.69,
+        "total_ms": 1094.7954000002937
+      },
+      "prediction_notice": "accepted_text est renseigné uniquement quand les critères OCR sont satisfaits.",
+      "plates": [
+        {
+          "id": 1,
+          "bbox_xyxy_px": [
+            136.0,
+            125.0,
+            262.0,
+            158.0
+          ],
+          "detection_confidence": 0.765,
+          "status": "lecture_proposee",
+          "crop_size_px": [
+            126,
+            33
+          ],
+          "engine": "paddleocr",
+          "prediction": "PGMN112",
+          "accepted_text": "PGMN112",
+          "ocr_confidence": 0.9489158987998962,
+          "review_reasons": [],
+          "timing_ms": {
+            "extraction": 0.05,
+            "preprocessing": 6.823699994129129,
+            "recognition": 183.70710001909174
+          },
+          "ocr_engines": {
+            "paddleocr": {
+              "views": {
+                "native": {
+                  "text": "PGMN112",
+                  "raw_lines": [
+                    "PGMN112"
+                  ],
+                  "confidence": 0.9489158987998962,
+                  "line_count": 1,
+                  "cpu_ms": 97.76620000775438
+                },
+                "opencv": {
+                  "text": "PGMN112",
+                  "raw_lines": [
+                    "PGMN112"
+                  ],
+                  "confidence": 0.9987049698829651,
+                  "line_count": 1,
+                  "cpu_ms": 85.94090001133736
+                }
+              },
+              "decision": {
+                "prediction": "PGMN112",
+                "published": "PGMN112",
+                "status": "lecture_proposee",
+                "reasons": [],
+                "score": 0.9489158987998962
+              }
+            },
+            "easyocr": {
+              "views": {
+                "native": {
+                  "text": "PGONN12",
+                  "raw_lines": [
+                    "PGoNN12"
+                  ],
+                  "confidence": 0.3773365248419862,
+                  "line_count": 1,
+                  "cpu_ms": 161.49730001052376
+                },
+                "opencv": {
+                  "text": "PGOWN12",
+                  "raw_lines": [
+                    "PGoWN12"
+                  ],
+                  "confidence": 0.26120534412989044,
+                  "line_count": 1,
+                  "cpu_ms": 129.85179999668617
+                }
+              },
+              "decision": {
+                "prediction": "PGONN12",
+                "published": null,
+                "status": "a_verifier",
+                "reasons": [
+                  "score_ocr_faible",
+                  "vues_en_desaccord"
+                ],
+                "score": 0.3773365248419862
+              }
+            }
+          },
+          "experimental_knn": {
+            "id": 1,
+            "bbox_xyxy_px": [
+              136.0,
+              125.0,
+              262.0,
+              158.0
+            ],
+            "detection_confidence": 0.765,
+            "status": "recognized",
+            "crop_size_px": [
+              126,
+              33
+            ],
+            "knn_prediction": "PG011N112",
+            "timing_ms": {
+              "extraction": 0.05,
+              "segmentation": 129.65,
+              "recognition": 228.69
+            },
+            "segmentation_coords": "normalized_plate",
+            "characters": [
+              {
+                "prediction": "P",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  40,
+                  18,
+                  33,
+                  56
+                ]
+              },
+              {
+                "prediction": "G",
+                "knn_score": 0.6705,
+                "bbox_xywh_px": [
+                  79,
+                  17,
+                  33,
+                  56
+                ]
+              },
+              {
+                "prediction": "0",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  121,
+                  29,
+                  28,
+                  31
+                ]
+              },
+              {
+                "prediction": "1",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  157,
+                  17,
+                  14,
+                  56
+                ]
+              },
+              {
+                "prediction": "1",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              },
+              {
+                "prediction": "N",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  196,
+                  17,
+                  33,
+                  56
+                ]
+              },
+              {
+                "prediction": "1",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  239,
+                  17,
+                  34,
+                  56
+                ]
+              },
+              {
+                "prediction": "1",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  278,
+                  17,
+                  33,
+                  56
+                ]
+              },
+              {
+                "prediction": "2",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  316,
+                  17,
+                  34,
+                  56
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "mode": "comparison",
+      "engine_errors": {}
+    },
+    {
+      "image": "clio-bordeaux.jpg",
+      "image_size_px": [
+        3456,
+        4608
+      ],
+      "status": "readings_to_review",
+      "timing_ms": {
+        "detection_ms": 100.79310000583064,
+        "extraction_ms": 0.18,
+        "preprocess_ms": 37.73130000627134,
+        "segmentation_ms": 21.39,
+        "recognition_ms": 97.82510000513867,
+        "easyocr_ms": 231.85320000629872,
+        "knn_ms": 19.34,
+        "total_ms": 724.9883000040427
+      },
+      "prediction_notice": "accepted_text est renseigné uniquement quand les critères OCR sont satisfaits.",
+      "plates": [
+        {
+          "id": 1,
+          "bbox_xyxy_px": [
+            1909.0,
+            2497.0,
+            2512.0,
+            2714.0
+          ],
+          "detection_confidence": 0.7585,
+          "status": "a_verifier",
+          "crop_size_px": [
+            603,
+            217
+          ],
+          "engine": "paddleocr",
+          "prediction": "FF554MGG",
+          "accepted_text": null,
+          "ocr_confidence": 0.8507179617881775,
+          "review_reasons": [
+            "score_ocr_faible",
+            "vues_en_desaccord"
+          ],
+          "timing_ms": {
+            "extraction": 0.18,
+            "preprocessing": 37.73130000627134,
+            "recognition": 97.82510000513867
+          },
+          "ocr_engines": {
+            "paddleocr": {
+              "views": {
+                "native": {
+                  "text": "FF554MGG",
+                  "raw_lines": [
+                    "FF-554-MG G"
+                  ],
+                  "confidence": 0.8507179617881775,
+                  "line_count": 1,
+                  "cpu_ms": 49.45990000851452
+                },
+                "opencv": {
+                  "text": "FF54G",
+                  "raw_lines": [
+                    "FF-54G "
+                  ],
+                  "confidence": 0.7740650177001953,
+                  "line_count": 1,
+                  "cpu_ms": 48.36519999662414
+                }
+              },
+              "decision": {
+                "prediction": "FF554MGG",
+                "published": null,
+                "status": "a_verifier",
+                "reasons": [
+                  "score_ocr_faible",
+                  "vues_en_desaccord"
+                ],
+                "score": 0.8507179617881775
+              }
+            },
+            "easyocr": {
+              "views": {
+                "native": {
+                  "text": "F5G",
+                  "raw_lines": [
+                    "F5g"
+                  ],
+                  "confidence": 0.10323348641395569,
+                  "line_count": 1,
+                  "cpu_ms": 100.39780000806786
+                },
+                "opencv": {
+                  "text": "FONG",
+                  "raw_lines": [
+                    "Fong "
+                  ],
+                  "confidence": 0.023560099313698908,
+                  "line_count": 1,
+                  "cpu_ms": 131.45539999823086
+                }
+              },
+              "decision": {
+                "prediction": "F5G",
+                "published": null,
+                "status": "a_verifier",
+                "reasons": [
+                  "score_ocr_faible",
+                  "vues_en_desaccord"
+                ],
+                "score": 0.10323348641395569
+              }
+            }
+          },
+          "experimental_knn": {
+            "id": 1,
+            "bbox_xyxy_px": [
+              1909.0,
+              2497.0,
+              2512.0,
+              2714.0
+            ],
+            "detection_confidence": 0.7585,
+            "status": "recognized",
+            "crop_size_px": [
+              603,
+              217
+            ],
+            "knn_prediction": "PP554M0",
+            "timing_ms": {
+              "extraction": 0.18,
+              "segmentation": 21.39,
+              "recognition": 19.34
+            },
+            "segmentation_coords": "normalized_plate",
+            "characters": [
+              {
+                "prediction": "P",
+                "knn_score": 0.3336,
+                "bbox_xywh_px": [
+                  4,
+                  17,
+                  47,
+                  52
+                ]
+              },
+              {
+                "prediction": "P",
+                "knn_score": 1.0,
+                "bbox_xywh_px": [
+                  51,
+                  17,
+                  36,
+                  52
+                ]
+              },
+              {
+                "prediction": "5",
+                "knn_score": 0.6684,
+                "bbox_xywh_px": [
+                  86,
+                  20,
+                  30,
+                  44
+                ]
+              },
+              {
+                "prediction": "5",
+                "knn_score": 0.6943,
+                "bbox_xywh_px": [
+                  116,
+                  17,
+                  23,
+                  42
+                ]
+              },
+              {
+                "prediction": "4",
+                "knn_score": 0.6754,
+                "bbox_xywh_px": [
+                  142,
+                  17,
+                  20,
+                  37
+                ]
+              },
+              {
+                "prediction": "M",
+                "knn_score": 0.677,
+                "bbox_xywh_px": [
+                  171,
+                  17,
+                  28,
+                  32
+                ]
+              },
+              {
+                "prediction": "0",
+                "knn_score": 0.6522,
+                "bbox_xywh_px": [
+                  200,
+                  17,
+                  21,
+                  28
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "mode": "comparison",
+      "engine_errors": {}
+    }
+  ]
+}

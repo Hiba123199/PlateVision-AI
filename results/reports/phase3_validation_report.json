@@ -1,0 +1,24 @@
+{
+  "status": "PASSED",
+  "target_char_size": [
+    32,
+    32
+  ],
+  "accepted_counts_by_split": {
+    "train": 1007,
+    "val": 176,
+    "test": 235
+  },
+  "total_accepted_characters": 1418,
+  "unique_classes_by_split": {
+    "train": 33,
+    "val": 25,
+    "test": 27
+  },
+  "plate_stem_leakage": {
+    "train_vs_val": 0,
+    "train_vs_test": 0,
+    "val_vs_test": 0
+  },
+  "errors": []
+}

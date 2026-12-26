@@ -1,0 +1,4955 @@
+{
+  "cpu_threads": 2,
+  "model_hashes": {
+    "yolo": "fcd013e811933fe1082e3a5441ab06d8307e71b58a1c0436173e133dc82c588f",
+    "knn": "9b96103573f5d1c0664059e90e67117a7c905186919aaa4bd3cb4c1f56abf7c8"
+  },
+  "confirmed_selected_engine": "paddleocr",
+  "settings": {
+    "easyocr": {
+      "mode": "native",
+      "threshold": 1.01,
+      "uncertainty": {
+        "calibration": {
+          "accepted": 0,
+          "correct": 0,
+          "views": 21,
+          "coverage": 0.0,
+          "accuracy_when_accepted": null,
+          "wrong_published": [],
+          "reasons": {
+            "score_ocr_faible": 21,
+            "vues_en_desaccord": 18
+          }
+        },
+        "confirmation": {
+          "accepted": 0,
+          "correct": 0,
+          "views": 29,
+          "coverage": 0.0,
+          "accuracy_when_accepted": null,
+          "wrong_published": [],
+          "reasons": {
+            "lecture_vide": 3,
+            "score_ocr_faible": 29,
+            "detection_fragile": 5,
+            "vues_en_desaccord": 16,
+            "longueur_atypique": 3
+          }
+        },
+        "all": {
+          "accepted": 0,
+          "correct": 0,
+          "views": 50,
+          "coverage": 0.0,
+          "accuracy_when_accepted": null,
+          "wrong_published": [],
+          "reasons": {
+            "score_ocr_faible": 50,
+            "vues_en_desaccord": 34,
+            "lecture_vide": 3,
+            "detection_fragile": 5,
+            "longueur_atypique": 3
+          }
+        }
+      }
+    },
+    "paddleocr": {
+      "mode": "native",
+      "threshold": 0.9,
+      "uncertainty": {
+        "calibration": {
+          "accepted": 10,
+          "correct": 10,
+          "views": 21,
+          "coverage": 0.47619047619047616,
+          "accuracy_when_accepted": 1.0,
+          "wrong_published": [],
+          "reasons": {
+            "score_ocr_faible": 10,
+            "vues_en_desaccord": 4
+          }
+        },
+        "confirmation": {
+          "accepted": 14,
+          "correct": 13,
+          "views": 29,
+          "coverage": 0.4827586206896552,
+          "accuracy_when_accepted": 0.9285714285714286,
+          "wrong_published": [
+            {
+              "plate": "Cars220_gt_0",
+              "prediction": "P055585",
+              "truth": "PG55585"
+            }
+          ],
+          "reasons": {
+            "lecture_vide": 3,
+            "score_ocr_faible": 14,
+            "detection_fragile": 5,
+            "vues_en_desaccord": 7,
+            "longueur_atypique": 2
+          }
+        },
+        "all": {
+          "accepted": 24,
+          "correct": 23,
+          "views": 50,
+          "coverage": 0.48,
+          "accuracy_when_accepted": 0.9583333333333334,
+          "wrong_published": [
+            {
+              "plate": "Cars220_gt_0",
+              "prediction": "P055585",
+              "truth": "PG55585"
+            }
+          ],
+          "reasons": {
+            "score_ocr_faible": 24,
+            "lecture_vide": 3,
+            "detection_fragile": 5,
+            "vues_en_desaccord": 11,
+            "longueur_atypique": 2
+          }
+        }
+      }
+    }
+  },
+  "scores": {
+    "knn": {
+      "calibration": {
+        "plates": 21,
+        "registrations": 12,
+        "exact": 2,
+        "cer": 0.6274509803921569,
+        "group_exact": 0.16666666666666666,
+        "group_cer": 0.5906024531024531,
+        "over": 10,
+        "under": 7,
+        "correct_length": 4,
+        "registrations_any_exact": 2,
+        "registrations_all_exact": 2,
+        "edits": 96,
+        "substitutions": 49,
+        "deletions": 32,
+        "insertions": 15
+      },
+      "confirmation": {
+        "plates": 29,
+        "registrations": 18,
+        "exact": 4,
+        "cer": 0.5577889447236181,
+        "group_exact": 0.1111111111111111,
+        "group_cer": 0.7143738977072309,
+        "over": 14,
+        "under": 3,
+        "correct_length": 12,
+        "registrations_any_exact": 2,
+        "registrations_all_exact": 2,
+        "edits": 111,
+        "substitutions": 63,
+        "deletions": 25,
+        "insertions": 23
+      },
+      "all": {
+        "plates": 50,
+        "registrations": 30,
+        "exact": 6,
+        "cer": 0.5880681818181818,
+        "group_exact": 0.13333333333333333,
+        "group_cer": 0.6648653198653199,
+        "over": 24,
+        "under": 10,
+        "correct_length": 16,
+        "registrations_any_exact": 4,
+        "registrations_all_exact": 4,
+        "edits": 207,
+        "substitutions": 112,
+        "deletions": 57,
+        "insertions": 38
+      }
+    },
+    "easyocr": {
+      "native": {
+        "calibration": {
+          "plates": 21,
+          "registrations": 12,
+          "exact": 2,
+          "cer": 0.45751633986928103,
+          "group_exact": 0.08333333333333333,
+          "group_cer": 0.5488546176046176,
+          "over": 4,
+          "under": 5,
+          "correct_length": 12,
+          "registrations_any_exact": 1,
+          "registrations_all_exact": 1,
+          "edits": 70,
+          "substitutions": 56,
+          "deletions": 10,
+          "insertions": 4
+        },
+        "confirmation": {
+          "plates": 29,
+          "registrations": 18,
+          "exact": 5,
+          "cer": 0.4472361809045226,
+          "group_exact": 0.05555555555555555,
+          "group_cer": 0.5851851851851851,
+          "over": 6,
+          "under": 10,
+          "correct_length": 13,
+          "registrations_any_exact": 1,
+          "registrations_all_exact": 1,
+          "edits": 89,
+          "substitutions": 41,
+          "deletions": 41,
+          "insertions": 7
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 7,
+          "cer": 0.45170454545454547,
+          "group_exact": 0.06666666666666667,
+          "group_cer": 0.5706529581529582,
+          "over": 10,
+          "under": 15,
+          "correct_length": 25,
+          "registrations_any_exact": 2,
+          "registrations_all_exact": 2,
+          "edits": 159,
+          "substitutions": 97,
+          "deletions": 51,
+          "insertions": 11
+        }
+      },
+      "opencv": {
+        "calibration": {
+          "plates": 21,
+          "registrations": 12,
+          "exact": 1,
+          "cer": 0.6339869281045751,
+          "group_exact": 0.08333333333333333,
+          "group_cer": 0.6437950937950938,
+          "over": 5,
+          "under": 6,
+          "correct_length": 10,
+          "registrations_any_exact": 1,
+          "registrations_all_exact": 1,
+          "edits": 97,
+          "substitutions": 56,
+          "deletions": 15,
+          "insertions": 26
+        },
+        "confirmation": {
+          "plates": 29,
+          "registrations": 18,
+          "exact": 5,
+          "cer": 0.4271356783919598,
+          "group_exact": 0.05555555555555555,
+          "group_cer": 0.5825837742504408,
+          "over": 4,
+          "under": 10,
+          "correct_length": 15,
+          "registrations_any_exact": 1,
+          "registrations_all_exact": 1,
+          "edits": 85,
+          "substitutions": 39,
+          "deletions": 41,
+          "insertions": 5
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 6,
+          "cer": 0.5170454545454546,
+          "group_exact": 0.06666666666666667,
+          "group_cer": 0.6070683020683021,
+          "over": 9,
+          "under": 16,
+          "correct_length": 25,
+          "registrations_any_exact": 2,
+          "registrations_all_exact": 2,
+          "edits": 182,
+          "substitutions": 95,
+          "deletions": 56,
+          "insertions": 31
+        }
+      }
+    },
+    "paddleocr": {
+      "native": {
+        "calibration": {
+          "plates": 21,
+          "registrations": 12,
+          "exact": 13,
+          "cer": 0.08496732026143791,
+          "group_exact": 0.6666666666666666,
+          "group_cer": 0.0831439393939394,
+          "over": 0,
+          "under": 2,
+          "correct_length": 19,
+          "registrations_any_exact": 8,
+          "registrations_all_exact": 8,
+          "edits": 13,
+          "substitutions": 7,
+          "deletions": 4,
+          "insertions": 2
+        },
+        "confirmation": {
+          "plates": 29,
+          "registrations": 18,
+          "exact": 16,
+          "cer": 0.22613065326633167,
+          "group_exact": 0.5,
+          "group_cer": 0.2630952380952381,
+          "over": 1,
+          "under": 11,
+          "correct_length": 17,
+          "registrations_any_exact": 9,
+          "registrations_all_exact": 9,
+          "edits": 45,
+          "substitutions": 9,
+          "deletions": 34,
+          "insertions": 2
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 29,
+          "cer": 0.16477272727272727,
+          "group_exact": 0.5666666666666667,
+          "group_cer": 0.1911147186147186,
+          "over": 1,
+          "under": 13,
+          "correct_length": 36,
+          "registrations_any_exact": 17,
+          "registrations_all_exact": 17,
+          "edits": 58,
+          "substitutions": 16,
+          "deletions": 38,
+          "insertions": 4
+        }
+      },
+      "opencv": {
+        "calibration": {
+          "plates": 21,
+          "registrations": 12,
+          "exact": 11,
+          "cer": 0.22875816993464052,
+          "group_exact": 0.5833333333333334,
+          "group_cer": 0.20159632034632033,
+          "over": 3,
+          "under": 1,
+          "correct_length": 17,
+          "registrations_any_exact": 7,
+          "registrations_all_exact": 7,
+          "edits": 35,
+          "substitutions": 6,
+          "deletions": 4,
+          "insertions": 25
+        },
+        "confirmation": {
+          "plates": 29,
+          "registrations": 18,
+          "exact": 19,
+          "cer": 0.19597989949748743,
+          "group_exact": 0.5555555555555556,
+          "group_cer": 0.259457671957672,
+          "over": 1,
+          "under": 8,
+          "correct_length": 20,
+          "registrations_any_exact": 10,
+          "registrations_all_exact": 10,
+          "edits": 39,
+          "substitutions": 5,
+          "deletions": 31,
+          "insertions": 3
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 30,
+          "cer": 0.21022727272727273,
+          "group_exact": 0.5666666666666667,
+          "group_cer": 0.2363131313131313,
+          "over": 4,
+          "under": 9,
+          "correct_length": 37,
+          "registrations_any_exact": 17,
+          "registrations_all_exact": 17,
+          "edits": 74,
+          "substitutions": 11,
+          "deletions": 35,
+          "insertions": 28
+        }
+      }
+    }
+  },
+  "timings": {
+    "yolo": {
+      "n": 50,
+      "p50_ms": 81.0609000036493,
+      "p95_ms": 105.77292499656322
+    },
+    "knn_crop": {
+      "n": 47,
+      "p50_ms": 33.488099987152964,
+      "p95_ms": 45.62688000150956
+    },
+    "knn_total": {
+      "n": 50,
+      "p50_ms": 112.27884999971138,
+      "p95_ms": 155.7495399967592
+    },
+    "easyocr": {
+      "one_view_crop": {
+        "n": 47,
+        "p50_ms": 89.016800004174,
+        "p95_ms": 153.27251000126122
+      },
+      "two_views_crop": {
+        "n": 47,
+        "p50_ms": 197.431399996276,
+        "p95_ms": 400.1890999948953
+      },
+      "two_views_total": {
+        "n": 50,
+        "p50_ms": 276.65535001142416,
+        "p95_ms": 475.05345500103414
+      },
+      "initialization_ms": 499.3821999960346
+    },
+    "paddleocr": {
+      "one_view_crop": {
+        "n": 47,
+        "p50_ms": 42.31930000241846,
+        "p95_ms": 84.79136999812907
+      },
+      "two_views_crop": {
+        "n": 47,
+        "p50_ms": 118.4435999894049,
+        "p95_ms": 181.68731999176077
+      },
+      "two_views_total": {
+        "n": 50,
+        "p50_ms": 190.84130000555888,
+        "p95_ms": 298.70044999406673
+      },
+      "initialization_ms": 663.3728999877349
+    }
+  },
+  "matched_validation_views": 47,
+  "confirmation_mean_group_cer_delta_ci95": [
+    -0.6849239417989418,
+    -0.21057539682539692
+  ],
+  "per_plate": [
+    {
+      "plate": "Cars107_gt_0",
+      "text": "MH20BQ20",
+      "status": "readable",
+      "stem": "Cars107",
+      "gt_bbox": [
+        141,
+        113,
+        311,
+        164
+      ],
+      "partition": "calibration",
+      "yolo_ms": 95.47410000232048,
+      "confidence": 0.6704,
+      "iou": 0.8648776182024243,
+      "bbox_xyxy": [
+        153,
+        115,
+        312,
+        165
+      ],
+      "crop_size": [
+        159,
+        50
+      ],
+      "extract_ms": 0.09499999578110874,
+      "knn_ms": 87.34449998883065,
+      "knn": "B3",
+      "segments": 2,
+      "prepared": {
+        "native": {
+          "ms": 0.28730000485666096,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 381.61359999503475,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "MH2O80Z0",
+            "raw_lines": [
+              "Mh2o80z0"
+            ],
+            "confidence": 0.2141164683524488,
+            "line_count": 1,
+            "cpu_ms": 114.42909999459516
+          },
+          "opencv": {
+            "text": "MHEO80Z0",
+            "raw_lines": [
+              "Mheo80z0"
+            ],
+            "confidence": 0.19236139588419596,
+            "line_count": 1,
+            "cpu_ms": 90.29399999417365
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "MH20BG20",
+            "raw_lines": [
+              "MH 20 BG 20"
+            ],
+            "confidence": 0.8489351272583008,
+            "line_count": 1,
+            "cpu_ms": 54.41819998668507
+          },
+          "opencv": {
+            "text": "MH20BG20",
+            "raw_lines": [
+              "MH 20 BG 20"
+            ],
+            "confidence": 0.8254369497299194,
+            "line_count": 1,
+            "cpu_ms": 40.23169999709353
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars114_gt_0",
+      "text": "AP29BP585",
+      "status": "readable",
+      "stem": "Cars114",
+      "gt_bbox": [
+        7,
+        16,
+        493,
+        256
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 85.1128000067547,
+      "confidence": 0.0,
+      "iou": 0.0,
+      "bbox_xyxy": null,
+      "crop_size": null,
+      "extract_ms": 0.0,
+      "knn_ms": 0.0,
+      "knn": "",
+      "segments": 0,
+      "prepared": {
+        "native": null,
+        "opencv": null
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          },
+          "opencv": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          },
+          "opencv": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars131_gt_0",
+      "text": "AP29BP585",
+      "status": "readable",
+      "stem": "Cars131",
+      "gt_bbox": [
+        19,
+        29,
+        497,
+        245
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 93.2699999975739,
+      "confidence": 0.0,
+      "iou": 0.0,
+      "bbox_xyxy": null,
+      "crop_size": null,
+      "extract_ms": 0.0,
+      "knn_ms": 0.0,
+      "knn": "",
+      "segments": 0,
+      "prepared": {
+        "native": null,
+        "opencv": null
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          },
+          "opencv": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          },
+          "opencv": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars149_gt_0",
+      "text": "7VIG263",
+      "status": "readable",
+      "stem": "Cars149",
+      "gt_bbox": [
+        212,
+        182,
+        245,
+        203
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 87.43739999772515,
+      "confidence": 0.7033,
+      "iou": 0.8574366663679528,
+      "bbox_xyxy": [
+        211,
+        182,
+        242,
+        203
+      ],
+      "crop_size": [
+        31,
+        21
+      ],
+      "extract_ms": 0.04430000262800604,
+      "knn_ms": 31.93150000879541,
+      "knn": "7V16269",
+      "segments": 7,
+      "prepared": {
+        "native": {
+          "ms": 0.18659999477677047,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.043500001193024,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "BVI6ZSJ",
+            "raw_lines": [
+              "bvi6zsj"
+            ],
+            "confidence": 0.03732391331572744,
+            "line_count": 1,
+            "cpu_ms": 145.9538000053726
+          },
+          "opencv": {
+            "text": "BVI6Z6O",
+            "raw_lines": [
+              "bvi6z6o"
+            ],
+            "confidence": 0.051024615227655085,
+            "line_count": 1,
+            "cpu_ms": 108.89369998767506
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "7VIG263",
+            "raw_lines": [
+              "7VI G263"
+            ],
+            "confidence": 0.6154363751411438,
+            "line_count": 1,
+            "cpu_ms": 52.87790000147652
+          },
+          "opencv": {
+            "text": "7VIG263",
+            "raw_lines": [
+              "7VI G263"
+            ],
+            "confidence": 0.6056780815124512,
+            "line_count": 1,
+            "cpu_ms": 47.994299995480105
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars153_gt_0",
+      "text": "MH20BQ20",
+      "status": "readable",
+      "stem": "Cars153",
+      "gt_bbox": [
+        146,
+        118,
+        311,
+        170
+      ],
+      "partition": "calibration",
+      "yolo_ms": 85.06630000192672,
+      "confidence": 0.6704,
+      "iou": 0.8152220726212944,
+      "bbox_xyxy": [
+        153,
+        115,
+        312,
+        165
+      ],
+      "crop_size": [
+        159,
+        50
+      ],
+      "extract_ms": 0.053800002206116915,
+      "knn_ms": 23.48800000618212,
+      "knn": "B3",
+      "segments": 2,
+      "prepared": {
+        "native": {
+          "ms": 0.2119999990100041,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.7868999865604565,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "MH2O80Z0",
+            "raw_lines": [
+              "Mh2o80z0"
+            ],
+            "confidence": 0.2141164683524488,
+            "line_count": 1,
+            "cpu_ms": 85.43700000154786
+          },
+          "opencv": {
+            "text": "MHEO80Z0",
+            "raw_lines": [
+              "Mheo80z0"
+            ],
+            "confidence": 0.19236139588419596,
+            "line_count": 1,
+            "cpu_ms": 100.19240000110585
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "MH20BG20",
+            "raw_lines": [
+              "MH 20 BG 20"
+            ],
+            "confidence": 0.8489351272583008,
+            "line_count": 1,
+            "cpu_ms": 55.355900010908954
+          },
+          "opencv": {
+            "text": "MH20BG20",
+            "raw_lines": [
+              "MH 20 BG 20"
+            ],
+            "confidence": 0.8254369497299194,
+            "line_count": 1,
+            "cpu_ms": 41.50669999944512
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars159_gt_0",
+      "text": "DL7CN5617",
+      "status": "readable",
+      "stem": "Cars159",
+      "gt_bbox": [
+        149,
+        184,
+        261,
+        211
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 86.17760000925045,
+      "confidence": 0.8349,
+      "iou": 0.9006999277635745,
+      "bbox_xyxy": [
+        150,
+        182,
+        259,
+        211
+      ],
+      "crop_size": [
+        109,
+        29
+      ],
+      "extract_ms": 0.044199987314641476,
+      "knn_ms": 46.05910000100266,
+      "knn": "1DL7CN5617",
+      "segments": 10,
+      "prepared": {
+        "native": {
+          "ms": 0.24310000299010426,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.105799995362759,
+          "rectification": "aucun",
+          "side_trim": [
+            5,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "DLZCN56171",
+            "raw_lines": [
+              "DLZC N 56171"
+            ],
+            "confidence": 0.3328327857807006,
+            "line_count": 1,
+            "cpu_ms": 85.44350000738632
+          },
+          "opencv": {
+            "text": "DLZCN5617",
+            "raw_lines": [
+              "DLZC N 5617"
+            ],
+            "confidence": 0.6701661384480345,
+            "line_count": 1,
+            "cpu_ms": 97.08520000276621
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "DL7CN5617",
+            "raw_lines": [
+              "DL7C N 5617"
+            ],
+            "confidence": 0.9639566540718079,
+            "line_count": 1,
+            "cpu_ms": 38.85040000022855
+          },
+          "opencv": {
+            "text": "DL7CN5617",
+            "raw_lines": [
+              "DL7C N 5617"
+            ],
+            "confidence": 0.9704213738441467,
+            "line_count": 1,
+            "cpu_ms": 40.87890000664629
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars160_gt_0",
+      "text": "007PLATECOM",
+      "status": "readable",
+      "stem": "Cars160",
+      "gt_bbox": [
+        209,
+        137,
+        281,
+        174
+      ],
+      "partition": "calibration",
+      "yolo_ms": 89.27789999870583,
+      "confidence": 0.7285,
+      "iou": 0.8523318561744626,
+      "bbox_xyxy": [
+        210,
+        137,
+        283,
+        171
+      ],
+      "crop_size": [
+        73,
+        34
+      ],
+      "extract_ms": 0.04389999958220869,
+      "knn_ms": 37.6615999994101,
+      "knn": "DMA1E0D1",
+      "segments": 8,
+      "prepared": {
+        "native": {
+          "ms": 0.17880000814329833,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 7.622700009960681,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "WPLATECOV",
+            "raw_lines": [
+              "WpLatecov"
+            ],
+            "confidence": 0.09077133244024806,
+            "line_count": 1,
+            "cpu_ms": 155.0470999936806
+          },
+          "opencv": {
+            "text": "WPLATECOH",
+            "raw_lines": [
+              "WpLatecoh"
+            ],
+            "confidence": 0.08981983496731377,
+            "line_count": 1,
+            "cpu_ms": 142.4136000132421
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "0O7PLATTECO",
+            "raw_lines": [
+              "0O7PLATTE.CO"
+            ],
+            "confidence": 0.7883005142211914,
+            "line_count": 1,
+            "cpu_ms": 38.60490000806749
+          },
+          "opencv": {
+            "text": "0O7PLATTECO",
+            "raw_lines": [
+              "0O7PLATTE.CO"
+            ],
+            "confidence": 0.7708017230033875,
+            "line_count": 1,
+            "cpu_ms": 56.77579999610316
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars165_gt_0",
+      "text": "TN21AU1153",
+      "status": "readable",
+      "stem": "Cars165",
+      "gt_bbox": [
+        209,
+        217,
+        293,
+        254
+      ],
+      "partition": "calibration",
+      "yolo_ms": 96.89230000367388,
+      "confidence": 0.6735,
+      "iou": 0.6293234758702679,
+      "bbox_xyxy": [
+        218,
+        215,
+        287,
+        247
+      ],
+      "crop_size": [
+        69,
+        32
+      ],
+      "extract_ms": 0.044200001866556704,
+      "knn_ms": 42.12790000019595,
+      "knn": "1NNBNAW1N53",
+      "segments": 11,
+      "prepared": {
+        "native": {
+          "ms": 0.17299999308306724,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.2930999954696745,
+          "rectification": "rotation",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "WNZINV8U60",
+            "raw_lines": [
+              "WNzinv 8u60"
+            ],
+            "confidence": 0.004601491207827017,
+            "line_count": 1,
+            "cpu_ms": 137.08069999120198
+          },
+          "opencv": {
+            "text": "WIVUB",
+            "raw_lines": [
+              "Wivub"
+            ],
+            "confidence": 0.10260663485650569,
+            "line_count": 1,
+            "cpu_ms": 92.70690000266768
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "TN21AU153",
+            "raw_lines": [
+              "TN21AU 153"
+            ],
+            "confidence": 0.9269030690193176,
+            "line_count": 1,
+            "cpu_ms": 34.77199999906588
+          },
+          "opencv": {
+            "text": "TN21A153",
+            "raw_lines": [
+              "TN21 A 153"
+            ],
+            "confidence": 0.8911293745040894,
+            "line_count": 1,
+            "cpu_ms": 51.517799991415814
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars167_gt_0",
+      "text": "15LK10898",
+      "status": "readable",
+      "stem": "Cars167",
+      "gt_bbox": [
+        176,
+        254,
+        327,
+        285
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 84.28910000657197,
+      "confidence": 0.7303,
+      "iou": 0.8383160165041541,
+      "bbox_xyxy": [
+        180,
+        253,
+        325,
+        290
+      ],
+      "crop_size": [
+        145,
+        37
+      ],
+      "extract_ms": 0.04680000711232424,
+      "knn_ms": 43.74370000732597,
+      "knn": "15LK10898",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.27319999935571104,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 7.353100008913316,
+          "rectification": "aucun",
+          "side_trim": [
+            13,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "H5LK10898",
+            "raw_lines": [
+              "-h5-LK-10898 "
+            ],
+            "confidence": 0.21428666496021828,
+            "line_count": 1,
+            "cpu_ms": 93.72459999576677
+          },
+          "opencv": {
+            "text": "15LK108981",
+            "raw_lines": [
+              "15-LK-108981"
+            ],
+            "confidence": 0.5849404967003147,
+            "line_count": 1,
+            "cpu_ms": 166.8710999947507
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "50L10898",
+            "raw_lines": [
+              "50L-10898"
+            ],
+            "confidence": 0.5892806053161621,
+            "line_count": 1,
+            "cpu_ms": 36.016900005051866
+          },
+          "opencv": {
+            "text": "15LK10898",
+            "raw_lines": [
+              "15-LK-10898"
+            ],
+            "confidence": 0.938361406326294,
+            "line_count": 1,
+            "cpu_ms": 54.04449999332428
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars170_gt_0",
+      "text": "983",
+      "status": "readable",
+      "stem": "Cars170",
+      "gt_bbox": [
+        318,
+        190,
+        346,
+        224
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 88.14999999594875,
+      "confidence": 0.4144,
+      "iou": 0.6032406541992776,
+      "bbox_xyxy": [
+        312,
+        192,
+        349,
+        232
+      ],
+      "crop_size": [
+        37,
+        40
+      ],
+      "extract_ms": 0.048699992476031184,
+      "knn_ms": 22.014299989677966,
+      "knn": "3BD1",
+      "segments": 4,
+      "prepared": {
+        "native": {
+          "ms": 0.10200000542681664,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.639899998437613,
+          "rectification": "rotation",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "E",
+            "raw_lines": [
+              "E"
+            ],
+            "confidence": 0.2535886482391483,
+            "line_count": 1,
+            "cpu_ms": 52.19499999657273
+          },
+          "opencv": {
+            "text": "E",
+            "raw_lines": [
+              "E"
+            ],
+            "confidence": 0.4516043356476338,
+            "line_count": 1,
+            "cpu_ms": 110.8929000038188
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "F",
+            "raw_lines": [
+              "F"
+            ],
+            "confidence": 0.37387698888778687,
+            "line_count": 1,
+            "cpu_ms": 44.65080000227317
+          },
+          "opencv": {
+            "text": "R",
+            "raw_lines": [
+              "R"
+            ],
+            "confidence": 0.28081491589546204,
+            "line_count": 1,
+            "cpu_ms": 54.803199993330054
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars192_gt_0",
+      "text": "E4GLE",
+      "status": "readable",
+      "stem": "Cars192",
+      "gt_bbox": [
+        108,
+        150,
+        211,
+        173
+      ],
+      "partition": "calibration",
+      "yolo_ms": 87.23119999922346,
+      "confidence": 0.7992,
+      "iou": 0.8414808557290059,
+      "bbox_xyxy": [
+        106,
+        150,
+        207,
+        176
+      ],
+      "crop_size": [
+        101,
+        26
+      ],
+      "extract_ms": 0.04709999484475702,
+      "knn_ms": 31.22859999712091,
+      "knn": "E4GLE",
+      "segments": 5,
+      "prepared": {
+        "native": {
+          "ms": 0.2911000046879053,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.547599994111806,
+          "rectification": "aucun",
+          "side_trim": [
+            11,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "0E4GLE",
+            "raw_lines": [
+              "0E4 GLE"
+            ],
+            "confidence": 0.5872511139723792,
+            "line_count": 1,
+            "cpu_ms": 120.12800000957213
+          },
+          "opencv": {
+            "text": "E4GLE",
+            "raw_lines": [
+              "E4 GLE"
+            ],
+            "confidence": 0.8313618418322811,
+            "line_count": 1,
+            "cpu_ms": 133.1415000022389
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "E4GLE",
+            "raw_lines": [
+              "E4 GLE"
+            ],
+            "confidence": 0.9908158183097839,
+            "line_count": 1,
+            "cpu_ms": 44.11219999019522
+          },
+          "opencv": {
+            "text": "E4GLE",
+            "raw_lines": [
+              "E4 GLE"
+            ],
+            "confidence": 0.9892818331718445,
+            "line_count": 1,
+            "cpu_ms": 69.49270000040997
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars19_gt_0",
+      "text": "AFR2011",
+      "status": "readable",
+      "stem": "Cars19",
+      "gt_bbox": [
+        148,
+        195,
+        221,
+        232
+      ],
+      "partition": "calibration",
+      "yolo_ms": 83.59270000073593,
+      "confidence": 0.6292,
+      "iou": 0.8297153198489958,
+      "bbox_xyxy": [
+        147,
+        197,
+        221,
+        229
+      ],
+      "crop_size": [
+        74,
+        32
+      ],
+      "extract_ms": 0.04220000118948519,
+      "knn_ms": 33.488099987152964,
+      "knn": "AEH2011",
+      "segments": 7,
+      "prepared": {
+        "native": {
+          "ms": 0.1807999942684546,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 7.237900004838593,
+          "rectification": "rotation",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "AFR2011",
+            "raw_lines": [
+              "AFR2011"
+            ],
+            "confidence": 0.9973474464932369,
+            "line_count": 1,
+            "cpu_ms": 83.84760000626557
+          },
+          "opencv": {
+            "text": "LAFR2011EON0RSROHI",
+            "raw_lines": [
+              "LAFR 2011",
+              "eon 0rsroh i"
+            ],
+            "confidence": 0.0002895067148961744,
+            "line_count": 2,
+            "cpu_ms": 372.94739999924786
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "AFR2011",
+            "raw_lines": [
+              "AFR 201 1"
+            ],
+            "confidence": 0.6269317269325256,
+            "line_count": 1,
+            "cpu_ms": 49.24419999588281
+          },
+          "opencv": {
+            "text": "AFR2011GOVTOFSINDH",
+            "raw_lines": [
+              "AFR-2011",
+              "GOVT OF SINDH"
+            ],
+            "confidence": 0.9511492848396301,
+            "line_count": 2,
+            "cpu_ms": 158.94760000810493
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars1_gt_0",
+      "text": "PGMN112",
+      "status": "readable",
+      "stem": "Cars1",
+      "gt_bbox": [
+        134,
+        128,
+        262,
+        160
+      ],
+      "partition": "calibration",
+      "yolo_ms": 91.87229999224655,
+      "confidence": 0.765,
+      "iou": 0.8475073513975062,
+      "bbox_xyxy": [
+        136,
+        125,
+        262,
+        158
+      ],
+      "crop_size": [
+        126,
+        33
+      ],
+      "extract_ms": 0.04270000499673188,
+      "knn_ms": 42.828000005101785,
+      "knn": "PG011N112",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.27180000324733555,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.59959999716375,
+          "rectification": "perspective",
+          "side_trim": [
+            3,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "PGONN12",
+            "raw_lines": [
+              "PGoNN12"
+            ],
+            "confidence": 0.3773365248419862,
+            "line_count": 1,
+            "cpu_ms": 91.0639999929117
+          },
+          "opencv": {
+            "text": "PGOWN12",
+            "raw_lines": [
+              "PGoWN12"
+            ],
+            "confidence": 0.26120534412989044,
+            "line_count": 1,
+            "cpu_ms": 101.49600000295322
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "PGMN112",
+            "raw_lines": [
+              "PGMN112"
+            ],
+            "confidence": 0.9489158987998962,
+            "line_count": 1,
+            "cpu_ms": 42.04749999917112
+          },
+          "opencv": {
+            "text": "PGMN112",
+            "raw_lines": [
+              "PGMN112"
+            ],
+            "confidence": 0.9987049698829651,
+            "line_count": 1,
+            "cpu_ms": 80.45559999300167
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars213_gt_0",
+      "text": "DID2",
+      "status": "readable",
+      "stem": "Cars213",
+      "gt_bbox": [
+        150,
+        160,
+        233,
+        194
+      ],
+      "partition": "calibration",
+      "yolo_ms": 107.70589999447111,
+      "confidence": 0.7535,
+      "iou": 0.8638476128270509,
+      "bbox_xyxy": [
+        146,
+        159,
+        231,
+        197
+      ],
+      "crop_size": [
+        85,
+        38
+      ],
+      "extract_ms": 0.04780000017490238,
+      "knn_ms": 20.019799994770437,
+      "knn": "71",
+      "segments": 2,
+      "prepared": {
+        "native": {
+          "ms": 0.18069999350700527,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.570799999986775,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "02G",
+            "raw_lines": [
+              "02g "
+            ],
+            "confidence": 0.1753215789794922,
+            "line_count": 1,
+            "cpu_ms": 63.38809999579098
+          },
+          "opencv": {
+            "text": "DIDL2A",
+            "raw_lines": [
+              "did",
+              "L2A"
+            ],
+            "confidence": 0.4015354209659677,
+            "line_count": 2,
+            "cpu_ms": 204.7679999959655
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "D2D",
+            "raw_lines": [
+              "D2D"
+            ],
+            "confidence": 0.5411917567253113,
+            "line_count": 1,
+            "cpu_ms": 57.46080000244547
+          },
+          "opencv": {
+            "text": "DIDL2",
+            "raw_lines": [
+              "DID",
+              "L2"
+            ],
+            "confidence": 0.9540610313415527,
+            "line_count": 2,
+            "cpu_ms": 127.0683999900939
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars217_gt_0",
+      "text": "AFR2011",
+      "status": "readable",
+      "stem": "Cars217",
+      "gt_bbox": [
+        149,
+        196,
+        223,
+        231
+      ],
+      "partition": "calibration",
+      "yolo_ms": 85.46370000112802,
+      "confidence": 0.6292,
+      "iou": 0.8430149341200567,
+      "bbox_xyxy": [
+        147,
+        197,
+        221,
+        229
+      ],
+      "crop_size": [
+        74,
+        32
+      ],
+      "extract_ms": 0.036299999919719994,
+      "knn_ms": 32.25170000223443,
+      "knn": "AEH2011",
+      "segments": 7,
+      "prepared": {
+        "native": {
+          "ms": 0.1765999913914129,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 8.464400001685135,
+          "rectification": "rotation",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "AFR2011",
+            "raw_lines": [
+              "AFR2011"
+            ],
+            "confidence": 0.9973474464932369,
+            "line_count": 1,
+            "cpu_ms": 73.36599999689497
+          },
+          "opencv": {
+            "text": "LAFR2011EON0RSROHI",
+            "raw_lines": [
+              "LAFR 2011",
+              "eon 0rsroh i"
+            ],
+            "confidence": 0.0002895067148961744,
+            "line_count": 2,
+            "cpu_ms": 335.5689000018174
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "AFR2011",
+            "raw_lines": [
+              "AFR 201 1"
+            ],
+            "confidence": 0.6269317269325256,
+            "line_count": 1,
+            "cpu_ms": 41.3708999985829
+          },
+          "opencv": {
+            "text": "AFR2011GOVTOFSINDH",
+            "raw_lines": [
+              "AFR-2011",
+              "GOVT OF SINDH"
+            ],
+            "confidence": 0.9511492848396301,
+            "line_count": 2,
+            "cpu_ms": 95.19690000161063
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars220_gt_0",
+      "text": "PG55585",
+      "status": "readable",
+      "stem": "Cars220",
+      "gt_bbox": [
+        142,
+        168,
+        188,
+        182
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 99.98349999659695,
+      "confidence": 0.6659,
+      "iou": 0.8260107373726304,
+      "bbox_xyxy": [
+        142,
+        167,
+        186,
+        184
+      ],
+      "crop_size": [
+        44,
+        17
+      ],
+      "extract_ms": 0.10089999705087394,
+      "knn_ms": 45.36760000337381,
+      "knn": "119055565",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.2783999952953309,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.133900005603209,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "02055585",
+            "raw_lines": [
+              "02055585"
+            ],
+            "confidence": 0.16323753743078834,
+            "line_count": 1,
+            "cpu_ms": 69.81939999968745
+          },
+          "opencv": {
+            "text": "0055585",
+            "raw_lines": [
+              "0055585"
+            ],
+            "confidence": 0.2913840919092759,
+            "line_count": 1,
+            "cpu_ms": 67.8364000050351
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "P055585",
+            "raw_lines": [
+              "P055585"
+            ],
+            "confidence": 0.941586434841156,
+            "line_count": 1,
+            "cpu_ms": 39.037299997289665
+          },
+          "opencv": {
+            "text": "P055585",
+            "raw_lines": [
+              "P055585"
+            ],
+            "confidence": 0.8926360011100769,
+            "line_count": 1,
+            "cpu_ms": 48.84439999295864
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars22_gt_0",
+      "text": "YAMRAJ",
+      "status": "readable",
+      "stem": "Cars22",
+      "gt_bbox": [
+        207,
+        104,
+        260,
+        116
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 187.2570999985328,
+      "confidence": 0.6093,
+      "iou": 0.7464204330366747,
+      "bbox_xyxy": [
+        206,
+        102,
+        258,
+        119
+      ],
+      "crop_size": [
+        52,
+        17
+      ],
+      "extract_ms": 0.041399995097890496,
+      "knn_ms": 33.3058000105666,
+      "knn": "MB0D8D",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.4366999928606674,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 3.5866999969584867,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "EML",
+            "raw_lines": [
+              "Eml"
+            ],
+            "confidence": 0.4549911808931404,
+            "line_count": 1,
+            "cpu_ms": 84.37769999727607
+          },
+          "opencv": {
+            "text": "EML",
+            "raw_lines": [
+              "Eml"
+            ],
+            "confidence": 0.5020406250136088,
+            "line_count": 1,
+            "cpu_ms": 81.72439999179915
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "YAMRAJ",
+            "raw_lines": [
+              "YAMRAJ"
+            ],
+            "confidence": 0.9988738894462585,
+            "line_count": 1,
+            "cpu_ms": 56.15479999687523
+          },
+          "opencv": {
+            "text": "YAMRAJ",
+            "raw_lines": [
+              "YAMRAJ"
+            ],
+            "confidence": 0.9987673759460449,
+            "line_count": 1,
+            "cpu_ms": 63.17300000227988
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars239_gt_0",
+      "text": "15LK10898",
+      "status": "readable",
+      "stem": "Cars239",
+      "gt_bbox": [
+        176,
+        254,
+        326,
+        284
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 121.48210000304971,
+      "confidence": 0.7303,
+      "iou": 0.8169345404550429,
+      "bbox_xyxy": [
+        180,
+        253,
+        325,
+        290
+      ],
+      "crop_size": [
+        145,
+        37
+      ],
+      "extract_ms": 0.06969999230932444,
+      "knn_ms": 42.623000001185574,
+      "knn": "15LK10898",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.3711000026669353,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 9.674100001575425,
+          "rectification": "aucun",
+          "side_trim": [
+            13,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "H5LK10898",
+            "raw_lines": [
+              "-h5-LK-10898 "
+            ],
+            "confidence": 0.21428666496021828,
+            "line_count": 1,
+            "cpu_ms": 86.87099999224301
+          },
+          "opencv": {
+            "text": "15LK108981",
+            "raw_lines": [
+              "15-LK-108981"
+            ],
+            "confidence": 0.5849404967003147,
+            "line_count": 1,
+            "cpu_ms": 81.44249999895692
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "50L10898",
+            "raw_lines": [
+              "50L-10898"
+            ],
+            "confidence": 0.5892806053161621,
+            "line_count": 1,
+            "cpu_ms": 53.46320000535343
+          },
+          "opencv": {
+            "text": "15LK10898",
+            "raw_lines": [
+              "15-LK-10898"
+            ],
+            "confidence": 0.938361406326294,
+            "line_count": 1,
+            "cpu_ms": 77.84139999421313
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars23_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "stem": "Cars23",
+      "gt_bbox": [
+        143,
+        172,
+        213,
+        211
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 102.60070000367705,
+      "confidence": 0.4301,
+      "iou": 0.7351356487860508,
+      "bbox_xyxy": [
+        142,
+        174,
+        209,
+        206
+      ],
+      "crop_size": [
+        67,
+        32
+      ],
+      "extract_ms": 0.040400002035312355,
+      "knn_ms": 30.121399991912767,
+      "knn": "9Y01E1",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.25370001094415784,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.640600003767759,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.99578884897022,
+            "line_count": 1,
+            "cpu_ms": 71.8503999960376
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9928030133257997,
+            "line_count": 1,
+            "cpu_ms": 65.71039999835193
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996475577354431,
+            "line_count": 1,
+            "cpu_ms": 47.95860000012908
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996901154518127,
+            "line_count": 1,
+            "cpu_ms": 56.781699997372925
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars250_gt_0",
+      "text": "PGMN112",
+      "status": "readable",
+      "stem": "Cars250",
+      "gt_bbox": [
+        132,
+        123,
+        261,
+        160
+      ],
+      "partition": "calibration",
+      "yolo_ms": 83.85060000000522,
+      "confidence": 0.765,
+      "iou": 0.8420104982897247,
+      "bbox_xyxy": [
+        136,
+        125,
+        262,
+        158
+      ],
+      "crop_size": [
+        126,
+        33
+      ],
+      "extract_ms": 0.04610000178217888,
+      "knn_ms": 42.22160000063013,
+      "knn": "PG011N112",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.33269998675677925,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.619100000127219,
+          "rectification": "perspective",
+          "side_trim": [
+            3,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "PGONN12",
+            "raw_lines": [
+              "PGoNN12"
+            ],
+            "confidence": 0.3773365248419862,
+            "line_count": 1,
+            "cpu_ms": 81.91969999461435
+          },
+          "opencv": {
+            "text": "PGOWN12",
+            "raw_lines": [
+              "PGoWN12"
+            ],
+            "confidence": 0.26120534412989044,
+            "line_count": 1,
+            "cpu_ms": 110.73200000100769
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "PGMN112",
+            "raw_lines": [
+              "PGMN112"
+            ],
+            "confidence": 0.9489158987998962,
+            "line_count": 1,
+            "cpu_ms": 43.63319999538362
+          },
+          "opencv": {
+            "text": "PGMN112",
+            "raw_lines": [
+              "PGMN112"
+            ],
+            "confidence": 0.9987049698829651,
+            "line_count": 1,
+            "cpu_ms": 41.77870000421535
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars251_gt_0",
+      "text": "H982FKL",
+      "status": "readable",
+      "stem": "Cars251",
+      "gt_bbox": [
+        136,
+        134,
+        210,
+        153
+      ],
+      "partition": "calibration",
+      "yolo_ms": 81.13930000399705,
+      "confidence": 0.7596,
+      "iou": 0.8438768271567855,
+      "bbox_xyxy": [
+        136,
+        131,
+        208,
+        153
+      ],
+      "crop_size": [
+        72,
+        22
+      ],
+      "extract_ms": 0.04460000491235405,
+      "knn_ms": 41.48200000054203,
+      "knn": "H18B2F11L",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.28730000485666096,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.2209999955957755,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "HPAY",
+            "raw_lines": [
+              "HpaY"
+            ],
+            "confidence": 0.012809737585484982,
+            "line_count": 1,
+            "cpu_ms": 178.04790000081994
+          },
+          "opencv": {
+            "text": "HETY",
+            "raw_lines": [
+              "hetY"
+            ],
+            "confidence": 0.015866728499531746,
+            "line_count": 1,
+            "cpu_ms": 177.0637000008719
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "H982FKL",
+            "raw_lines": [
+              "H982 FKL"
+            ],
+            "confidence": 0.9509496092796326,
+            "line_count": 1,
+            "cpu_ms": 41.4706000010483
+          },
+          "opencv": {
+            "text": "H982FKL",
+            "raw_lines": [
+              "H982 FKL"
+            ],
+            "confidence": 0.9410297274589539,
+            "line_count": 1,
+            "cpu_ms": 39.87249999772757
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars261_gt_0",
+      "text": "TS08ER1643",
+      "status": "readable",
+      "stem": "Cars261",
+      "gt_bbox": [
+        1,
+        74,
+        464,
+        154
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 82.10620000318158,
+      "confidence": 0.3646,
+      "iou": 0.6465061304413072,
+      "bbox_xyxy": [
+        51,
+        70,
+        461,
+        184
+      ],
+      "crop_size": [
+        410,
+        114
+      ],
+      "extract_ms": 0.07229999755509198,
+      "knn_ms": 45.7380000007106,
+      "knn": "1508ER164B",
+      "segments": 10,
+      "prepared": {
+        "native": {
+          "ms": 0.05509999755304307,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 25.899300002492964,
+          "rectification": "rotation",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "ISOBER1643",
+            "raw_lines": [
+              "ISOBER1643"
+            ],
+            "confidence": 0.4551256068742595,
+            "line_count": 1,
+            "cpu_ms": 87.08490000572056
+          },
+          "opencv": {
+            "text": "ISOBER1643",
+            "raw_lines": [
+              "ISOBER1643"
+            ],
+            "confidence": 0.557183947943198,
+            "line_count": 1,
+            "cpu_ms": 87.11419999599457
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "TS08ER1643",
+            "raw_lines": [
+              "TS08ER1643"
+            ],
+            "confidence": 0.9835413694381714,
+            "line_count": 1,
+            "cpu_ms": 39.95200000645127
+          },
+          "opencv": {
+            "text": "TS08ER1643",
+            "raw_lines": [
+              "TS08ER1643"
+            ],
+            "confidence": 0.9928065538406372,
+            "line_count": 1,
+            "cpu_ms": 47.37099999329075
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars264_gt_0",
+      "text": "FAMU2010",
+      "status": "readable",
+      "stem": "Cars264",
+      "gt_bbox": [
+        222,
+        300,
+        295,
+        337
+      ],
+      "partition": "calibration",
+      "yolo_ms": 78.38880000053905,
+      "confidence": 0.5949,
+      "iou": 0.7616356681703415,
+      "bbox_xyxy": [
+        209,
+        298,
+        293,
+        338
+      ],
+      "crop_size": [
+        84,
+        40
+      ],
+      "extract_ms": 0.043199994252063334,
+      "knn_ms": 38.0077000008896,
+      "knn": "7A4072727",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.14940000255592167,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 6.032599994796328,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "JANUIZONG",
+            "raw_lines": [
+              "JaNuizong"
+            ],
+            "confidence": 0.02695306603834357,
+            "line_count": 1,
+            "cpu_ms": 148.087099994882
+          },
+          "opencv": {
+            "text": "JNUZONG",
+            "raw_lines": [
+              "JNu zong"
+            ],
+            "confidence": 0.08766679674519116,
+            "line_count": 1,
+            "cpu_ms": 150.43100000184495
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "FAMU2010",
+            "raw_lines": [
+              "FAMU 2010"
+            ],
+            "confidence": 0.9190552830696106,
+            "line_count": 1,
+            "cpu_ms": 37.24619999411516
+          },
+          "opencv": {
+            "text": "FAMU2010",
+            "raw_lines": [
+              "FAMU 2010"
+            ],
+            "confidence": 0.9153145551681519,
+            "line_count": 1,
+            "cpu_ms": 48.4712000034051
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars287_gt_0",
+      "text": "DL7CN5617",
+      "status": "readable",
+      "stem": "Cars287",
+      "gt_bbox": [
+        148,
+        180,
+        262,
+        213
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 80.98250000330154,
+      "confidence": 0.8349,
+      "iou": 0.7958874003189794,
+      "bbox_xyxy": [
+        150,
+        182,
+        259,
+        211
+      ],
+      "crop_size": [
+        109,
+        29
+      ],
+      "extract_ms": 0.03929999365936965,
+      "knn_ms": 42.84399999596644,
+      "knn": "1DL7CN5617",
+      "segments": 10,
+      "prepared": {
+        "native": {
+          "ms": 0.24710000434424728,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.321899996488355,
+          "rectification": "aucun",
+          "side_trim": [
+            5,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "DLZCN56171",
+            "raw_lines": [
+              "DLZC N 56171"
+            ],
+            "confidence": 0.3328327857807006,
+            "line_count": 1,
+            "cpu_ms": 89.22670000174548
+          },
+          "opencv": {
+            "text": "DLZCN5617",
+            "raw_lines": [
+              "DLZC N 5617"
+            ],
+            "confidence": 0.6701661384480345,
+            "line_count": 1,
+            "cpu_ms": 88.37209999910556
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "DL7CN5617",
+            "raw_lines": [
+              "DL7C N 5617"
+            ],
+            "confidence": 0.9639566540718079,
+            "line_count": 1,
+            "cpu_ms": 40.76990000612568
+          },
+          "opencv": {
+            "text": "DL7CN5617",
+            "raw_lines": [
+              "DL7C N 5617"
+            ],
+            "confidence": 0.9704213738441467,
+            "line_count": 1,
+            "cpu_ms": 39.90580000390764
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars29_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "stem": "Cars29",
+      "gt_bbox": [
+        143,
+        171,
+        211,
+        208
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 86.20170000358485,
+      "confidence": 0.4301,
+      "iou": 0.7975116073446444,
+      "bbox_xyxy": [
+        142,
+        174,
+        209,
+        206
+      ],
+      "crop_size": [
+        67,
+        32
+      ],
+      "extract_ms": 0.045200009481050074,
+      "knn_ms": 35.81670000858139,
+      "knn": "9Y01E1",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.18309999722987413,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.4944000110263005,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.99578884897022,
+            "line_count": 1,
+            "cpu_ms": 73.35639999655541
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9928030133257997,
+            "line_count": 1,
+            "cpu_ms": 78.93980000517331
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996475577354431,
+            "line_count": 1,
+            "cpu_ms": 51.41850000654813
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996901154518127,
+            "line_count": 1,
+            "cpu_ms": 47.41430000285618
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars2_gt_0",
+      "text": "",
+      "status": "uncertain",
+      "stem": "Cars2",
+      "gt_bbox": [
+        229,
+        176,
+        270,
+        193
+      ],
+      "partition": "qualitative",
+      "yolo_ms": 80.85460000438616,
+      "confidence": 0.7287,
+      "iou": 0.8076040255485809,
+      "bbox_xyxy": [
+        229,
+        173,
+        270,
+        195
+      ],
+      "crop_size": [
+        41,
+        22
+      ],
+      "extract_ms": 0.03739999374374747,
+      "knn_ms": 32.37809998972807,
+      "knn": "PBBBNDP1",
+      "segments": 8,
+      "prepared": {
+        "native": {
+          "ms": 0.17070000467356294,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.608300005202182,
+          "rectification": "aucun",
+          "side_trim": [
+            6,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "PRESLF",
+            "raw_lines": [
+              "PReSLF"
+            ],
+            "confidence": 0.17089704698001024,
+            "line_count": 1,
+            "cpu_ms": 50.94169999938458
+          },
+          "opencv": {
+            "text": "REINLR",
+            "raw_lines": [
+              "REINLR"
+            ],
+            "confidence": 0.028057514896621227,
+            "line_count": 1,
+            "cpu_ms": 138.83579999674112
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "PREANUP",
+            "raw_lines": [
+              "PREANUP"
+            ],
+            "confidence": 0.9584430456161499,
+            "line_count": 1,
+            "cpu_ms": 74.61070000135805
+          },
+          "opencv": {
+            "text": "REANUP",
+            "raw_lines": [
+              "REANUP"
+            ],
+            "confidence": 0.932607114315033,
+            "line_count": 1,
+            "cpu_ms": 44.67380000278354
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars304_gt_0",
+      "text": "HNYCHIL3",
+      "status": "readable",
+      "stem": "Cars304",
+      "gt_bbox": [
+        143,
+        114,
+        222,
+        156
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 80.79759999236558,
+      "confidence": 0.8673,
+      "iou": 0.894840953915218,
+      "bbox_xyxy": [
+        140,
+        114,
+        220,
+        155
+      ],
+      "crop_size": [
+        80,
+        41
+      ],
+      "extract_ms": 0.04820000322069973,
+      "knn_ms": 31.861499999649823,
+      "knn": "H1V01113",
+      "segments": 8,
+      "prepared": {
+        "native": {
+          "ms": 0.13370001397561282,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 7.388499987428077,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "QCHZ",
+            "raw_lines": [
+              "Qchz"
+            ],
+            "confidence": 0.20723176002502441,
+            "line_count": 1,
+            "cpu_ms": 51.84539999754634
+          },
+          "opencv": {
+            "text": "MCHZ",
+            "raw_lines": [
+              "mchz"
+            ],
+            "confidence": 0.20143669843673706,
+            "line_count": 1,
+            "cpu_ms": 51.33420000493061
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "HNYCHILHL3",
+            "raw_lines": [
+              "HNYCHIL HL3"
+            ],
+            "confidence": 0.6208194494247437,
+            "line_count": 1,
+            "cpu_ms": 75.26549999602139
+          },
+          "opencv": {
+            "text": "HNYCHILNHL3",
+            "raw_lines": [
+              "HNYCHIL NHL3"
+            ],
+            "confidence": 0.5590491890907288,
+            "line_count": 1,
+            "cpu_ms": 42.63640000135638
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars309_gt_0",
+      "text": "EAB0001",
+      "status": "readable",
+      "stem": "Cars309",
+      "gt_bbox": [
+        152,
+        122,
+        252,
+        207
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 72.85759999649599,
+      "confidence": 0.6039,
+      "iou": 0.8035657058823531,
+      "bbox_xyxy": [
+        156,
+        132,
+        251,
+        206
+      ],
+      "crop_size": [
+        95,
+        74
+      ],
+      "extract_ms": 0.045599997974932194,
+      "knn_ms": 26.80240001063794,
+      "knn": "11B0111",
+      "segments": 7,
+      "prepared": {
+        "native": {
+          "ms": 0.02059999678749591,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 8.828600010019727,
+          "rectification": "rotation",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "LIO0O7",
+            "raw_lines": [
+              "LIO0O7"
+            ],
+            "confidence": 0.08130883859531052,
+            "line_count": 1,
+            "cpu_ms": 104.40850000304636
+          },
+          "opencv": {
+            "text": "EWWWWI",
+            "raw_lines": [
+              "EWwwwi"
+            ],
+            "confidence": 0.1173486123891636,
+            "line_count": 1,
+            "cpu_ms": 54.07610000111163
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "EAB001",
+            "raw_lines": [
+              "EAB001"
+            ],
+            "confidence": 0.8053945899009705,
+            "line_count": 1,
+            "cpu_ms": 85.71699999447446
+          },
+          "opencv": {
+            "text": "E1B001",
+            "raw_lines": [
+              "E1B001"
+            ],
+            "confidence": 0.7475502490997314,
+            "line_count": 1,
+            "cpu_ms": 38.543400005437434
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars327_gt_0",
+      "text": "PGMN112",
+      "status": "readable",
+      "stem": "Cars327",
+      "gt_bbox": [
+        138,
+        126,
+        262,
+        155
+      ],
+      "partition": "calibration",
+      "yolo_ms": 70.35650000034366,
+      "confidence": 0.765,
+      "iou": 0.8812337069429964,
+      "bbox_xyxy": [
+        136,
+        125,
+        262,
+        158
+      ],
+      "crop_size": [
+        126,
+        33
+      ],
+      "extract_ms": 0.04089999129064381,
+      "knn_ms": 36.38350000255741,
+      "knn": "PG011N112",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.2590999938547611,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.707900006906129,
+          "rectification": "perspective",
+          "side_trim": [
+            3,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "PGONN12",
+            "raw_lines": [
+              "PGoNN12"
+            ],
+            "confidence": 0.3773365248419862,
+            "line_count": 1,
+            "cpu_ms": 125.2777000045171
+          },
+          "opencv": {
+            "text": "PGOWN12",
+            "raw_lines": [
+              "PGoWN12"
+            ],
+            "confidence": 0.26120534412989044,
+            "line_count": 1,
+            "cpu_ms": 108.00079999899026
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "PGMN112",
+            "raw_lines": [
+              "PGMN112"
+            ],
+            "confidence": 0.9489158987998962,
+            "line_count": 1,
+            "cpu_ms": 75.46900000306778
+          },
+          "opencv": {
+            "text": "PGMN112",
+            "raw_lines": [
+              "PGMN112"
+            ],
+            "confidence": 0.9987049698829651,
+            "line_count": 1,
+            "cpu_ms": 36.934999996447004
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars329_gt_0",
+      "text": "16M",
+      "status": "readable",
+      "stem": "Cars329",
+      "gt_bbox": [
+        166,
+        142,
+        224,
+        176
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 70.8364000020083,
+      "confidence": 0.8435,
+      "iou": 0.8091868661257597,
+      "bbox_xyxy": [
+        168,
+        143,
+        224,
+        173
+      ],
+      "crop_size": [
+        56,
+        30
+      ],
+      "extract_ms": 0.03819999983534217,
+      "knn_ms": 18.420499996864237,
+      "knn": "16M",
+      "segments": 3,
+      "prepared": {
+        "native": {
+          "ms": 0.1542999962111935,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.388999994262122,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "L6",
+            "raw_lines": [
+              "L6"
+            ],
+            "confidence": 0.19094341589313818,
+            "line_count": 1,
+            "cpu_ms": 54.235800009337254
+          },
+          "opencv": {
+            "text": "L6H",
+            "raw_lines": [
+              "L6h"
+            ],
+            "confidence": 0.04077495983177838,
+            "line_count": 1,
+            "cpu_ms": 96.70880000339821
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "IM",
+            "raw_lines": [
+              "IM"
+            ],
+            "confidence": 0.6516863703727722,
+            "line_count": 1,
+            "cpu_ms": 74.50280000921339
+          },
+          "opencv": {
+            "text": "IM",
+            "raw_lines": [
+              "IM"
+            ],
+            "confidence": 0.652121901512146,
+            "line_count": 1,
+            "cpu_ms": 39.10120000364259
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars339_gt_0",
+      "text": "007PLATECOM",
+      "status": "readable",
+      "stem": "Cars339",
+      "gt_bbox": [
+        209,
+        135,
+        283,
+        169
+      ],
+      "partition": "calibration",
+      "yolo_ms": 73.5415999952238,
+      "confidence": 0.7285,
+      "iou": 0.8566344876756949,
+      "bbox_xyxy": [
+        210,
+        137,
+        283,
+        171
+      ],
+      "crop_size": [
+        73,
+        34
+      ],
+      "extract_ms": 0.036699988413602114,
+      "knn_ms": 34.64420000091195,
+      "knn": "DMA1E0D1",
+      "segments": 8,
+      "prepared": {
+        "native": {
+          "ms": 0.1829999964684248,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.546700005652383,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "WPLATECOV",
+            "raw_lines": [
+              "WpLatecov"
+            ],
+            "confidence": 0.09077133244024806,
+            "line_count": 1,
+            "cpu_ms": 155.40940000209957
+          },
+          "opencv": {
+            "text": "WPLATECOH",
+            "raw_lines": [
+              "WpLatecoh"
+            ],
+            "confidence": 0.08981983496731377,
+            "line_count": 1,
+            "cpu_ms": 137.31200000620447
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "0O7PLATTECO",
+            "raw_lines": [
+              "0O7PLATTE.CO"
+            ],
+            "confidence": 0.7883005142211914,
+            "line_count": 1,
+            "cpu_ms": 77.62219999858644
+          },
+          "opencv": {
+            "text": "0O7PLATTECO",
+            "raw_lines": [
+              "0O7PLATTE.CO"
+            ],
+            "confidence": 0.7708017230033875,
+            "line_count": 1,
+            "cpu_ms": 34.99519999604672
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars340_gt_0",
+      "text": "VX54FVL",
+      "status": "readable",
+      "stem": "Cars340",
+      "gt_bbox": [
+        270,
+        126,
+        321,
+        143
+      ],
+      "partition": "calibration",
+      "yolo_ms": 103.41039999912027,
+      "confidence": 0.7649,
+      "iou": 0.6923440854997388,
+      "bbox_xyxy": [
+        273,
+        123,
+        324,
+        141
+      ],
+      "crop_size": [
+        51,
+        18
+      ],
+      "extract_ms": 0.0371999922208488,
+      "knn_ms": 30.435900000156835,
+      "knn": "VX54FVL",
+      "segments": 7,
+      "prepared": {
+        "native": {
+          "ms": 0.2589000068837777,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 6.5300999995088205,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "VXSIF",
+            "raw_lines": [
+              "VXSIF"
+            ],
+            "confidence": 0.14894017850817223,
+            "line_count": 1,
+            "cpu_ms": 67.99859998864122
+          },
+          "opencv": {
+            "text": "VXSIF",
+            "raw_lines": [
+              "VXSIF"
+            ],
+            "confidence": 0.13106440173078823,
+            "line_count": 1,
+            "cpu_ms": 66.87140000576619
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "VX54FVL",
+            "raw_lines": [
+              "VX54 FVL"
+            ],
+            "confidence": 0.9899371266365051,
+            "line_count": 1,
+            "cpu_ms": 82.3246000072686
+          },
+          "opencv": {
+            "text": "VX54FVL",
+            "raw_lines": [
+              "VX54 FVL"
+            ],
+            "confidence": 0.9864605665206909,
+            "line_count": 1,
+            "cpu_ms": 32.407999999122694
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars348_gt_0",
+      "text": "EAB0001",
+      "status": "readable",
+      "stem": "Cars348",
+      "gt_bbox": [
+        156,
+        121,
+        250,
+        204
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 80.43809999071527,
+      "confidence": 0.6039,
+      "iou": 0.8407511470014234,
+      "bbox_xyxy": [
+        156,
+        132,
+        251,
+        206
+      ],
+      "crop_size": [
+        95,
+        74
+      ],
+      "extract_ms": 0.046600005589425564,
+      "knn_ms": 27.659800005494617,
+      "knn": "11B0111",
+      "segments": 7,
+      "prepared": {
+        "native": {
+          "ms": 0.018700011423788965,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 8.600100001785904,
+          "rectification": "rotation",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "LIO0O7",
+            "raw_lines": [
+              "LIO0O7"
+            ],
+            "confidence": 0.08130883859531052,
+            "line_count": 1,
+            "cpu_ms": 103.11630000069272
+          },
+          "opencv": {
+            "text": "EWWWWI",
+            "raw_lines": [
+              "EWwwwi"
+            ],
+            "confidence": 0.1173486123891636,
+            "line_count": 1,
+            "cpu_ms": 48.33710000093561
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "EAB001",
+            "raw_lines": [
+              "EAB001"
+            ],
+            "confidence": 0.8053945899009705,
+            "line_count": 1,
+            "cpu_ms": 99.82750000199303
+          },
+          "opencv": {
+            "text": "E1B001",
+            "raw_lines": [
+              "E1B001"
+            ],
+            "confidence": 0.7475502490997314,
+            "line_count": 1,
+            "cpu_ms": 38.170800005900674
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars34_gt_0",
+      "text": "DL7CN5617",
+      "status": "readable",
+      "stem": "Cars34",
+      "gt_bbox": [
+        147,
+        181,
+        260,
+        206
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 96.37040000234265,
+      "confidence": 0.8349,
+      "iou": 0.7603323085575732,
+      "bbox_xyxy": [
+        150,
+        182,
+        259,
+        211
+      ],
+      "crop_size": [
+        109,
+        29
+      ],
+      "extract_ms": 0.04120000812690705,
+      "knn_ms": 40.130000008502975,
+      "knn": "1DL7CN5617",
+      "segments": 10,
+      "prepared": {
+        "native": {
+          "ms": 0.23710000095888972,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.9382000035839155,
+          "rectification": "aucun",
+          "side_trim": [
+            5,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "DLZCN56171",
+            "raw_lines": [
+              "DLZC N 56171"
+            ],
+            "confidence": 0.3328327857807006,
+            "line_count": 1,
+            "cpu_ms": 88.77970000321511
+          },
+          "opencv": {
+            "text": "DLZCN5617",
+            "raw_lines": [
+              "DLZC N 5617"
+            ],
+            "confidence": 0.6701661384480345,
+            "line_count": 1,
+            "cpu_ms": 85.19570001226384
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "DL7CN5617",
+            "raw_lines": [
+              "DL7C N 5617"
+            ],
+            "confidence": 0.9639566540718079,
+            "line_count": 1,
+            "cpu_ms": 90.59229999547824
+          },
+          "opencv": {
+            "text": "DL7CN5617",
+            "raw_lines": [
+              "DL7C N 5617"
+            ],
+            "confidence": 0.9704213738441467,
+            "line_count": 1,
+            "cpu_ms": 64.86850000510458
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars366_gt_0",
+      "text": "MH20BQ20",
+      "status": "readable",
+      "stem": "Cars366",
+      "gt_bbox": [
+        144,
+        112,
+        316,
+        160
+      ],
+      "partition": "calibration",
+      "yolo_ms": 71.47650000115391,
+      "confidence": 0.6704,
+      "iou": 0.7785775710165065,
+      "bbox_xyxy": [
+        153,
+        115,
+        312,
+        165
+      ],
+      "crop_size": [
+        159,
+        50
+      ],
+      "extract_ms": 0.04320000880397856,
+      "knn_ms": 20.255399998859502,
+      "knn": "B3",
+      "segments": 2,
+      "prepared": {
+        "native": {
+          "ms": 0.2018999948631972,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 6.103299994720146,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "MH2O80Z0",
+            "raw_lines": [
+              "Mh2o80z0"
+            ],
+            "confidence": 0.2141164683524488,
+            "line_count": 1,
+            "cpu_ms": 83.04650000354741
+          },
+          "opencv": {
+            "text": "MHEO80Z0",
+            "raw_lines": [
+              "Mheo80z0"
+            ],
+            "confidence": 0.19236139588419596,
+            "line_count": 1,
+            "cpu_ms": 81.9061999936821
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "MH20BG20",
+            "raw_lines": [
+              "MH 20 BG 20"
+            ],
+            "confidence": 0.8489351272583008,
+            "line_count": 1,
+            "cpu_ms": 66.49830000242218
+          },
+          "opencv": {
+            "text": "MH20BG20",
+            "raw_lines": [
+              "MH 20 BG 20"
+            ],
+            "confidence": 0.8254369497299194,
+            "line_count": 1,
+            "cpu_ms": 74.11590000265278
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars369_gt_0",
+      "text": "15LK10898",
+      "status": "readable",
+      "stem": "Cars369",
+      "gt_bbox": [
+        176,
+        253,
+        325,
+        280
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 74.34619999548886,
+      "confidence": 0.7303,
+      "iou": 0.7004185497135547,
+      "bbox_xyxy": [
+        180,
+        253,
+        325,
+        290
+      ],
+      "crop_size": [
+        145,
+        37
+      ],
+      "extract_ms": 0.04329999501351267,
+      "knn_ms": 39.640499991946854,
+      "knn": "15LK10898",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.2668999950401485,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 6.315599996014498,
+          "rectification": "aucun",
+          "side_trim": [
+            13,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "H5LK10898",
+            "raw_lines": [
+              "-h5-LK-10898 "
+            ],
+            "confidence": 0.21428666496021828,
+            "line_count": 1,
+            "cpu_ms": 128.3802999969339
+          },
+          "opencv": {
+            "text": "15LK108981",
+            "raw_lines": [
+              "15-LK-108981"
+            ],
+            "confidence": 0.5849404967003147,
+            "line_count": 1,
+            "cpu_ms": 81.64730000135023
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "50L10898",
+            "raw_lines": [
+              "50L-10898"
+            ],
+            "confidence": 0.5892806053161621,
+            "line_count": 1,
+            "cpu_ms": 36.54489999462385
+          },
+          "opencv": {
+            "text": "15LK10898",
+            "raw_lines": [
+              "15-LK-10898"
+            ],
+            "confidence": 0.938361406326294,
+            "line_count": 1,
+            "cpu_ms": 72.07219999691006
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars37_gt_0",
+      "text": "FAST",
+      "status": "readable",
+      "stem": "Cars37",
+      "gt_bbox": [
+        146,
+        114,
+        246,
+        163
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 68.1921999930637,
+      "confidence": 0.8266,
+      "iou": 0.9456518988137653,
+      "bbox_xyxy": [
+        144,
+        114,
+        245,
+        164
+      ],
+      "crop_size": [
+        101,
+        50
+      ],
+      "extract_ms": 0.04129999433644116,
+      "knn_ms": 26.21039999939967,
+      "knn": "21PAST",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.1472999865654856,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 8.966499997768551,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "EFASI",
+            "raw_lines": [
+              "EFASI "
+            ],
+            "confidence": 0.21550649485658438,
+            "line_count": 1,
+            "cpu_ms": 75.78980000107549
+          },
+          "opencv": {
+            "text": "EFASIT",
+            "raw_lines": [
+              "EFASIT "
+            ],
+            "confidence": 0.13284037113763913,
+            "line_count": 1,
+            "cpu_ms": 69.57669999974314
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "FAST",
+            "raw_lines": [
+              "FAST"
+            ],
+            "confidence": 0.9762571454048157,
+            "line_count": 1,
+            "cpu_ms": 37.399499997263774
+          },
+          "opencv": {
+            "text": "FAST",
+            "raw_lines": [
+              "FAST"
+            ],
+            "confidence": 0.9719873070716858,
+            "line_count": 1,
+            "cpu_ms": 80.58969999547116
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars382_gt_0",
+      "text": "CRAIG",
+      "status": "readable",
+      "stem": "Cars382",
+      "gt_bbox": [
+        149,
+        206,
+        285,
+        240
+      ],
+      "partition": "calibration",
+      "yolo_ms": 77.72190000105184,
+      "confidence": 0.696,
+      "iou": 0.9328958438754894,
+      "bbox_xyxy": [
+        149,
+        205,
+        280,
+        241
+      ],
+      "crop_size": [
+        131,
+        36
+      ],
+      "extract_ms": 0.04650000482797623,
+      "knn_ms": 34.081999998306856,
+      "knn": "E1RA18",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.2466000005370006,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.700099991168827,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "FCRAIG",
+            "raw_lines": [
+              "FCRAIG"
+            ],
+            "confidence": 0.43231367841786233,
+            "line_count": 1,
+            "cpu_ms": 88.52020000631455
+          },
+          "opencv": {
+            "text": "FCRAIG",
+            "raw_lines": [
+              "FCRAIG"
+            ],
+            "confidence": 0.5751559319914958,
+            "line_count": 1,
+            "cpu_ms": 84.69509999849834
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "CRAIG",
+            "raw_lines": [
+              "CRAIG"
+            ],
+            "confidence": 0.9987192153930664,
+            "line_count": 1,
+            "cpu_ms": 38.50619999866467
+          },
+          "opencv": {
+            "text": "CRAIG",
+            "raw_lines": [
+              "CRAIG"
+            ],
+            "confidence": 0.9987590909004211,
+            "line_count": 1,
+            "cpu_ms": 72.57550000213087
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars392_gt_0",
+      "text": "DZVG49",
+      "status": "readable",
+      "stem": "Cars392",
+      "gt_bbox": [
+        144,
+        150,
+        260,
+        209
+      ],
+      "partition": "calibration",
+      "yolo_ms": 75.83200000226498,
+      "confidence": 0.7189,
+      "iou": 0.9373417645897916,
+      "bbox_xyxy": [
+        143,
+        150,
+        255,
+        209
+      ],
+      "crop_size": [
+        112,
+        59
+      ],
+      "extract_ms": 0.049700000090524554,
+      "knn_ms": 34.51290000521112,
+      "knn": "17V664B",
+      "segments": 7,
+      "prepared": {
+        "native": {
+          "ms": 0.14659999578725547,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 10.301099988282658,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "02V304",
+            "raw_lines": [
+              "02V304"
+            ],
+            "confidence": 0.10726971312770618,
+            "line_count": 1,
+            "cpu_ms": 47.17489999893587
+          },
+          "opencv": {
+            "text": "02V364",
+            "raw_lines": [
+              "02V364"
+            ],
+            "confidence": 0.11954387768120128,
+            "line_count": 1,
+            "cpu_ms": 58.24220000067726
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "DZVG49",
+            "raw_lines": [
+              "DZ V G49"
+            ],
+            "confidence": 0.708770215511322,
+            "line_count": 1,
+            "cpu_ms": 34.40709999995306
+          },
+          "opencv": {
+            "text": "DZVG49",
+            "raw_lines": [
+              "DZ V G49"
+            ],
+            "confidence": 0.6761797666549683,
+            "line_count": 1,
+            "cpu_ms": 77.05950000672601
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars397_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "stem": "Cars397",
+      "gt_bbox": [
+        144,
+        169,
+        216,
+        212
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 64.60460000380408,
+      "confidence": 0.4301,
+      "iou": 0.6323258827960905,
+      "bbox_xyxy": [
+        142,
+        174,
+        209,
+        206
+      ],
+      "crop_size": [
+        67,
+        32
+      ],
+      "extract_ms": 0.06310000026132911,
+      "knn_ms": 28.729800003929995,
+      "knn": "9Y01E1",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.16259998665191233,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.490299994358793,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.99578884897022,
+            "line_count": 1,
+            "cpu_ms": 72.27899999998044
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9928030133257997,
+            "line_count": 1,
+            "cpu_ms": 69.44110000040382
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996475577354431,
+            "line_count": 1,
+            "cpu_ms": 41.323299999930896
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996901154518127,
+            "line_count": 1,
+            "cpu_ms": 75.74539999768604
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars407_gt_0",
+      "text": "PETES",
+      "status": "readable",
+      "stem": "Cars407",
+      "gt_bbox": [
+        311,
+        183,
+        346,
+        202
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 66.70150000718422,
+      "confidence": 0.3071,
+      "iou": 0.7596947368421044,
+      "bbox_xyxy": [
+        312,
+        183,
+        343,
+        201
+      ],
+      "crop_size": [
+        31,
+        18
+      ],
+      "extract_ms": 0.0312999909510836,
+      "knn_ms": 27.20529999351129,
+      "knn": "1PB1811",
+      "segments": 7,
+      "prepared": {
+        "native": {
+          "ms": 0.19940000493079424,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 3.445899987127632,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "QA",
+            "raw_lines": [
+              "Qa"
+            ],
+            "confidence": 0.05633446997380064,
+            "line_count": 1,
+            "cpu_ms": 104.7169999947073
+          },
+          "opencv": {
+            "text": "QA",
+            "raw_lines": [
+              "Qa"
+            ],
+            "confidence": 0.05057779104907769,
+            "line_count": 1,
+            "cpu_ms": 95.39470000891015
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "PETE",
+            "raw_lines": [
+              "PETE"
+            ],
+            "confidence": 0.7988502383232117,
+            "line_count": 1,
+            "cpu_ms": 43.902000004891306
+          },
+          "opencv": {
+            "text": "PETE",
+            "raw_lines": [
+              "PETE"
+            ],
+            "confidence": 0.9081804752349854,
+            "line_count": 1,
+            "cpu_ms": 84.65930000238586
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars426_gt_0",
+      "text": "CRAIG",
+      "status": "readable",
+      "stem": "Cars426",
+      "gt_bbox": [
+        148,
+        206,
+        282,
+        238
+      ],
+      "partition": "calibration",
+      "yolo_ms": 64.93310000223573,
+      "confidence": 0.696,
+      "iou": 0.8923630047408928,
+      "bbox_xyxy": [
+        149,
+        205,
+        280,
+        241
+      ],
+      "crop_size": [
+        131,
+        36
+      ],
+      "extract_ms": 0.03840000135824084,
+      "knn_ms": 28.819200000725687,
+      "knn": "E1RA18",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.2477000089129433,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.880899989278987,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "FCRAIG",
+            "raw_lines": [
+              "FCRAIG"
+            ],
+            "confidence": 0.43231367841786233,
+            "line_count": 1,
+            "cpu_ms": 87.6606000092579
+          },
+          "opencv": {
+            "text": "FCRAIG",
+            "raw_lines": [
+              "FCRAIG"
+            ],
+            "confidence": 0.5751559319914958,
+            "line_count": 1,
+            "cpu_ms": 81.01920000626706
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "CRAIG",
+            "raw_lines": [
+              "CRAIG"
+            ],
+            "confidence": 0.9987192153930664,
+            "line_count": 1,
+            "cpu_ms": 39.54179999709595
+          },
+          "opencv": {
+            "text": "CRAIG",
+            "raw_lines": [
+              "CRAIG"
+            ],
+            "confidence": 0.9987590909004211,
+            "line_count": 1,
+            "cpu_ms": 70.27799999923445
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars43_gt_0",
+      "text": "MH20BQ20",
+      "status": "readable",
+      "stem": "Cars43",
+      "gt_bbox": [
+        142,
+        111,
+        319,
+        161
+      ],
+      "partition": "calibration",
+      "yolo_ms": 68.06109999888577,
+      "confidence": 0.6704,
+      "iou": 0.759188114416304,
+      "bbox_xyxy": [
+        153,
+        115,
+        312,
+        165
+      ],
+      "crop_size": [
+        159,
+        50
+      ],
+      "extract_ms": 0.04539999645203352,
+      "knn_ms": 18.123699992429465,
+      "knn": "B3",
+      "segments": 2,
+      "prepared": {
+        "native": {
+          "ms": 0.2717000024858862,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 6.279799999902025,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "MH2O80Z0",
+            "raw_lines": [
+              "Mh2o80z0"
+            ],
+            "confidence": 0.2141164683524488,
+            "line_count": 1,
+            "cpu_ms": 93.47459999844432
+          },
+          "opencv": {
+            "text": "MHEO80Z0",
+            "raw_lines": [
+              "Mheo80z0"
+            ],
+            "confidence": 0.19236139588419596,
+            "line_count": 1,
+            "cpu_ms": 83.40320001298096
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "MH20BG20",
+            "raw_lines": [
+              "MH 20 BG 20"
+            ],
+            "confidence": 0.8489351272583008,
+            "line_count": 1,
+            "cpu_ms": 41.171399992890656
+          },
+          "opencv": {
+            "text": "MH20BG20",
+            "raw_lines": [
+              "MH 20 BG 20"
+            ],
+            "confidence": 0.8254369497299194,
+            "line_count": 1,
+            "cpu_ms": 54.58870000438765
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars45_gt_0",
+      "text": "IMGROOT",
+      "status": "readable",
+      "stem": "Cars45",
+      "gt_bbox": [
+        204,
+        103,
+        280,
+        175
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 50.67159999452997,
+      "confidence": 0.0,
+      "iou": 0.0,
+      "bbox_xyxy": null,
+      "crop_size": null,
+      "extract_ms": 0.0,
+      "knn_ms": 0.0,
+      "knn": "",
+      "segments": 0,
+      "prepared": {
+        "native": null,
+        "opencv": null
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          },
+          "opencv": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          },
+          "opencv": {
+            "text": "",
+            "raw_lines": [],
+            "confidence": 0.0,
+            "line_count": 0,
+            "cpu_ms": 0.0
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars55_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "stem": "Cars55",
+      "gt_bbox": [
+        143,
+        171,
+        210,
+        208
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 52.577099995687604,
+      "confidence": 0.4301,
+      "iou": 0.8093855000382282,
+      "bbox_xyxy": [
+        142,
+        174,
+        209,
+        206
+      ],
+      "crop_size": [
+        67,
+        32
+      ],
+      "extract_ms": 0.036900004488416016,
+      "knn_ms": 25.60569999332074,
+      "knn": "9Y01E1",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.5381999944802374,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.808400000911206,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.99578884897022,
+            "line_count": 1,
+            "cpu_ms": 68.88380000600591
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9928030133257997,
+            "line_count": 1,
+            "cpu_ms": 247.46450000384357
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996475577354431,
+            "line_count": 1,
+            "cpu_ms": 40.33699999854434
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996901154518127,
+            "line_count": 1,
+            "cpu_ms": 50.585100005264394
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars66_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "stem": "Cars66",
+      "gt_bbox": [
+        144,
+        170,
+        211,
+        202
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 50.48320000059903,
+      "confidence": 0.4301,
+      "iou": 0.7350357036482125,
+      "bbox_xyxy": [
+        142,
+        174,
+        209,
+        206
+      ],
+      "crop_size": [
+        67,
+        32
+      ],
+      "extract_ms": 0.03510000533424318,
+      "knn_ms": 24.791400006506592,
+      "knn": "9Y01E1",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.23580000561196357,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.415599996922538,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.99578884897022,
+            "line_count": 1,
+            "cpu_ms": 148.47879999433644
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9928030133257997,
+            "line_count": 1,
+            "cpu_ms": 76.48950000293553
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996475577354431,
+            "line_count": 1,
+            "cpu_ms": 41.212399999494664
+          },
+          "opencv": {
+            "text": "9214",
+            "raw_lines": [
+              "9214"
+            ],
+            "confidence": 0.9996901154518127,
+            "line_count": 1,
+            "cpu_ms": 72.19080001232214
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars67_gt_0",
+      "text": "MH14BN7077",
+      "status": "readable",
+      "stem": "Cars67",
+      "gt_bbox": [
+        189,
+        223,
+        328,
+        248
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 49.95880000933539,
+      "confidence": 0.671,
+      "iou": 0.7727065528102951,
+      "bbox_xyxy": [
+        195,
+        220,
+        325,
+        251
+      ],
+      "crop_size": [
+        130,
+        31
+      ],
+      "extract_ms": 0.04359999729786068,
+      "knn_ms": 41.56319999310654,
+      "knn": "1NM32CDEP6",
+      "segments": 10,
+      "prepared": {
+        "native": {
+          "ms": 0.4403000057209283,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.708900003810413,
+          "rectification": "aucun",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "MKJABN7077",
+            "raw_lines": [
+              "MKjaBN 7077"
+            ],
+            "confidence": 0.16730567716390551,
+            "line_count": 1,
+            "cpu_ms": 146.92849999119062
+          },
+          "opencv": {
+            "text": "MKJABN7077",
+            "raw_lines": [
+              "MKja BN 7077"
+            ],
+            "confidence": 0.14538705085608078,
+            "line_count": 1,
+            "cpu_ms": 101.20820000884123
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "MH14BN7077",
+            "raw_lines": [
+              "MH 14 BN 7077"
+            ],
+            "confidence": 0.9885507225990295,
+            "line_count": 1,
+            "cpu_ms": 40.546999996877275
+          },
+          "opencv": {
+            "text": "MH14BN7077",
+            "raw_lines": [
+              "MH 14 BN 7077"
+            ],
+            "confidence": 0.9899539351463318,
+            "line_count": 1,
+            "cpu_ms": 73.56489999801852
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars72_gt_0",
+      "text": "DL7CN5617",
+      "status": "readable",
+      "stem": "Cars72",
+      "gt_bbox": [
+        156,
+        182,
+        255,
+        208
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 51.32769999909215,
+      "confidence": 0.8349,
+      "iou": 0.8187889105039299,
+      "bbox_xyxy": [
+        150,
+        182,
+        259,
+        211
+      ],
+      "crop_size": [
+        109,
+        29
+      ],
+      "extract_ms": 0.03599999763537198,
+      "knn_ms": 36.522200010949746,
+      "knn": "1DL7CN5617",
+      "segments": 10,
+      "prepared": {
+        "native": {
+          "ms": 0.3434000100241974,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 5.817899989779107,
+          "rectification": "aucun",
+          "side_trim": [
+            5,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "DLZCN56171",
+            "raw_lines": [
+              "DLZC N 56171"
+            ],
+            "confidence": 0.3328327857807006,
+            "line_count": 1,
+            "cpu_ms": 122.52399999124464
+          },
+          "opencv": {
+            "text": "DLZCN5617",
+            "raw_lines": [
+              "DLZC N 5617"
+            ],
+            "confidence": 0.6701661384480345,
+            "line_count": 1,
+            "cpu_ms": 80.83649999753106
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "DL7CN5617",
+            "raw_lines": [
+              "DL7C N 5617"
+            ],
+            "confidence": 0.9639566540718079,
+            "line_count": 1,
+            "cpu_ms": 43.45879999164026
+          },
+          "opencv": {
+            "text": "DL7CN5617",
+            "raw_lines": [
+              "DL7C N 5617"
+            ],
+            "confidence": 0.9704213738441467,
+            "line_count": 1,
+            "cpu_ms": 78.18159999442287
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars77_gt_0",
+      "text": "HR26CU6799",
+      "status": "readable",
+      "stem": "Cars77",
+      "gt_bbox": [
+        229,
+        151,
+        309,
+        178
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 50.333200008026324,
+      "confidence": 0.8117,
+      "iou": 0.7943979858491568,
+      "bbox_xyxy": [
+        228,
+        154,
+        310,
+        181
+      ],
+      "crop_size": [
+        82,
+        27
+      ],
+      "extract_ms": 0.03429999924264848,
+      "knn_ms": 33.50080001109745,
+      "knn": "HR26C06739",
+      "segments": 10,
+      "prepared": {
+        "native": {
+          "ms": 0.2899000101024285,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.136899995501153,
+          "rectification": "perspective",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "IR26CU6799",
+            "raw_lines": [
+              "IR26CU6799"
+            ],
+            "confidence": 0.29430827262791465,
+            "line_count": 1,
+            "cpu_ms": 96.45099999033846
+          },
+          "opencv": {
+            "text": "IR26CU6789",
+            "raw_lines": [
+              "IR 26CU6789"
+            ],
+            "confidence": 0.42811234833030776,
+            "line_count": 1,
+            "cpu_ms": 82.26730000751559
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "HR26CU6799",
+            "raw_lines": [
+              "HR 26CU6799"
+            ],
+            "confidence": 0.9671123623847961,
+            "line_count": 1,
+            "cpu_ms": 39.06670000287704
+          },
+          "opencv": {
+            "text": "HR26CU6799",
+            "raw_lines": [
+              "HR 26CU6799"
+            ],
+            "confidence": 0.9742175936698914,
+            "line_count": 1,
+            "cpu_ms": 76.33339999301825
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars81_gt_0",
+      "text": "ROY9",
+      "status": "readable",
+      "stem": "Cars81",
+      "gt_bbox": [
+        297,
+        100,
+        327,
+        125
+      ],
+      "partition": "confirmation",
+      "yolo_ms": 48.856099994736724,
+      "confidence": 0.6066,
+      "iou": 0.7452080338768267,
+      "bbox_xyxy": [
+        292,
+        101,
+        327,
+        124
+      ],
+      "crop_size": [
+        35,
+        23
+      ],
+      "extract_ms": 0.030399998649954796,
+      "knn_ms": 22.933300002478063,
+      "knn": "11MV81",
+      "segments": 6,
+      "prepared": {
+        "native": {
+          "ms": 0.17169999773614109,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.575099999783561,
+          "rectification": "rotation",
+          "side_trim": [
+            0,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "LROO",
+            "raw_lines": [
+              "Lroo"
+            ],
+            "confidence": 0.05092904344201088,
+            "line_count": 1,
+            "cpu_ms": 143.83580000139773
+          },
+          "opencv": {
+            "text": "BD",
+            "raw_lines": [
+              "bd"
+            ],
+            "confidence": 0.02156736196286372,
+            "line_count": 1,
+            "cpu_ms": 91.5744999947492
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "ROY9",
+            "raw_lines": [
+              "ROY9"
+            ],
+            "confidence": 0.7562589645385742,
+            "line_count": 1,
+            "cpu_ms": 40.460399992298335
+          },
+          "opencv": {
+            "text": "ROY9",
+            "raw_lines": [
+              "ROY 9"
+            ],
+            "confidence": 0.7917811870574951,
+            "line_count": 1,
+            "cpu_ms": 89.37800000421703
+          }
+        }
+      }
+    },
+    {
+      "plate": "Cars96_gt_0",
+      "text": "PGMN112",
+      "status": "readable",
+      "stem": "Cars96",
+      "gt_bbox": [
+        133,
+        126,
+        261,
+        160
+      ],
+      "partition": "calibration",
+      "yolo_ms": 54.26330000045709,
+      "confidence": 0.765,
+      "iou": 0.9021478151948605,
+      "bbox_xyxy": [
+        136,
+        125,
+        262,
+        158
+      ],
+      "crop_size": [
+        126,
+        33
+      ],
+      "extract_ms": 0.03619999915827066,
+      "knn_ms": 33.20099999837112,
+      "knn": "PG011N112",
+      "segments": 9,
+      "prepared": {
+        "native": {
+          "ms": 0.2952999930130318,
+          "rectification": "none",
+          "side_trim": [
+            0,
+            0
+          ]
+        },
+        "opencv": {
+          "ms": 4.394000003230758,
+          "rectification": "perspective",
+          "side_trim": [
+            3,
+            0
+          ]
+        }
+      },
+      "ocr": {
+        "easyocr": {
+          "native": {
+            "text": "PGONN12",
+            "raw_lines": [
+              "PGoNN12"
+            ],
+            "confidence": 0.3773365248419862,
+            "line_count": 1,
+            "cpu_ms": 119.09839999862015
+          },
+          "opencv": {
+            "text": "PGOWN12",
+            "raw_lines": [
+              "PGoWN12"
+            ],
+            "confidence": 0.26120534412989044,
+            "line_count": 1,
+            "cpu_ms": 110.23920000297949
+          }
+        },
+        "paddleocr": {
+          "native": {
+            "text": "PGMN112",
+            "raw_lines": [
+              "PGMN112"
+            ],
+            "confidence": 0.9489158987998962,
+            "line_count": 1,
+            "cpu_ms": 40.47849999915343
+          },
+          "opencv": {
+            "text": "PGMN112",
+            "raw_lines": [
+              "PGMN112"
+            ],
+            "confidence": 0.9987049698829651,
+            "line_count": 1,
+            "cpu_ms": 90.11829999508336
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3534 @@
+{
+  "scope": [
+    "train",
+    "val"
+  ],
+  "test_accessed": false,
+  "validation_coverage": {
+    "readable": 50,
+    "uncertain": 13,
+    "training_overlap": 2,
+    "multiple_registrations": 1,
+    "badge": 1
+  },
+  "baseline_model_sha256": "9b96103573f5d1c0664059e90e67117a7c905186919aaa4bd3cb4c1f56abf7c8",
+  "active_model_sha256": "9b96103573f5d1c0664059e90e67117a7c905186919aaa4bd3cb4c1f56abf7c8",
+  "matched_detections": 47,
+  "model_saved": false,
+  "promotion_gate_passed": false,
+  "paired_cer_delta_ci95": [
+    -0.09910588023088023,
+    -0.004443181818181837
+  ],
+  "active_before_classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y"
+  ],
+  "candidate_classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "coverage": {
+    "0": {
+      "train_before": 58,
+      "train_reviewed": 58,
+      "fit_distinct": 58,
+      "augmented": 0,
+      "validation_glyphs": 13,
+      "train_oof_correct": 30
+    },
+    "1": {
+      "train_before": 148,
+      "train_reviewed": 148,
+      "fit_distinct": 148,
+      "augmented": 0,
+      "validation_glyphs": 36,
+      "train_oof_correct": 121
+    },
+    "2": {
+      "train_before": 96,
+      "train_reviewed": 96,
+      "fit_distinct": 96,
+      "augmented": 0,
+      "validation_glyphs": 16,
+      "train_oof_correct": 90
+    },
+    "3": {
+      "train_before": 52,
+      "train_reviewed": 52,
+      "fit_distinct": 50,
+      "augmented": 0,
+      "validation_glyphs": 2,
+      "train_oof_correct": 37
+    },
+    "4": {
+      "train_before": 45,
+      "train_reviewed": 45,
+      "fit_distinct": 45,
+      "augmented": 0,
+      "validation_glyphs": 7,
+      "train_oof_correct": 34
+    },
+    "5": {
+      "train_before": 58,
+      "train_reviewed": 58,
+      "fit_distinct": 58,
+      "augmented": 0,
+      "validation_glyphs": 12,
+      "train_oof_correct": 46
+    },
+    "6": {
+      "train_before": 72,
+      "train_reviewed": 72,
+      "fit_distinct": 72,
+      "augmented": 0,
+      "validation_glyphs": 11,
+      "train_oof_correct": 59
+    },
+    "7": {
+      "train_before": 34,
+      "train_reviewed": 34,
+      "fit_distinct": 34,
+      "augmented": 0,
+      "validation_glyphs": 4,
+      "train_oof_correct": 28
+    },
+    "8": {
+      "train_before": 43,
+      "train_reviewed": 43,
+      "fit_distinct": 42,
+      "augmented": 0,
+      "validation_glyphs": 8,
+      "train_oof_correct": 31
+    },
+    "9": {
+      "train_before": 20,
+      "train_reviewed": 20,
+      "fit_distinct": 20,
+      "augmented": 6,
+      "validation_glyphs": 8,
+      "train_oof_correct": 14
+    },
+    "A": {
+      "train_before": 39,
+      "train_reviewed": 39,
+      "fit_distinct": 39,
+      "augmented": 0,
+      "validation_glyphs": 3,
+      "train_oof_correct": 35
+    },
+    "B": {
+      "train_before": 44,
+      "train_reviewed": 44,
+      "fit_distinct": 44,
+      "augmented": 0,
+      "validation_glyphs": 1,
+      "train_oof_correct": 35
+    },
+    "C": {
+      "train_before": 27,
+      "train_reviewed": 27,
+      "fit_distinct": 27,
+      "augmented": 0,
+      "validation_glyphs": 5,
+      "train_oof_correct": 20
+    },
+    "D": {
+      "train_before": 40,
+      "train_reviewed": 40,
+      "fit_distinct": 40,
+      "augmented": 0,
+      "validation_glyphs": 0,
+      "train_oof_correct": 31
+    },
+    "E": {
+      "train_before": 32,
+      "train_reviewed": 32,
+      "fit_distinct": 32,
+      "augmented": 0,
+      "validation_glyphs": 5,
+      "train_oof_correct": 27
+    },
+    "F": {
+      "train_before": 11,
+      "train_reviewed": 11,
+      "fit_distinct": 11,
+      "augmented": 15,
+      "validation_glyphs": 6,
+      "train_oof_correct": 9
+    },
+    "G": {
+      "train_before": 11,
+      "train_reviewed": 11,
+      "fit_distinct": 11,
+      "augmented": 15,
+      "validation_glyphs": 0,
+      "train_oof_correct": 9
+    },
+    "H": {
+      "train_before": 34,
+      "train_reviewed": 34,
+      "fit_distinct": 34,
+      "augmented": 0,
+      "validation_glyphs": 2,
+      "train_oof_correct": 34
+    },
+    "I": {
+      "train_before": 12,
+      "train_reviewed": 12,
+      "fit_distinct": 12,
+      "augmented": 14,
+      "validation_glyphs": 0,
+      "train_oof_correct": 2
+    },
+    "J": {
+      "train_before": 13,
+      "train_reviewed": 13,
+      "fit_distinct": 13,
+      "augmented": 13,
+      "validation_glyphs": 0,
+      "train_oof_correct": 10
+    },
+    "K": {
+      "train_before": 19,
+      "train_reviewed": 19,
+      "fit_distinct": 19,
+      "augmented": 7,
+      "validation_glyphs": 3,
+      "train_oof_correct": 17
+    },
+    "L": {
+      "train_before": 22,
+      "train_reviewed": 22,
+      "fit_distinct": 22,
+      "augmented": 4,
+      "validation_glyphs": 8,
+      "train_oof_correct": 20
+    },
+    "M": {
+      "train_before": 33,
+      "train_reviewed": 33,
+      "fit_distinct": 33,
+      "augmented": 0,
+      "validation_glyphs": 2,
+      "train_oof_correct": 24
+    },
+    "N": {
+      "train_before": 23,
+      "train_reviewed": 23,
+      "fit_distinct": 23,
+      "augmented": 3,
+      "validation_glyphs": 7,
+      "train_oof_correct": 19
+    },
+    "O": {
+      "train_before": 26,
+      "train_reviewed": 26,
+      "fit_distinct": 26,
+      "augmented": 0,
+      "validation_glyphs": 0,
+      "train_oof_correct": 16
+    },
+    "P": {
+      "train_before": 19,
+      "train_reviewed": 19,
+      "fit_distinct": 19,
+      "augmented": 7,
+      "validation_glyphs": 5,
+      "train_oof_correct": 19
+    },
+    "Q": {
+      "train_before": 2,
+      "train_reviewed": 2,
+      "fit_distinct": 2,
+      "augmented": 10,
+      "validation_glyphs": 0,
+      "train_oof_correct": 0
+    },
+    "R": {
+      "train_before": 37,
+      "train_reviewed": 37,
+      "fit_distinct": 37,
+      "augmented": 0,
+      "validation_glyphs": 6,
+      "train_oof_correct": 33
+    },
+    "S": {
+      "train_before": 13,
+      "train_reviewed": 13,
+      "fit_distinct": 13,
+      "augmented": 13,
+      "validation_glyphs": 0,
+      "train_oof_correct": 11
+    },
+    "T": {
+      "train_before": 20,
+      "train_reviewed": 20,
+      "fit_distinct": 20,
+      "augmented": 6,
+      "validation_glyphs": 0,
+      "train_oof_correct": 17
+    },
+    "U": {
+      "train_before": 9,
+      "train_reviewed": 9,
+      "fit_distinct": 9,
+      "augmented": 17,
+      "validation_glyphs": 0,
+      "train_oof_correct": 7
+    },
+    "V": {
+      "train_before": 16,
+      "train_reviewed": 16,
+      "fit_distinct": 16,
+      "augmented": 10,
+      "validation_glyphs": 2,
+      "train_oof_correct": 14
+    },
+    "W": {
+      "train_before": 12,
+      "train_reviewed": 12,
+      "fit_distinct": 12,
+      "augmented": 14,
+      "validation_glyphs": 0,
+      "train_oof_correct": 1
+    },
+    "X": {
+      "train_before": 13,
+      "train_reviewed": 13,
+      "fit_distinct": 13,
+      "augmented": 13,
+      "validation_glyphs": 2,
+      "train_oof_correct": 13
+    },
+    "Y": {
+      "train_before": 16,
+      "train_reviewed": 16,
+      "fit_distinct": 16,
+      "augmented": 10,
+      "validation_glyphs": 2,
+      "train_oof_correct": 12
+    },
+    "Z": {
+      "train_before": 10,
+      "train_reviewed": 10,
+      "fit_distinct": 10,
+      "augmented": 16,
+      "validation_glyphs": 0,
+      "train_oof_correct": 8
+    }
+  },
+  "review": [
+    {
+      "plate": "Cars358_gt_1",
+      "label": "Z",
+      "x": "81",
+      "y": "9",
+      "width": "49",
+      "height": "70",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars358_gt_1",
+      "label": "Z",
+      "x": "358",
+      "y": "12",
+      "width": "51",
+      "height": "70",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars358_gt_0",
+      "label": "Z",
+      "x": "95",
+      "y": "17",
+      "width": "44",
+      "height": "62",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars387_gt_0",
+      "label": "Z",
+      "x": "126",
+      "y": "31",
+      "width": "16",
+      "height": "27",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars71_gt_1",
+      "label": "Z",
+      "x": "280",
+      "y": "24",
+      "width": "29",
+      "height": "48",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars178_gt_0",
+      "label": "Z",
+      "x": "156",
+      "y": "32",
+      "width": "20",
+      "height": "44",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars402_gt_0",
+      "label": "Q",
+      "x": "144",
+      "y": "21",
+      "width": "48",
+      "height": "64",
+      "polarity": "light_on_dark",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars122_gt_0",
+      "label": "I",
+      "x": "148",
+      "y": "17",
+      "width": "13",
+      "height": "57",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars156_gt_0",
+      "label": "I",
+      "x": "182",
+      "y": "18",
+      "width": "16",
+      "height": "60",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars166_gt_0",
+      "label": "I",
+      "x": "7",
+      "y": "38",
+      "width": "6",
+      "height": "45",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars183_gt_0",
+      "label": "I",
+      "x": "143",
+      "y": "17",
+      "width": "14",
+      "height": "66",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars286_gt_0",
+      "label": "I",
+      "x": "46",
+      "y": "39",
+      "width": "22",
+      "height": "44",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars314_gt_0",
+      "label": "I",
+      "x": "35",
+      "y": "38",
+      "width": "17",
+      "height": "36",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars363_gt_0",
+      "label": "I",
+      "x": "64",
+      "y": "17",
+      "width": "15",
+      "height": "49",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars64_gt_0",
+      "label": "I",
+      "x": "408",
+      "y": "20",
+      "width": "41",
+      "height": "63",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars205_gt_0",
+      "label": "O",
+      "x": "33",
+      "y": "26",
+      "width": "18",
+      "height": "41",
+      "polarity": "light_on_dark",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars205_gt_0",
+      "label": "O",
+      "x": "118",
+      "y": "27",
+      "width": "17",
+      "height": "42",
+      "polarity": "light_on_dark",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars257_gt_0",
+      "label": "O",
+      "x": "14",
+      "y": "17",
+      "width": "46",
+      "height": "64",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars298_gt_0",
+      "label": "O",
+      "x": "127",
+      "y": "28",
+      "width": "19",
+      "height": "44",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars345_gt_0",
+      "label": "O",
+      "x": "16",
+      "y": "31",
+      "width": "15",
+      "height": "40",
+      "polarity": "light_on_dark",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars298_gt_0",
+      "label": "M",
+      "x": "84",
+      "y": "28",
+      "width": "18",
+      "height": "44",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars345_gt_0",
+      "label": "M",
+      "x": "36",
+      "y": "30",
+      "width": "15",
+      "height": "41",
+      "polarity": "light_on_dark",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars345_gt_0",
+      "label": "M",
+      "x": "94",
+      "y": "31",
+      "width": "16",
+      "height": "40",
+      "polarity": "light_on_dark",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars404_gt_0",
+      "label": "M",
+      "x": "84",
+      "y": "32",
+      "width": "24",
+      "height": "49",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars279_gt_0",
+      "label": "M",
+      "x": "33",
+      "y": "33",
+      "width": "19",
+      "height": "33",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars279_gt_0",
+      "label": "M",
+      "x": "50",
+      "y": "29",
+      "width": "20",
+      "height": "32",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars363_gt_0",
+      "label": "W",
+      "x": "23",
+      "y": "17",
+      "width": "27",
+      "height": "50",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars363_gt_0",
+      "label": "W",
+      "x": "93",
+      "y": "17",
+      "width": "27",
+      "height": "49",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars374_gt_0",
+      "label": "W",
+      "x": "244",
+      "y": "17",
+      "width": "38",
+      "height": "58",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars62_gt_0",
+      "label": "W",
+      "x": "14",
+      "y": "33",
+      "width": "17",
+      "height": "39",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars206_gt_0",
+      "label": "U",
+      "x": "170",
+      "y": "33",
+      "width": "24",
+      "height": "34",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars62_gt_0",
+      "label": "U",
+      "x": "117",
+      "y": "33",
+      "width": "18",
+      "height": "40",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    },
+    {
+      "plate": "Cars224_gt_0",
+      "label": "U",
+      "x": "132",
+      "y": "29",
+      "width": "20",
+      "height": "34",
+      "polarity": "dark_on_light",
+      "materialized": true,
+      "wrong_labels_archived": []
+    }
+  ],
+  "train_groups": 167,
+  "parameters": {
+    "n_neighbors": 1,
+    "metric": "manhattan",
+    "weights": "distance",
+    "use_scaler": true
+  },
+  "train_search": [
+    {
+      "n_neighbors": 1,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": false,
+      "macro_f1": 0.7407452745647168,
+      "accuracy": 0.8010204081632653
+    },
+    {
+      "n_neighbors": 1,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": true,
+      "macro_f1": 0.7453644173388366,
+      "accuracy": 0.7933673469387755
+    },
+    {
+      "n_neighbors": 1,
+      "metric": "cosine",
+      "weights": "distance",
+      "use_scaler": false,
+      "macro_f1": 0.740353325719949,
+      "accuracy": 0.7916666666666666
+    },
+    {
+      "n_neighbors": 1,
+      "metric": "cosine",
+      "weights": "distance",
+      "use_scaler": true,
+      "macro_f1": 0.7251831199841772,
+      "accuracy": 0.7755102040816326
+    },
+    {
+      "n_neighbors": 3,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": false,
+      "macro_f1": 0.7261334329944444,
+      "accuracy": 0.7797619047619048
+    },
+    {
+      "n_neighbors": 3,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": true,
+      "macro_f1": 0.7284395774299507,
+      "accuracy": 0.7780612244897959
+    },
+    {
+      "n_neighbors": 3,
+      "metric": "cosine",
+      "weights": "distance",
+      "use_scaler": false,
+      "macro_f1": 0.726173025644202,
+      "accuracy": 0.7755102040816326
+    },
+    {
+      "n_neighbors": 3,
+      "metric": "cosine",
+      "weights": "distance",
+      "use_scaler": true,
+      "macro_f1": 0.7172193426358731,
+      "accuracy": 0.7704081632653061
+    },
+    {
+      "n_neighbors": 5,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": false,
+      "macro_f1": 0.7076576485222089,
+      "accuracy": 0.7755102040816326
+    },
+    {
+      "n_neighbors": 5,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": true,
+      "macro_f1": 0.6966124073362445,
+      "accuracy": 0.7593537414965986
+    },
+    {
+      "n_neighbors": 5,
+      "metric": "cosine",
+      "weights": "distance",
+      "use_scaler": false,
+      "macro_f1": 0.7208351083454653,
+      "accuracy": 0.7772108843537415
+    },
+    {
+      "n_neighbors": 5,
+      "metric": "cosine",
+      "weights": "distance",
+      "use_scaler": true,
+      "macro_f1": 0.7143849537666533,
+      "accuracy": 0.7704081632653061
+    }
+  ],
+  "distance_limits": {
+    "0": 147.76439670419785,
+    "1": 99.46002446422354,
+    "2": 190.12502023088746,
+    "3": 184.32717970530794,
+    "4": 195.33393750907817,
+    "5": 181.19415260106325,
+    "6": 154.36099967513584,
+    "7": 197.04303612022196,
+    "8": 140.69382615836076,
+    "9": 181.85842809431486,
+    "A": 137.4314139172027,
+    "B": 193.24867471335455,
+    "C": 194.38844150821672,
+    "D": 111.49815412450988,
+    "E": 183.1202907821396,
+    "F": 200.72467746631946,
+    "G": 153.01972739116172,
+    "H": 144.50514260742275,
+    "I": 150.03076268224396,
+    "J": 168.19889860600233,
+    "K": 186.99100515794126,
+    "L": 242.32315801037464,
+    "M": 224.85180318769997,
+    "N": 144.7423938423395,
+    "O": 110.4546886368189,
+    "P": 128.70612333780153,
+    "Q": 171.59111275156465,
+    "R": 140.71434209188448,
+    "S": 166.10500795168338,
+    "T": 134.67610348231972,
+    "U": 138.8625526014017,
+    "V": 159.98925348185003,
+    "W": 142.44932334201874,
+    "X": 166.31376620363437,
+    "Y": 152.66177520010388,
+    "Z": 189.66479180824246
+  },
+  "metrics": {
+    "active": {
+      "crops": {
+        "selection": {
+          "plates": 25,
+          "registrations": 16,
+          "exact": 0,
+          "cer": 0.7624309392265194,
+          "group_exact": 0.0,
+          "group_cer": 0.824707454004329,
+          "over": 13,
+          "under": 6,
+          "correct_length": 6
+        },
+        "confirmation": {
+          "plates": 25,
+          "registrations": 14,
+          "exact": 4,
+          "cer": 0.5087719298245614,
+          "group_exact": 0.13333333333333333,
+          "group_cer": 0.6764928193499623,
+          "over": 11,
+          "under": 2,
+          "correct_length": 12
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 4,
+          "cer": 0.6392045454545454,
+          "group_exact": 0.06222222222222222,
+          "group_cer": 0.7555406244989578,
+          "over": 24,
+          "under": 8,
+          "correct_length": 18
+        }
+      },
+      "end_to_end": {
+        "selection": {
+          "plates": 25,
+          "registrations": 16,
+          "exact": 2,
+          "cer": 0.6685082872928176,
+          "group_exact": 0.125,
+          "group_cer": 0.6803030303030303,
+          "over": 12,
+          "under": 7,
+          "correct_length": 6
+        },
+        "confirmation": {
+          "plates": 25,
+          "registrations": 14,
+          "exact": 4,
+          "cer": 0.5029239766081871,
+          "group_exact": 0.14285714285714285,
+          "group_cer": 0.6472222222222223,
+          "over": 12,
+          "under": 3,
+          "correct_length": 10
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 6,
+          "cer": 0.5880681818181818,
+          "group_exact": 0.13333333333333333,
+          "group_cer": 0.6648653198653199,
+          "over": 24,
+          "under": 10,
+          "correct_length": 16
+        }
+      },
+      "character_accuracy": 0.9204545454545454
+    },
+    "refit": {
+      "crops": {
+        "selection": {
+          "plates": 25,
+          "registrations": 16,
+          "exact": 0,
+          "cer": 0.7348066298342542,
+          "group_exact": 0.0,
+          "group_cer": 0.8079359442640692,
+          "over": 13,
+          "under": 6,
+          "correct_length": 6
+        },
+        "confirmation": {
+          "plates": 25,
+          "registrations": 14,
+          "exact": 3,
+          "cer": 0.5087719298245614,
+          "group_exact": 0.06190476190476191,
+          "group_cer": 0.6569349962207104,
+          "over": 11,
+          "under": 2,
+          "correct_length": 12
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 3,
+          "cer": 0.625,
+          "group_exact": 0.02888888888888889,
+          "group_cer": 0.7374688351771684,
+          "over": 24,
+          "under": 8,
+          "correct_length": 18
+        }
+      },
+      "end_to_end": {
+        "selection": {
+          "plates": 25,
+          "registrations": 16,
+          "exact": 2,
+          "cer": 0.6187845303867403,
+          "group_exact": 0.125,
+          "group_cer": 0.6158143939393939,
+          "over": 12,
+          "under": 7,
+          "correct_length": 6
+        },
+        "confirmation": {
+          "plates": 25,
+          "registrations": 14,
+          "exact": 3,
+          "cer": 0.49707602339181284,
+          "group_exact": 0.07142857142857142,
+          "group_cer": 0.6443310657596372,
+          "over": 12,
+          "under": 3,
+          "correct_length": 10
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 5,
+          "cer": 0.5596590909090909,
+          "group_exact": 0.1,
+          "group_cer": 0.6291221741221741,
+          "over": 24,
+          "under": 10,
+          "correct_length": 16
+        }
+      },
+      "character_accuracy": 0.8238636363636364
+    },
+    "candidate": {
+      "crops": {
+        "selection": {
+          "plates": 25,
+          "registrations": 16,
+          "exact": 1,
+          "cer": 0.6906077348066298,
+          "group_exact": 0.015625,
+          "group_cer": 0.7757930871212121,
+          "over": 9,
+          "under": 7,
+          "correct_length": 9
+        },
+        "confirmation": {
+          "plates": 25,
+          "registrations": 14,
+          "exact": 3,
+          "cer": 0.49707602339181284,
+          "group_exact": 0.06190476190476191,
+          "group_cer": 0.6513794406651549,
+          "over": 9,
+          "under": 3,
+          "correct_length": 13
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 4,
+          "cer": 0.5965909090909091,
+          "group_exact": 0.037222222222222226,
+          "group_cer": 0.7177333854417187,
+          "over": 18,
+          "under": 10,
+          "correct_length": 22
+        }
+      },
+      "end_to_end": {
+        "selection": {
+          "plates": 25,
+          "registrations": 16,
+          "exact": 2,
+          "cer": 0.56353591160221,
+          "group_exact": 0.125,
+          "group_cer": 0.5854572510822511,
+          "over": 6,
+          "under": 7,
+          "correct_length": 12
+        },
+        "confirmation": {
+          "plates": 25,
+          "registrations": 14,
+          "exact": 3,
+          "cer": 0.49707602339181284,
+          "group_exact": 0.07142857142857142,
+          "group_cer": 0.6443310657596372,
+          "over": 12,
+          "under": 3,
+          "correct_length": 10
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 5,
+          "cer": 0.53125,
+          "group_exact": 0.1,
+          "group_cer": 0.612931697931698,
+          "over": 18,
+          "under": 10,
+          "correct_length": 22
+        }
+      },
+      "character_accuracy": 0.8238636363636364
+    },
+    "candidate_shape": {
+      "crops": {
+        "selection": {
+          "plates": 25,
+          "registrations": 16,
+          "exact": 1,
+          "cer": 0.6906077348066298,
+          "group_exact": 0.015625,
+          "group_cer": 0.7757930871212121,
+          "over": 9,
+          "under": 7,
+          "correct_length": 9
+        },
+        "confirmation": {
+          "plates": 25,
+          "registrations": 14,
+          "exact": 3,
+          "cer": 0.49707602339181284,
+          "group_exact": 0.06190476190476191,
+          "group_cer": 0.6513794406651549,
+          "over": 9,
+          "under": 3,
+          "correct_length": 13
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 4,
+          "cer": 0.5965909090909091,
+          "group_exact": 0.037222222222222226,
+          "group_cer": 0.7177333854417187,
+          "over": 18,
+          "under": 10,
+          "correct_length": 22
+        }
+      },
+      "end_to_end": {
+        "selection": {
+          "plates": 25,
+          "registrations": 16,
+          "exact": 6,
+          "cer": 0.5414364640883977,
+          "group_exact": 0.1875,
+          "group_cer": 0.5765286796536797,
+          "over": 6,
+          "under": 7,
+          "correct_length": 12
+        },
+        "confirmation": {
+          "plates": 25,
+          "registrations": 14,
+          "exact": 3,
+          "cer": 0.49707602339181284,
+          "group_exact": 0.07142857142857142,
+          "group_cer": 0.6443310657596372,
+          "over": 12,
+          "under": 3,
+          "correct_length": 10
+        },
+        "all": {
+          "plates": 50,
+          "registrations": 30,
+          "exact": 9,
+          "cer": 0.5198863636363636,
+          "group_exact": 0.13333333333333333,
+          "group_cer": 0.6081697931697931,
+          "over": 18,
+          "under": 10,
+          "correct_length": 22
+        }
+      },
+      "character_accuracy": 0.8238636363636364
+    }
+  },
+  "exploratory_shape_thresholds": {
+    "M": -0.3527236829493575,
+    "W": 0.2582503409712227
+  },
+  "validation_cases": [
+    {
+      "plate": "Cars107_gt_0",
+      "text": "MH20BQ20",
+      "status": "readable",
+      "partition": "selection",
+      "height": 51,
+      "readings": {
+        "active": {
+          "crop": "11",
+          "detected": "B3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "11",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "11",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "11",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars114_gt_0",
+      "text": "AP29BP585",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 240,
+      "readings": {
+        "active": {
+          "crop": "80N",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "8MN",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "8MN",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "8MN",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars131_gt_0",
+      "text": "AP29BP585",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 216,
+      "readings": {
+        "active": {
+          "crop": "EP72",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "8P1P",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "8P1P",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "8P1P",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars149_gt_0",
+      "text": "7VIG263",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 21,
+      "readings": {
+        "active": {
+          "crop": "1V16253",
+          "detected": "7V16269",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "7W1D259",
+          "detected": "7W16269",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "7W1D259",
+          "detected": "7W16269",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "7W1D259",
+          "detected": "7W16269",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars153_gt_0",
+      "text": "MH20BQ20",
+      "status": "readable",
+      "partition": "selection",
+      "height": 52,
+      "readings": {
+        "active": {
+          "crop": "1BB",
+          "detected": "B3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1MB",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "1MB",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "1MB",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars159_gt_0",
+      "text": "DL7CN5617",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 27,
+      "readings": {
+        "active": {
+          "crop": "1DL2CN56H2",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1DL2CN5612",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "DL2CN5612",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                6,
+                26,
+                5,
+                39
+              ],
+              "reason": "contour de bande latérale colorée",
+              "before": "1",
+              "score": 1.0,
+              "distance_ratio": 1.0114706816592693
+            }
+          ],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "DL2CN5612",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                6,
+                26,
+                5,
+                39
+              ],
+              "reason": "contour de bande latérale colorée",
+              "before": "1",
+              "score": 1.0,
+              "distance_ratio": 1.0114706816592693
+            }
+          ],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars160_gt_0",
+      "text": "007PLATECOM",
+      "status": "readable",
+      "partition": "selection",
+      "height": 37,
+      "readings": {
+        "active": {
+          "crop": "1111M1BC01",
+          "detected": "DMA1E0D1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "M111MTBCOT",
+          "detected": "DMATEC01",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "M111MTBCOT",
+          "detected": "DMATEC01",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "M111MTBCOT",
+          "detected": "DMATEC01",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars165_gt_0",
+      "text": "TN21AU1153",
+      "status": "readable",
+      "partition": "selection",
+      "height": 37,
+      "readings": {
+        "active": {
+          "crop": "NNW1A01N53",
+          "detected": "1NNBNAW1N53",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "NNW1AJ1N53",
+          "detected": "1NNBNAU1N53",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "NNW1AJ1N53",
+          "detected": "1NNBNAU1N53",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "NNW1AJ1N53",
+          "detected": "1NNBNAU1N53",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars167_gt_0",
+      "text": "15LK10898",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 31,
+      "readings": {
+        "active": {
+          "crop": "15LK10898",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "15LK10898",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "15LK10898",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "15LK10898",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars170_gt_0",
+      "text": "983",
+      "status": "readable",
+      "partition": "selection",
+      "height": 34,
+      "readings": {
+        "active": {
+          "crop": "836D2",
+          "detected": "3BD1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "893D2",
+          "detected": "9BD1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "893D2",
+          "detected": "9BD1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "893D2",
+          "detected": "9BD1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars192_gt_0",
+      "text": "E4GLE",
+      "status": "readable",
+      "partition": "selection",
+      "height": 23,
+      "readings": {
+        "active": {
+          "crop": "E216115",
+          "detected": "E4GLE",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "J716115",
+          "detected": "E4GLE",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "J71611",
+          "detected": "E4GLE",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                340,
+                33,
+                33,
+                30
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "5",
+              "score": 1.0,
+              "distance_ratio": 1.7419488785748058
+            }
+          ],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "J71611",
+          "detected": "E4GLE",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                340,
+                33,
+                33,
+                30
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "5",
+              "score": 1.0,
+              "distance_ratio": 1.7419488785748058
+            }
+          ],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars19_gt_0",
+      "text": "AFR2011",
+      "status": "readable",
+      "partition": "selection",
+      "height": 37,
+      "readings": {
+        "active": {
+          "crop": "AER2011",
+          "detected": "AEH2011",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "AGR2011",
+          "detected": "AEH2011",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "AGR2011",
+          "detected": "AEH2011",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "AGR2011",
+          "detected": "AEH2011",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars1_gt_0",
+      "text": "PGMN112",
+      "status": "readable",
+      "partition": "selection",
+      "height": 32,
+      "readings": {
+        "active": {
+          "crop": "P0014N1D21",
+          "detected": "PG011N112",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "P001MN1D21",
+          "detected": "PG011N112",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "P01MN1D21",
+          "detected": "PGWN112",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                131,
+                21,
+                28,
+                32
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3021580431274737
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  157,
+                  17,
+                  14,
+                  56
+                ],
+                [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              ],
+              "before": "11",
+              "after": "W",
+              "distance_ratio": 0.8136870666616594
+            },
+            {
+              "action": "reject",
+              "box": [
+                121,
+                29,
+                28,
+                31
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3006090784171471
+            }
+          ]
+        },
+        "candidate_shape": {
+          "crop": "P01MN1D21",
+          "detected": "PGMN112",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                131,
+                21,
+                28,
+                32
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3021580431274737
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  157,
+                  17,
+                  14,
+                  56
+                ],
+                [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              ],
+              "before": "11",
+              "after": "M",
+              "distance_ratio": 0.5278943908543343
+            },
+            {
+              "action": "reject",
+              "box": [
+                121,
+                29,
+                28,
+                31
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3006090784171471
+            }
+          ]
+        }
+      }
+    },
+    {
+      "plate": "Cars213_gt_0",
+      "text": "DID2",
+      "status": "readable",
+      "partition": "selection",
+      "height": 34,
+      "readings": {
+        "active": {
+          "crop": "171",
+          "detected": "71",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "171",
+          "detected": "71",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "171",
+          "detected": "71",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "171",
+          "detected": "71",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars217_gt_0",
+      "text": "AFR2011",
+      "status": "readable",
+      "partition": "selection",
+      "height": 35,
+      "readings": {
+        "active": {
+          "crop": "AHH2011",
+          "detected": "AEH2011",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "AGH2011",
+          "detected": "AEH2011",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "AGH2011",
+          "detected": "AEH2011",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "AGH2011",
+          "detected": "AEH2011",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars220_gt_0",
+      "text": "PG55585",
+      "status": "readable",
+      "partition": "selection",
+      "height": 14,
+      "readings": {
+        "active": {
+          "crop": "1180555851",
+          "detected": "119055565",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1IP0555851",
+          "detected": "TI9055565",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "1IP0555851",
+          "detected": "TI9055565",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "1IP0555851",
+          "detected": "TI9055565",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars22_gt_0",
+      "text": "YAMRAJ",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 12,
+      "readings": {
+        "active": {
+          "crop": "D171A4071",
+          "detected": "MB0D8D",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "D17OAOO71",
+          "detected": "YBOD3D",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "D17OAOO71",
+          "detected": "YBOD3D",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "D17OAOO71",
+          "detected": "YBOD3D",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars239_gt_0",
+      "text": "15LK10898",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 30,
+      "readings": {
+        "active": {
+          "crop": "15LK10898",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "15LK10898",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "15LK10898",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "15LK10898",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars23_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 39,
+      "readings": {
+        "active": {
+          "crop": "E20E9",
+          "detected": "9Y01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "EB0C9",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "EB0C9",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "EB0C9",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars250_gt_0",
+      "text": "PGMN112",
+      "status": "readable",
+      "partition": "selection",
+      "height": 37,
+      "readings": {
+        "active": {
+          "crop": "P00WN112",
+          "detected": "PG011N112",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "P00WN112",
+          "detected": "PG011N112",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "P0WN112",
+          "detected": "PGWN112",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                118,
+                32,
+                25,
+                28
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.4265694429605085
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  157,
+                  17,
+                  14,
+                  56
+                ],
+                [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              ],
+              "before": "11",
+              "after": "W",
+              "distance_ratio": 0.8136870666616594
+            },
+            {
+              "action": "reject",
+              "box": [
+                121,
+                29,
+                28,
+                31
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3006090784171471
+            }
+          ]
+        },
+        "candidate_shape": {
+          "crop": "P0WN112",
+          "detected": "PGMN112",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                118,
+                32,
+                25,
+                28
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.4265694429605085
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  157,
+                  17,
+                  14,
+                  56
+                ],
+                [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              ],
+              "before": "11",
+              "after": "M",
+              "distance_ratio": 0.5278943908543343
+            },
+            {
+              "action": "reject",
+              "box": [
+                121,
+                29,
+                28,
+                31
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3006090784171471
+            }
+          ]
+        }
+      }
+    },
+    {
+      "plate": "Cars251_gt_0",
+      "text": "H982FKL",
+      "status": "readable",
+      "partition": "selection",
+      "height": 19,
+      "readings": {
+        "active": {
+          "crop": "H1882F11L",
+          "detected": "H18B2F11L",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "H1882F11L",
+          "detected": "H1882F11L",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "H1882F11L",
+          "detected": "H1882F11L",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "H1882F11L",
+          "detected": "H1882F11L",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars261_gt_0",
+      "text": "TS08ER1643",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 80,
+      "readings": {
+        "active": {
+          "crop": "T5D8ER1642",
+          "detected": "1508ER164B",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "TSO8ER1642",
+          "detected": "1508ER164B",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "TSO8ER164",
+          "detected": "1508ER164B",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                514,
+                17,
+                25,
+                32
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "2",
+              "score": 1.0,
+              "distance_ratio": 1.6145640604556966
+            }
+          ],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "TSO8ER164",
+          "detected": "1508ER164B",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                514,
+                17,
+                25,
+                32
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "2",
+              "score": 1.0,
+              "distance_ratio": 1.6145640604556966
+            }
+          ],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars264_gt_0",
+      "text": "FAMU2010",
+      "status": "readable",
+      "partition": "selection",
+      "height": 37,
+      "readings": {
+        "active": {
+          "crop": "A42727771",
+          "detected": "7A4072727",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "54II27777",
+          "detected": "7AJI72727",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "54II27777",
+          "detected": "7AJI72727",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "54II27777",
+          "detected": "7AJI72727",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars287_gt_0",
+      "text": "DL7CN5617",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 33,
+      "readings": {
+        "active": {
+          "crop": "1DL7CN56H7",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1DL7CN56H7",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "1DL7CN56H7",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "1DL7CN56H7",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars29_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 37,
+      "readings": {
+        "active": {
+          "crop": "9214L",
+          "detected": "9Y01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "92Q41",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "92Q41",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "92Q41",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars304_gt_0",
+      "text": "HNYCHIL3",
+      "status": "readable",
+      "partition": "selection",
+      "height": 42,
+      "readings": {
+        "active": {
+          "crop": "HHV0H113",
+          "detected": "H1V01113",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "H1Y0HT13",
+          "detected": "H1Y0HT13",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "H1Y0HT13",
+          "detected": "H1Y0HT13",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "H1Y0HT13",
+          "detected": "H1Y0HT13",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars309_gt_0",
+      "text": "EAB0001",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 85,
+      "readings": {
+        "active": {
+          "crop": "11B0101",
+          "detected": "11B0111",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "11B0101",
+          "detected": "NKB0111",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "11B0101",
+          "detected": "NKB0111",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "11B0101",
+          "detected": "NKB0111",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars327_gt_0",
+      "text": "PGMN112",
+      "status": "readable",
+      "partition": "selection",
+      "height": 29,
+      "readings": {
+        "active": {
+          "crop": "P0011N112",
+          "detected": "PG011N112",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "P0011N112",
+          "detected": "PG011N112",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "P0MN112",
+          "detected": "PGWN112",
+          "crop_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  172,
+                  17,
+                  15,
+                  62
+                ],
+                [
+                  195,
+                  17,
+                  14,
+                  62
+                ]
+              ],
+              "before": "11",
+              "after": "M",
+              "distance_ratio": 0.4032065520070437
+            },
+            {
+              "action": "reject",
+              "box": [
+                131,
+                30,
+                31,
+                35
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.350495345670867
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  157,
+                  17,
+                  14,
+                  56
+                ],
+                [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              ],
+              "before": "11",
+              "after": "W",
+              "distance_ratio": 0.8136870666616594
+            },
+            {
+              "action": "reject",
+              "box": [
+                121,
+                29,
+                28,
+                31
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3006090784171471
+            }
+          ]
+        },
+        "candidate_shape": {
+          "crop": "P0MN112",
+          "detected": "PGMN112",
+          "crop_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  172,
+                  17,
+                  15,
+                  62
+                ],
+                [
+                  195,
+                  17,
+                  14,
+                  62
+                ]
+              ],
+              "before": "11",
+              "after": "M",
+              "distance_ratio": 0.4032065520070437
+            },
+            {
+              "action": "reject",
+              "box": [
+                131,
+                30,
+                31,
+                35
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.350495345670867
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  157,
+                  17,
+                  14,
+                  56
+                ],
+                [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              ],
+              "before": "11",
+              "after": "M",
+              "distance_ratio": 0.5278943908543343
+            },
+            {
+              "action": "reject",
+              "box": [
+                121,
+                29,
+                28,
+                31
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3006090784171471
+            }
+          ]
+        }
+      }
+    },
+    {
+      "plate": "Cars329_gt_0",
+      "text": "16M",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 34,
+      "readings": {
+        "active": {
+          "crop": "16M",
+          "detected": "16M",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "16W",
+          "detected": "16W",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "16W",
+          "detected": "16W",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "16W",
+          "detected": "16W",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars339_gt_0",
+      "text": "007PLATECOM",
+      "status": "readable",
+      "partition": "selection",
+      "height": 34,
+      "readings": {
+        "active": {
+          "crop": "11111M11D01",
+          "detected": "DMA1E0D1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1111HMT1CO1",
+          "detected": "DMATEC01",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "11WHMT1CO1",
+          "detected": "DMATEC01",
+          "crop_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  46,
+                  38,
+                  10,
+                  40
+                ],
+                [
+                  56,
+                  38,
+                  11,
+                  40
+                ]
+              ],
+              "before": "11",
+              "after": "W",
+              "distance_ratio": 0.7716173838371655
+            }
+          ],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "11WHMT1CO1",
+          "detected": "DMATEC01",
+          "crop_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  46,
+                  38,
+                  10,
+                  40
+                ],
+                [
+                  56,
+                  38,
+                  11,
+                  40
+                ]
+              ],
+              "before": "11",
+              "after": "W",
+              "distance_ratio": 0.7716173838371655
+            }
+          ],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars340_gt_0",
+      "text": "VX54FVL",
+      "status": "readable",
+      "partition": "selection",
+      "height": 17,
+      "readings": {
+        "active": {
+          "crop": "1171H1L11",
+          "detected": "VX54FVL",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "117DX1L1I",
+          "detected": "VX54FVL",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "117DX1L1I",
+          "detected": "VX54FVL",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "117DX1L1I",
+          "detected": "VX54FVL",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars348_gt_0",
+      "text": "EAB0001",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 83,
+      "readings": {
+        "active": {
+          "crop": "BRB1111",
+          "detected": "11B0111",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "MWB1111",
+          "detected": "NKB0111",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "MWB1111",
+          "detected": "NKB0111",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "MWB1111",
+          "detected": "NKB0111",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars34_gt_0",
+      "text": "DL7CN5617",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 25,
+      "readings": {
+        "active": {
+          "crop": "1DL7CN5617",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1DL2CM5612",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "1DL2CM5612",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "1DL2CM5612",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars366_gt_0",
+      "text": "MH20BQ20",
+      "status": "readable",
+      "partition": "selection",
+      "height": 48,
+      "readings": {
+        "active": {
+          "crop": "1B3",
+          "detected": "B3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1M3",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "1M3",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "1M3",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars369_gt_0",
+      "text": "15LK10898",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 27,
+      "readings": {
+        "active": {
+          "crop": "151K1DR0R",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "151K1ORDR",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "151K1ORDR",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "151K1ORDR",
+          "detected": "15LK10898",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars37_gt_0",
+      "text": "FAST",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 49,
+      "readings": {
+        "active": {
+          "crop": "21PAS1",
+          "detected": "21PAST",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "21PAST",
+          "detected": "21PAST",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "21PAST",
+          "detected": "21PAST",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "21PAST",
+          "detected": "21PAST",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars382_gt_0",
+      "text": "CRAIG",
+      "status": "readable",
+      "partition": "selection",
+      "height": 34,
+      "readings": {
+        "active": {
+          "crop": "CRA1G",
+          "detected": "E1RA18",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "CRAID",
+          "detected": "E1RA1D",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "CRAID",
+          "detected": "1RA1D",
+          "crop_decisions": [],
+          "detected_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                74,
+                25,
+                29,
+                35
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "E",
+              "score": 1.0,
+              "distance_ratio": 1.5624586886698142
+            }
+          ]
+        },
+        "candidate_shape": {
+          "crop": "CRAID",
+          "detected": "1RA1D",
+          "crop_decisions": [],
+          "detected_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                74,
+                25,
+                29,
+                35
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "E",
+              "score": 1.0,
+              "distance_ratio": 1.5624586886698142
+            }
+          ]
+        }
+      }
+    },
+    {
+      "plate": "Cars392_gt_0",
+      "text": "DZVG49",
+      "status": "readable",
+      "partition": "selection",
+      "height": 59,
+      "readings": {
+        "active": {
+          "crop": "12VB64B",
+          "detected": "17V664B",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "17YB649",
+          "detected": "17Y6G49",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "17YB649",
+          "detected": "17Y6G49",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "17YB649",
+          "detected": "17Y6G49",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars397_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 43,
+      "readings": {
+        "active": {
+          "crop": "92D4",
+          "detected": "9Y01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "92Q4",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "92Q4",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "92Q4",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars407_gt_0",
+      "text": "PETES",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 19,
+      "readings": {
+        "active": {
+          "crop": "1PB1B11",
+          "detected": "1PB1811",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1PB1B11",
+          "detected": "1PB1B11",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "1PB1B11",
+          "detected": "1PB1B11",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "1PB1B11",
+          "detected": "1PB1B11",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars426_gt_0",
+      "text": "CRAIG",
+      "status": "readable",
+      "partition": "selection",
+      "height": 32,
+      "readings": {
+        "active": {
+          "crop": "D1R111L1",
+          "detected": "E1RA18",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "01RW11L1",
+          "detected": "E1RA1D",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "01RW11L",
+          "detected": "1RA1D",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                344,
+                46,
+                7,
+                28
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "1",
+              "score": 1.0,
+              "distance_ratio": 1.0575140586592346
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                74,
+                25,
+                29,
+                35
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "E",
+              "score": 1.0,
+              "distance_ratio": 1.5624586886698142
+            }
+          ]
+        },
+        "candidate_shape": {
+          "crop": "01RW11L",
+          "detected": "1RA1D",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                344,
+                46,
+                7,
+                28
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "1",
+              "score": 1.0,
+              "distance_ratio": 1.0575140586592346
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                74,
+                25,
+                29,
+                35
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "E",
+              "score": 1.0,
+              "distance_ratio": 1.5624586886698142
+            }
+          ]
+        }
+      }
+    },
+    {
+      "plate": "Cars43_gt_0",
+      "text": "MH20BQ20",
+      "status": "readable",
+      "partition": "selection",
+      "height": 50,
+      "readings": {
+        "active": {
+          "crop": "1B31",
+          "detected": "B3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1M31",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "1M31",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "1M31",
+          "detected": "M3",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars45_gt_0",
+      "text": "IMGROOT",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 72,
+      "readings": {
+        "active": {
+          "crop": "27772777",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "77772777",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "77772777",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "77772777",
+          "detected": "",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars55_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 37,
+      "readings": {
+        "active": {
+          "crop": "92142",
+          "detected": "9Y01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "92Q44",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "92Q4",
+          "detected": "9P01E1",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                157,
+                19,
+                17,
+                28
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "4",
+              "score": 1.0,
+              "distance_ratio": 1.157805341106945
+            }
+          ],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "92Q4",
+          "detected": "9P01E1",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                157,
+                19,
+                17,
+                28
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "4",
+              "score": 1.0,
+              "distance_ratio": 1.157805341106945
+            }
+          ],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars66_gt_0",
+      "text": "9214",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 32,
+      "readings": {
+        "active": {
+          "crop": "9214",
+          "detected": "9Y01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "9214",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "9214",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "9214",
+          "detected": "9P01E1",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars67_gt_0",
+      "text": "MH14BN7077",
+      "status": "readable",
+      "partition": "selection",
+      "height": 25,
+      "readings": {
+        "active": {
+          "crop": "0L1DL11R2BE",
+          "detected": "1NM32CDEP6",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "0L1DL1KRZBE",
+          "detected": "1NM34CDEP4",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "0LDL1KRZBE",
+          "detected": "1NM34CDEP4",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                72,
+                50,
+                12,
+                24
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "1",
+              "score": 1.0,
+              "distance_ratio": 1.2564022610564676
+            }
+          ],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "0LDL1KRZBE",
+          "detected": "1NM34CDEP4",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                72,
+                50,
+                12,
+                24
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "1",
+              "score": 1.0,
+              "distance_ratio": 1.2564022610564676
+            }
+          ],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars72_gt_0",
+      "text": "DL7CN5617",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 26,
+      "readings": {
+        "active": {
+          "crop": "1L7CN5617",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "7L7CN5617",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "7L7CN5617",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "7L7CN5617",
+          "detected": "1DL7CN5617",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars77_gt_0",
+      "text": "HR26CU6799",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 27,
+      "readings": {
+        "active": {
+          "crop": "4R26GV6739",
+          "detected": "HR26C06739",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "4R26CU6799",
+          "detected": "HR26GU6799",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "4R26CU6799",
+          "detected": "HR26GU6799",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "4R26CU6799",
+          "detected": "HR26GU6799",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars81_gt_0",
+      "text": "ROY9",
+      "status": "readable",
+      "partition": "confirmation",
+      "height": 25,
+      "readings": {
+        "active": {
+          "crop": "1HV81",
+          "detected": "11MV81",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "1HY8W",
+          "detected": "17MY81",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "1HY8W",
+          "detected": "17MY81",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate_shape": {
+          "crop": "1HY8W",
+          "detected": "17MY81",
+          "crop_decisions": [],
+          "detected_decisions": []
+        }
+      }
+    },
+    {
+      "plate": "Cars96_gt_0",
+      "text": "PGMN112",
+      "status": "readable",
+      "partition": "selection",
+      "height": 34,
+      "readings": {
+        "active": {
+          "crop": "PG0MN112",
+          "detected": "PG011N112",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "refit": {
+          "crop": "PG0MN112",
+          "detected": "PG011N112",
+          "crop_decisions": [],
+          "detected_decisions": []
+        },
+        "candidate": {
+          "crop": "PGMN112",
+          "detected": "PGWN112",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                126,
+                26,
+                26,
+                30
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.2499022729242102
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  157,
+                  17,
+                  14,
+                  56
+                ],
+                [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              ],
+              "before": "11",
+              "after": "W",
+              "distance_ratio": 0.8136870666616594
+            },
+            {
+              "action": "reject",
+              "box": [
+                121,
+                29,
+                28,
+                31
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3006090784171471
+            }
+          ]
+        },
+        "candidate_shape": {
+          "crop": "PGMN112",
+          "detected": "PGMN112",
+          "crop_decisions": [
+            {
+              "action": "reject",
+              "box": [
+                126,
+                26,
+                26,
+                30
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.2499022729242102
+            }
+          ],
+          "detected_decisions": [
+            {
+              "action": "merge",
+              "boxes": [
+                [
+                  157,
+                  17,
+                  14,
+                  56
+                ],
+                [
+                  178,
+                  17,
+                  12,
+                  56
+                ]
+              ],
+              "before": "11",
+              "after": "M",
+              "distance_ratio": 0.5278943908543343
+            },
+            {
+              "action": "reject",
+              "box": [
+                121,
+                29,
+                28,
+                31
+              ],
+              "reason": "petit contour dans la ligne",
+              "before": "0",
+              "score": 1.0,
+              "distance_ratio": 1.3006090784171471
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

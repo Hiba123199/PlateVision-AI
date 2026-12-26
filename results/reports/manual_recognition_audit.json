@@ -1,0 +1,5912 @@
+{
+  "model_sha256": "9b96103573f5d1c0664059e90e67117a7c905186919aaa4bd3cb4c1f56abf7c8",
+  "classes_trained": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y"
+  ],
+  "hog_parameters": {
+    "image_size": [
+      32,
+      32
+    ],
+    "orientations": 9,
+    "pixels_per_cell": [
+      8,
+      8
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys",
+    "transform_sqrt": true,
+    "augment_train": true,
+    "min_train_samples_per_class": 8,
+    "features_output_npz": "data/characters/hog_features.npz"
+  },
+  "matches": 18,
+  "paired": {
+    "all": {
+      "manual_gt": {
+        "exact": 5,
+        "plates": 20,
+        "cer": 0.3929,
+        "char_accuracy_1_minus_cer": 0.6071,
+        "total_edits": 55,
+        "total_ref_chars": 140,
+        "S": 55,
+        "D": 0,
+        "I": 0
+      },
+      "automatic_gt": {
+        "exact": 2,
+        "plates": 20,
+        "cer": 0.6857,
+        "char_accuracy_1_minus_cer": 0.3143,
+        "total_edits": 96,
+        "total_ref_chars": 140,
+        "S": 68,
+        "D": 14,
+        "I": 14
+      },
+      "manual_yolo": {
+        "exact": 4,
+        "plates": 20,
+        "cer": 0.45,
+        "char_accuracy_1_minus_cer": 0.55,
+        "total_edits": 63,
+        "total_ref_chars": 140,
+        "S": 47,
+        "D": 16,
+        "I": 0
+      },
+      "automatic_yolo": {
+        "exact": 4,
+        "plates": 20,
+        "cer": 0.5571,
+        "char_accuracy_1_minus_cer": 0.4429,
+        "total_edits": 78,
+        "total_ref_chars": 140,
+        "S": 40,
+        "D": 27,
+        "I": 11
+      }
+    },
+    "matched": {
+      "manual_gt": {
+        "exact": 5,
+        "plates": 18,
+        "cer": 0.3226,
+        "char_accuracy_1_minus_cer": 0.6774,
+        "total_edits": 40,
+        "total_ref_chars": 124,
+        "S": 40,
+        "D": 0,
+        "I": 0
+      },
+      "automatic_gt": {
+        "exact": 2,
+        "plates": 18,
+        "cer": 0.6371,
+        "char_accuracy_1_minus_cer": 0.3629,
+        "total_edits": 79,
+        "total_ref_chars": 124,
+        "S": 58,
+        "D": 8,
+        "I": 13
+      },
+      "manual_yolo": {
+        "exact": 4,
+        "plates": 18,
+        "cer": 0.379,
+        "char_accuracy_1_minus_cer": 0.621,
+        "total_edits": 47,
+        "total_ref_chars": 124,
+        "S": 47,
+        "D": 0,
+        "I": 0
+      },
+      "automatic_yolo": {
+        "exact": 4,
+        "plates": 18,
+        "cer": 0.5,
+        "char_accuracy_1_minus_cer": 0.5,
+        "total_edits": 62,
+        "total_ref_chars": 124,
+        "S": 40,
+        "D": 11,
+        "I": 11
+      }
+    }
+  },
+  "alignment": {
+    "gt": {
+      "missing": 19,
+      "poor_overlap": 11,
+      "matched_correct": 52,
+      "matched_wrong": 25,
+      "merged": 11,
+      "split": 22,
+      "extras": 15,
+      "reading_order_inversions": 0
+    },
+    "yolo": {
+      "poor_overlap": 5,
+      "missing": 9,
+      "no_detection": 16,
+      "matched_correct": 68,
+      "merged": 10,
+      "matched_wrong": 20,
+      "split": 11,
+      "clipped": 1,
+      "extras": 10,
+      "reading_order_inversions": 0
+    }
+  },
+  "manual_controls": {
+    "downsample_to_18px_height": {
+      "samples": 119,
+      "baseline_correct": 66,
+      "perturbed_correct": 48,
+      "plates": 17
+    },
+    "automatic_polarity_on_manual_boxes": {
+      "samples": 16,
+      "baseline_correct": 16,
+      "perturbed_correct": 10,
+      "plates": 3
+    }
+  },
+  "cases": [
+    {
+      "plate": "Cars107_gt_0",
+      "truth": "MH20BQ20",
+      "gt_size": [
+        170,
+        51
+      ],
+      "normalized_size": [
+        320,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "otsu",
+      "gt_filtered": 0,
+      "iou": 0.8720432529849065,
+      "detected": {
+        "crop_size": [
+          159,
+          50
+        ],
+        "confidence": 0.6704,
+        "status": "recognized",
+        "threshold": "adaptive",
+        "polarity": "light_on_dark",
+        "filtered": 0
+      },
+      "manual_gt": "M226B626",
+      "automatic_gt": "11",
+      "manual_yolo": "M226E626",
+      "automatic_yolo": "B3",
+      "gt_alignment": {
+        "reference_status": [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        "segment_truth_index": [
+          [],
+          []
+        ],
+        "extras": 2,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "one_to_one_ious": []
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "poor_overlap",
+          "poor_overlap",
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "one_to_one_ious": []
+      }
+    },
+    {
+      "plate": "Cars114_gt_0",
+      "truth": "AP29BP585",
+      "gt_size": [
+        486,
+        240
+      ],
+      "normalized_size": [
+        194,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "otsu",
+      "gt_filtered": 0,
+      "iou": 0.0,
+      "detected": null,
+      "manual_gt": "EFE5EEEB5",
+      "automatic_gt": "80N",
+      "manual_yolo": "",
+      "automatic_yolo": "",
+      "gt_alignment": {
+        "reference_status": [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "poor_overlap",
+          "poor_overlap"
+        ],
+        "segment_truth_index": [
+          [
+            7
+          ],
+          [
+            8
+          ],
+          []
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "one_to_one_ious": []
+      },
+      "yolo_alignment": null
+    },
+    {
+      "plate": "Cars159_gt_0",
+      "truth": "DL7CN5617",
+      "gt_size": [
+        112,
+        27
+      ],
+      "normalized_size": [
+        398,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "otsu",
+      "gt_filtered": 0,
+      "iou": 0.9077729796421962,
+      "detected": {
+        "crop_size": [
+          109,
+          29
+        ],
+        "confidence": 0.8349,
+        "status": "recognized",
+        "threshold": "otsu",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "DL76N5612",
+      "automatic_gt": "1DL2CN56H2",
+      "manual_yolo": "DL20N5612",
+      "automatic_yolo": "1DL7CN5617",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_wrong",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7707478219825066,
+          0.7930658954636228,
+          0.7081014275954054,
+          0.7557777405861751,
+          0.7621807264421768,
+          0.7673622285746738,
+          0.7508219336994439,
+          0.6453124390285391,
+          0.809721277593254
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7785553958017816,
+          0.8044824492254347,
+          0.6993688999726948,
+          0.7450979181474242,
+          0.784456924780073,
+          0.7803009060965131,
+          0.7254179118428933,
+          0.6443912465598729,
+          0.8082070388314436
+        ]
+      }
+    },
+    {
+      "plate": "Cars160_gt_0",
+      "truth": "007PLATECOM",
+      "gt_size": [
+        72,
+        37
+      ],
+      "normalized_size": [
+        187,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "adaptive",
+      "gt_filtered": 0,
+      "iou": 0.883601756954612,
+      "detected": {
+        "crop_size": [
+          73,
+          34
+        ],
+        "confidence": 0.7285,
+        "status": "recognized",
+        "threshold": "otsu",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "00111A160D1",
+      "automatic_gt": "1111M1BC01",
+      "manual_yolo": "11111A1WD01",
+      "automatic_yolo": "DMA1E0D1",
+      "gt_alignment": {
+        "reference_status": [
+          "merged",
+          "split",
+          "split",
+          "matched_wrong",
+          "merged",
+          "merged",
+          "matched_wrong",
+          "matched_wrong",
+          "matched_correct",
+          "matched_wrong",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "one_to_one_ious": [
+          0.5317383490438985,
+          0.5529001540748547,
+          0.6054635421571642,
+          0.7159633956885658,
+          0.7019855692779612,
+          0.7119036139045789
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "merged",
+          "merged",
+          "merged",
+          "merged",
+          "merged",
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct",
+          "matched_wrong",
+          "matched_wrong",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ]
+        ],
+        "one_to_one_ious": [
+          0.6307592829458135,
+          0.5866908274033017,
+          0.6808393719884741,
+          0.7653598010386435,
+          0.7225889008289212,
+          0.6701010366194076
+        ]
+      }
+    },
+    {
+      "plate": "Cars165_gt_0",
+      "truth": "TN21AU1153",
+      "gt_size": [
+        84,
+        37
+      ],
+      "normalized_size": [
+        218,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "otsu",
+      "gt_filtered": 0,
+      "iou": 0.6377079482439926,
+      "detected": {
+        "crop_size": [
+          69,
+          32
+        ],
+        "confidence": 0.6735,
+        "status": "recognized",
+        "threshold": "adaptive_fine",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "NNB1AD1153",
+      "automatic_gt": "NNW1A01N53",
+      "manual_yolo": "NNB1AD1158",
+      "automatic_yolo": "1NNBNAW1N53",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_wrong",
+          "matched_correct",
+          "merged",
+          "split",
+          "matched_correct",
+          "matched_wrong",
+          "poor_overlap",
+          "matched_wrong",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "one_to_one_ious": [
+          0.6139593147475069,
+          0.6745104357823779,
+          0.5454943074565413,
+          0.7569548961508495,
+          0.5724220197456907,
+          0.5269475926427664,
+          0.5227329046961123
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_wrong",
+          "matched_correct",
+          "merged",
+          "split",
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7003101616759223,
+          0.6786749040846004,
+          0.6518571346350664,
+          0.8746964967048217,
+          0.5860851600364989,
+          0.5685883107801166,
+          0.6259452875941414,
+          0.6965210719391255
+        ]
+      }
+    },
+    {
+      "plate": "Cars167_gt_0",
+      "truth": "15LK10898",
+      "gt_size": [
+        151,
+        31
+      ],
+      "normalized_size": [
+        468,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "otsu",
+      "gt_filtered": 1,
+      "iou": 0.809764006485318,
+      "detected": {
+        "crop_size": [
+          145,
+          37
+        ],
+        "confidence": 0.7303,
+        "status": "recognized",
+        "threshold": "adaptive_fine",
+        "polarity": "dark_on_light",
+        "filtered": 1
+      },
+      "manual_gt": "15LK10898",
+      "automatic_gt": "15LK10898",
+      "manual_yolo": "15LK10898",
+      "automatic_yolo": "15LK10898",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "one_to_one_ious": [
+          0.6891660790559325,
+          0.719397290193153,
+          0.7301973841349204,
+          0.7451024694351772,
+          0.6345788900769678,
+          0.7561669938129187,
+          0.7299548555232586,
+          0.7095871702801932,
+          0.7167387802250338
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "one_to_one_ious": [
+          0.6817880836064175,
+          0.695842441744428,
+          0.715046342695187,
+          0.735805189959317,
+          0.6033347440383113,
+          0.7295475071983967,
+          0.7001936492915439,
+          0.6797867319711632,
+          0.7125084430129263
+        ]
+      }
+    },
+    {
+      "plate": "Cars192_gt_0",
+      "truth": "E4GLE",
+      "gt_size": [
+        103,
+        23
+      ],
+      "normalized_size": [
+        430,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "light_on_dark",
+      "gt_threshold": "adaptive_fine",
+      "gt_filtered": 1,
+      "iou": 0.8377483443708609,
+      "detected": {
+        "crop_size": [
+          101,
+          26
+        ],
+        "confidence": 0.7992,
+        "status": "recognized",
+        "threshold": "adaptive",
+        "polarity": "dark_on_light",
+        "filtered": 1
+      },
+      "manual_gt": "E4GLE",
+      "automatic_gt": "E216115",
+      "manual_yolo": "E4GLE",
+      "automatic_yolo": "E4GLE",
+      "gt_alignment": {
+        "reference_status": [
+          "poor_overlap",
+          "matched_wrong",
+          "matched_wrong",
+          "poor_overlap",
+          "poor_overlap"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [],
+          [
+            4
+          ]
+        ],
+        "extras": 2,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ]
+        ],
+        "one_to_one_ious": [
+          0.525299228809715,
+          0.7787327982767459
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7953356087123226,
+          0.7886961694405134,
+          0.7856916012203257,
+          0.8128270811026402,
+          0.8017474514924438
+        ]
+      }
+    },
+    {
+      "plate": "Cars19_gt_0",
+      "truth": "AFR2011",
+      "gt_size": [
+        73,
+        37
+      ],
+      "normalized_size": [
+        189,
+        96
+      ],
+      "manual_polarity": "light_on_dark",
+      "gt_polarity": "light_on_dark",
+      "gt_threshold": "adaptive",
+      "gt_filtered": 0,
+      "iou": 0.8547383827296011,
+      "detected": {
+        "crop_size": [
+          74,
+          32
+        ],
+        "confidence": 0.6292,
+        "status": "recognized",
+        "threshold": "otsu",
+        "polarity": "light_on_dark",
+        "filtered": 0
+      },
+      "manual_gt": "AER2011",
+      "automatic_gt": "AER2011",
+      "manual_yolo": "AER2011",
+      "automatic_yolo": "AEH2011",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "one_to_one_ious": [
+          0.5814314521893028,
+          0.5658256254479676,
+          0.6741981450140536,
+          0.7488502771499488,
+          0.7947894753846293,
+          0.6232638159141578,
+          0.7012937971462743
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "poor_overlap",
+          "matched_wrong",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "one_to_one_ious": [
+          0.5267308325404745,
+          0.6247976997024245,
+          0.7840061373471165,
+          0.8104197357902365,
+          0.696465118584379,
+          0.659148029196601
+        ]
+      }
+    },
+    {
+      "plate": "Cars1_gt_0",
+      "truth": "PGMN112",
+      "gt_size": [
+        128,
+        32
+      ],
+      "normalized_size": [
+        384,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "adaptive_fine",
+      "gt_filtered": 1,
+      "iou": 0.8448815377738041,
+      "detected": {
+        "crop_size": [
+          126,
+          33
+        ],
+        "confidence": 0.765,
+        "status": "recognized",
+        "threshold": "adaptive_fine",
+        "polarity": "dark_on_light",
+        "filtered": 1
+      },
+      "manual_gt": "PGMN112",
+      "automatic_gt": "P0014N1D21",
+      "manual_yolo": "P6MN112",
+      "automatic_yolo": "PG011N112",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_wrong",
+          "split",
+          "matched_correct",
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          []
+        ],
+        "extras": 2,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "one_to_one_ious": [
+          0.6910919140068845,
+          0.6851566759677988,
+          0.6621645162270218,
+          0.7114430346021918,
+          0.7047111127477368,
+          0.6639882016462066
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "split",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7815859956704749,
+          0.8000246541849915,
+          0.7621306463021897,
+          0.8318776170422082,
+          0.8239404025163883,
+          0.77660112197542
+        ]
+      }
+    },
+    {
+      "plate": "Cars213_gt_0",
+      "truth": "DID2",
+      "gt_size": [
+        83,
+        34
+      ],
+      "normalized_size": [
+        234,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "adaptive_fine",
+      "gt_filtered": 0,
+      "iou": 0.8350515463917526,
+      "detected": {
+        "crop_size": [
+          85,
+          38
+        ],
+        "confidence": 0.7535,
+        "status": "recognized",
+        "threshold": "adaptive",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "5752",
+      "automatic_gt": "171",
+      "manual_yolo": "5742",
+      "automatic_yolo": "71",
+      "gt_alignment": {
+        "reference_status": [
+          "missing",
+          "matched_wrong",
+          "missing",
+          "missing"
+        ],
+        "segment_truth_index": [
+          [],
+          [
+            1
+          ],
+          []
+        ],
+        "extras": 2,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [],
+          [
+            1
+          ],
+          [],
+          []
+        ],
+        "one_to_one_ious": [
+          0.5881445697849266
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "missing",
+          "matched_wrong",
+          "missing",
+          "missing"
+        ],
+        "segment_truth_index": [
+          [
+            1
+          ],
+          []
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [],
+          [
+            0
+          ],
+          [],
+          []
+        ],
+        "one_to_one_ious": [
+          0.6434153879408073
+        ]
+      }
+    },
+    {
+      "plate": "Cars23_gt_0",
+      "truth": "9214",
+      "gt_size": [
+        70,
+        39
+      ],
+      "normalized_size": [
+        172,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "light_on_dark",
+      "gt_threshold": "adaptive_fine",
+      "gt_filtered": 0,
+      "iou": 0.7646632874728457,
+      "detected": {
+        "crop_size": [
+          67,
+          32
+        ],
+        "confidence": 0.4301,
+        "status": "recognized",
+        "threshold": "adaptive_fine",
+        "polarity": "light_on_dark",
+        "filtered": 0
+      },
+      "manual_gt": "9214",
+      "automatic_gt": "E20E9",
+      "manual_yolo": "9214",
+      "automatic_yolo": "9Y01E1",
+      "gt_alignment": {
+        "reference_status": [
+          "poor_overlap",
+          "split",
+          "merged",
+          "split"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "one_to_one_ious": []
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "split",
+          "split",
+          "poor_overlap",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          []
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "one_to_one_ious": [
+          0.6838214189176007
+        ]
+      }
+    },
+    {
+      "plate": "Cars261_gt_0",
+      "truth": "TS08ER1643",
+      "gt_size": [
+        463,
+        80
+      ],
+      "normalized_size": [
+        556,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "otsu",
+      "gt_filtered": 0,
+      "iou": 0.6433895645351118,
+      "detected": {
+        "crop_size": [
+          410,
+          114
+        ],
+        "confidence": 0.3646,
+        "status": "recognized",
+        "threshold": "otsu",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "T5D8ER1643",
+      "automatic_gt": "T5D8ER1642",
+      "manual_yolo": "15D8ER16M3",
+      "automatic_yolo": "1508ER164B",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_wrong",
+          "matched_wrong",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "poor_overlap"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "one_to_one_ious": [
+          0.672577017750879,
+          0.631415217710781,
+          0.6946634642876854,
+          0.6001548471224245,
+          0.6964058166554236,
+          0.6695264403695602,
+          0.614527831961193,
+          0.6878416771798108,
+          0.5954826284033785
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "clipped",
+          "matched_wrong",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7128865351196636,
+          0.7831460697792093,
+          0.6424217592401921,
+          0.6819993131434876,
+          0.6869448122293198,
+          0.5666082013707994,
+          0.6772147093346923,
+          0.5747929878190704,
+          0.582666031696749
+        ]
+      }
+    },
+    {
+      "plate": "Cars264_gt_0",
+      "truth": "FAMU2010",
+      "gt_size": [
+        73,
+        37
+      ],
+      "normalized_size": [
+        189,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "otsu",
+      "gt_filtered": 0,
+      "iou": 0.7649970879440885,
+      "detected": {
+        "crop_size": [
+          84,
+          40
+        ],
+        "confidence": 0.5949,
+        "status": "recognized",
+        "threshold": "adaptive",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "47722722",
+      "automatic_gt": "A42727771",
+      "manual_yolo": "47772772",
+      "automatic_yolo": "7A4072727",
+      "gt_alignment": {
+        "reference_status": [
+          "merged",
+          "split",
+          "split",
+          "split",
+          "merged",
+          "split",
+          "split",
+          "merged"
+        ],
+        "segment_truth_index": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          []
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "one_to_one_ious": []
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "merged",
+          "split",
+          "split",
+          "split",
+          "merged",
+          "split",
+          "split",
+          "merged"
+        ],
+        "segment_truth_index": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            8
+          ]
+        ],
+        "one_to_one_ious": []
+      }
+    },
+    {
+      "plate": "Cars309_gt_0",
+      "truth": "EAB0001",
+      "gt_size": [
+        100,
+        85
+      ],
+      "normalized_size": [
+        113,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "adaptive_fine",
+      "gt_filtered": 0,
+      "iou": 0.8270588235294117,
+      "detected": {
+        "crop_size": [
+          95,
+          74
+        ],
+        "confidence": 0.6039,
+        "status": "recognized",
+        "threshold": "adaptive_fine",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "11D0001",
+      "automatic_gt": "11B0101",
+      "manual_yolo": "11B0001",
+      "automatic_yolo": "11B0111",
+      "gt_alignment": {
+        "reference_status": [
+          "merged",
+          "split",
+          "matched_correct",
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7944894413490949,
+          0.770502605642008,
+          0.6082082385131344,
+          0.5787573544993504,
+          0.5047997728780568
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "merged",
+          "split",
+          "matched_correct",
+          "matched_correct",
+          "matched_wrong",
+          "matched_wrong",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "one_to_one_ious": [
+          0.8064426734752725,
+          0.7882522372314698,
+          0.6421422100623881,
+          0.5798570868960298,
+          0.5948184094726993
+        ]
+      }
+    },
+    {
+      "plate": "Cars329_gt_0",
+      "truth": "16M",
+      "gt_size": [
+        58,
+        34
+      ],
+      "normalized_size": [
+        164,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "adaptive",
+      "gt_filtered": 0,
+      "iou": 0.8519269776876268,
+      "detected": {
+        "crop_size": [
+          56,
+          30
+        ],
+        "confidence": 0.8435,
+        "status": "recognized",
+        "threshold": "adaptive",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "16H",
+      "automatic_gt": "16M",
+      "manual_yolo": "16H",
+      "automatic_yolo": "16M",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "one_to_one_ious": [
+          0.6774580730121346,
+          0.6444936454704308,
+          0.7047554352943564
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7114830213270482,
+          0.6510741131966316,
+          0.6894158637463486
+        ]
+      }
+    },
+    {
+      "plate": "Cars340_gt_0",
+      "truth": "VX54FVL",
+      "gt_size": [
+        51,
+        17
+      ],
+      "normalized_size": [
+        288,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "light_on_dark",
+      "gt_threshold": "adaptive_fine",
+      "gt_filtered": 0,
+      "iou": 0.676056338028169,
+      "detected": {
+        "crop_size": [
+          51,
+          18
+        ],
+        "confidence": 0.7649,
+        "status": "recognized",
+        "threshold": "otsu",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "VX54FVL",
+      "automatic_gt": "1171H1L11",
+      "manual_yolo": "VX54FVL",
+      "automatic_yolo": "VX54FVL",
+      "gt_alignment": {
+        "reference_status": [
+          "split",
+          "poor_overlap",
+          "merged",
+          "merged",
+          "poor_overlap",
+          "split",
+          "missing"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [],
+          [
+            2,
+            3
+          ],
+          [],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ],
+        "extras": 2,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          []
+        ],
+        "one_to_one_ious": []
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7927651444215746,
+          0.7341923730673504,
+          0.6664440021761435,
+          0.6207246996155817,
+          0.8296121988234949,
+          0.6838875765513248,
+          0.7506754796110565
+        ]
+      }
+    },
+    {
+      "plate": "Cars37_gt_0",
+      "truth": "FAST",
+      "gt_size": [
+        100,
+        49
+      ],
+      "normalized_size": [
+        196,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "adaptive",
+      "gt_filtered": 0,
+      "iou": 0.9513630123553638,
+      "detected": {
+        "crop_size": [
+          101,
+          50
+        ],
+        "confidence": 0.8266,
+        "status": "recognized",
+        "threshold": "adaptive",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "PAS1",
+      "automatic_gt": "21PAS1",
+      "manual_yolo": "EAS1",
+      "automatic_yolo": "21PAST",
+      "gt_alignment": {
+        "reference_status": [
+          "split",
+          "matched_correct",
+          "matched_correct",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7645425544484261,
+          0.8011167144000856,
+          0.7987033906916072
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "split",
+          "matched_correct",
+          "matched_correct",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7273450187360861,
+          0.7796113724062065,
+          0.7765356083063856
+        ]
+      }
+    },
+    {
+      "plate": "Cars382_gt_0",
+      "truth": "CRAIG",
+      "gt_size": [
+        136,
+        34
+      ],
+      "normalized_size": [
+        384,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "otsu",
+      "gt_filtered": 0,
+      "iou": 0.9115841178878428,
+      "detected": {
+        "crop_size": [
+          131,
+          36
+        ],
+        "confidence": 0.696,
+        "status": "recognized",
+        "threshold": "adaptive_fine",
+        "polarity": "light_on_dark",
+        "filtered": 0
+      },
+      "manual_gt": "CRA1G",
+      "automatic_gt": "CRA1G",
+      "manual_yolo": "CRA1G",
+      "automatic_yolo": "E1RA18",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_correct",
+          "matched_correct",
+          "matched_correct",
+          "poor_overlap",
+          "matched_correct"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "one_to_one_ious": [
+          0.805622211995481,
+          0.8114912224794065,
+          0.7511846277688223,
+          0.7213721005927302
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "poor_overlap",
+          "matched_correct",
+          "matched_correct",
+          "matched_wrong",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7377452578707085,
+          0.5965928599161601,
+          0.5271868088328479,
+          0.8131296414195545
+        ]
+      }
+    },
+    {
+      "plate": "Cars392_gt_0",
+      "truth": "DZVG49",
+      "gt_size": [
+        116,
+        59
+      ],
+      "normalized_size": [
+        189,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "adaptive_fine",
+      "gt_filtered": 0,
+      "iou": 0.9487179487179487,
+      "detected": {
+        "crop_size": [
+          112,
+          59
+        ],
+        "confidence": 0.7189,
+        "status": "recognized",
+        "threshold": "adaptive_fine",
+        "polarity": "dark_on_light",
+        "filtered": 0
+      },
+      "manual_gt": "D2V640",
+      "automatic_gt": "12VB64B",
+      "manual_yolo": "D7V640",
+      "automatic_yolo": "17V664B",
+      "gt_alignment": {
+        "reference_status": [
+          "matched_wrong",
+          "matched_wrong",
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "one_to_one_ious": [
+          0.731236276496693,
+          0.7369702453985627,
+          0.7484828725374195,
+          0.7211087407004262,
+          0.7048974157125405,
+          0.7284559998803776
+        ]
+      },
+      "yolo_alignment": {
+        "reference_status": [
+          "matched_wrong",
+          "matched_wrong",
+          "matched_correct",
+          "matched_wrong",
+          "matched_correct",
+          "matched_wrong"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "extras": 1,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ],
+        "one_to_one_ious": [
+          0.7415718521561162,
+          0.7330335665957799,
+          0.7089320699989016,
+          0.711218706562273,
+          0.6931024800077108,
+          0.6948262201078301
+        ]
+      }
+    },
+    {
+      "plate": "Cars45_gt_0",
+      "truth": "IMGROOT",
+      "gt_size": [
+        76,
+        72
+      ],
+      "normalized_size": [
+        101,
+        96
+      ],
+      "manual_polarity": "dark_on_light",
+      "gt_polarity": "dark_on_light",
+      "gt_threshold": "adaptive",
+      "gt_filtered": 0,
+      "iou": 0.33515731874145005,
+      "detected": null,
+      "manual_gt": "7777777",
+      "automatic_gt": "27772777",
+      "manual_yolo": "",
+      "automatic_yolo": "",
+      "gt_alignment": {
+        "reference_status": [
+          "split",
+          "split",
+          "split",
+          "split",
+          "split",
+          "split",
+          "split"
+        ],
+        "segment_truth_index": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "extras": 0,
+        "reading_order_inversions": 0,
+        "reference_to_segment": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "one_to_one_ious": []
+      },
+      "yolo_alignment": null
+    }
+  ],
+  "manual_glyphs": [
+    {
+      "prediction": "M",
+      "vote": 0.3443997817108706,
+      "distance": 427.1304931640625,
+      "nonzero_hog": 228,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "M",
+      "plate": "Cars107_gt_0",
+      "normalized_ink_box": [
+        3,
+        8,
+        27,
+        14
+      ],
+      "native_width": 19.04,
+      "native_height": 11.29285714285714,
+      "native_aspect": 1.6860215053763445
+    },
+    {
+      "prediction": "2",
+      "vote": 0.6712887840227449,
+      "distance": 355.4976501464844,
+      "nonzero_hog": 296,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "H",
+      "plate": "Cars107_gt_0",
+      "normalized_ink_box": [
+        2,
+        7,
+        27,
+        18
+      ],
+      "native_width": 14.959999999999999,
+      "native_height": 11.29285714285714,
+      "native_aspect": 1.3247311827956993
+    },
+    {
+      "prediction": "2",
+      "vote": 0.6439400332167561,
+      "distance": 339.717529296875,
+      "nonzero_hog": 251,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "2",
+      "plate": "Cars107_gt_0",
+      "normalized_ink_box": [
+        2,
+        6,
+        28,
+        20
+      ],
+      "native_width": 13.600000000000012,
+      "native_height": 11.29285714285714,
+      "native_aspect": 1.2043010752688186
+    },
+    {
+      "prediction": "6",
+      "vote": 0.6754542769210026,
+      "distance": 352.22601318359375,
+      "nonzero_hog": 251,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars107_gt_0",
+      "normalized_ink_box": [
+        3,
+        7,
+        26,
+        18
+      ],
+      "native_width": 14.61999999999999,
+      "native_height": 11.657142857142853,
+      "native_aspect": 1.2541666666666662
+    },
+    {
+      "prediction": "B",
+      "vote": 0.34103155447336164,
+      "distance": 332.08831787109375,
+      "nonzero_hog": 252,
+      "finite": true,
+      "hog_norm": 3.000000238418579,
+      "label": "B",
+      "plate": "Cars107_gt_0",
+      "normalized_ink_box": [
+        3,
+        7,
+        26,
+        18
+      ],
+      "native_width": 15.299999999999992,
+      "native_height": 11.657142857142853,
+      "native_aspect": 1.3124999999999998
+    },
+    {
+      "prediction": "6",
+      "vote": 1.0,
+      "distance": 345.39434814453125,
+      "nonzero_hog": 244,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "Q",
+      "plate": "Cars107_gt_0",
+      "normalized_ink_box": [
+        3,
+        7,
+        27,
+        17
+      ],
+      "native_width": 16.32,
+      "native_height": 11.657142857142853,
+      "native_aspect": 1.4000000000000006
+    },
+    {
+      "prediction": "2",
+      "vote": 0.65486785405027,
+      "distance": 339.3475341796875,
+      "nonzero_hog": 250,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "2",
+      "plate": "Cars107_gt_0",
+      "normalized_ink_box": [
+        4,
+        6,
+        25,
+        19
+      ],
+      "native_width": 14.280000000000026,
+      "native_height": 11.657142857142853,
+      "native_aspect": 1.2250000000000028
+    },
+    {
+      "prediction": "6",
+      "vote": 1.0,
+      "distance": 344.6968994140625,
+      "nonzero_hog": 259,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars107_gt_0",
+      "normalized_ink_box": [
+        3,
+        6,
+        26,
+        19
+      ],
+      "native_width": 14.279999999999998,
+      "native_height": 11.657142857142853,
+      "native_aspect": 1.2250000000000003
+    },
+    {
+      "prediction": "E",
+      "vote": 1.0,
+      "distance": 249.5712432861328,
+      "nonzero_hog": 276,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "A",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        3,
+        2,
+        25,
+        28
+      ],
+      "native_width": 58.32,
+      "native_height": 65.14285714285715,
+      "native_aspect": 0.8952631578947368
+    },
+    {
+      "prediction": "F",
+      "vote": 0.6873806411612017,
+      "distance": 194.1167449951172,
+      "nonzero_hog": 263,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "P",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        4,
+        2,
+        23,
+        28
+      ],
+      "native_width": 53.45999999999999,
+      "native_height": 65.14285714285715,
+      "native_aspect": 0.8206578947368418
+    },
+    {
+      "prediction": "E",
+      "vote": 1.0,
+      "distance": 251.87754821777344,
+      "nonzero_hog": 253,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "2",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        4,
+        7,
+        23,
+        23
+      ],
+      "native_width": 53.45999999999997,
+      "native_height": 65.14285714285715,
+      "native_aspect": 0.8206578947368416
+    },
+    {
+      "prediction": "5",
+      "vote": 0.6675410915973679,
+      "distance": 270.37860107421875,
+      "nonzero_hog": 266,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "9",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        4,
+        8,
+        23,
+        22
+      ],
+      "native_width": 51.51600000000001,
+      "native_height": 66.85714285714286,
+      "native_aspect": 0.7705384615384617
+    },
+    {
+      "prediction": "E",
+      "vote": 1.0,
+      "distance": 366.5052490234375,
+      "nonzero_hog": 260,
+      "finite": true,
+      "hog_norm": 3.000000238418579,
+      "label": "B",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        3,
+        9,
+        26,
+        21
+      ],
+      "native_width": 59.292000000000016,
+      "native_height": 66.85714285714286,
+      "native_aspect": 0.8868461538461541
+    },
+    {
+      "prediction": "E",
+      "vote": 1.0,
+      "distance": 260.09661865234375,
+      "nonzero_hog": 257,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "P",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        4,
+        6,
+        23,
+        24
+      ],
+      "native_width": 56.37600000000005,
+      "native_height": 68.57142857142857,
+      "native_aspect": 0.8221500000000007
+    },
+    {
+      "prediction": "E",
+      "vote": 0.6871323091920337,
+      "distance": 350.4196472167969,
+      "nonzero_hog": 235,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "5",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        2,
+        6,
+        28,
+        19
+      ],
+      "native_width": 145.79999999999995,
+      "native_height": 101.14285714285711,
+      "native_aspect": 1.4415254237288135
+    },
+    {
+      "prediction": "B",
+      "vote": 0.3400392980689507,
+      "distance": 361.6850891113281,
+      "nonzero_hog": 279,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "8",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        2,
+        5,
+        28,
+        22
+      ],
+      "native_width": 130.24799999999996,
+      "native_height": 101.14285714285711,
+      "native_aspect": 1.2877627118644068
+    },
+    {
+      "prediction": "5",
+      "vote": 0.6657329427942522,
+      "distance": 398.4780578613281,
+      "nonzero_hog": 216,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "5",
+      "plate": "Cars114_gt_0",
+      "normalized_ink_box": [
+        2,
+        7,
+        28,
+        18
+      ],
+      "native_width": 161.35199999999998,
+      "native_height": 99.42857142857139,
+      "native_aspect": 1.6227931034482763
+    },
+    {
+      "prediction": "D",
+      "vote": 0.658261094143636,
+      "distance": 104.46888732910156,
+      "nonzero_hog": 166,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "D",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        14,
+        26
+      ],
+      "native_width": 9.408,
+      "native_height": 16.2,
+      "native_aspect": 0.5807407407407408
+    },
+    {
+      "prediction": "L",
+      "vote": 0.3432869755996684,
+      "distance": 142.16452026367188,
+      "nonzero_hog": 186,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "L",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        14,
+        26
+      ],
+      "native_width": 9.408,
+      "native_height": 16.2,
+      "native_aspect": 0.5807407407407408
+    },
+    {
+      "prediction": "7",
+      "vote": 0.651218179365123,
+      "distance": 111.82386016845703,
+      "nonzero_hog": 202,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "7",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        13,
+        26
+      ],
+      "native_width": 9.184,
+      "native_height": 16.2,
+      "native_aspect": 0.5669135802469135
+    },
+    {
+      "prediction": "6",
+      "vote": 0.3493345532902224,
+      "distance": 115.85978698730469,
+      "nonzero_hog": 211,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "C",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        14,
+        26
+      ],
+      "native_width": 9.855999999999993,
+      "native_height": 16.392857142857142,
+      "native_aspect": 0.6012374727668841
+    },
+    {
+      "prediction": "N",
+      "vote": 1.0,
+      "distance": 111.37579345703125,
+      "nonzero_hog": 220,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "N",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        14,
+        26
+      ],
+      "native_width": 9.632000000000003,
+      "native_height": 16.392857142857142,
+      "native_aspect": 0.5875729847494555
+    },
+    {
+      "prediction": "5",
+      "vote": 0.6654438217747399,
+      "distance": 144.34548950195312,
+      "nonzero_hog": 202,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "5",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        13,
+        26
+      ],
+      "native_width": 9.184,
+      "native_height": 16.392857142857142,
+      "native_aspect": 0.5602440087145969
+    },
+    {
+      "prediction": "6",
+      "vote": 1.0,
+      "distance": 139.2908935546875,
+      "nonzero_hog": 204,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "6",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        12,
+        26
+      ],
+      "native_width": 8.736000000000011,
+      "native_height": 16.585714285714285,
+      "native_aspect": 0.5267183462532307
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 129.08969116210938,
+      "nonzero_hog": 200,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        11,
+        4,
+        12,
+        25
+      ],
+      "native_width": 8.288,
+      "native_height": 16.585714285714285,
+      "native_aspect": 0.4997071490094746
+    },
+    {
+      "prediction": "2",
+      "vote": 0.35351346411313495,
+      "distance": 123.94609832763672,
+      "nonzero_hog": 188,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "7",
+      "plate": "Cars159_gt_0",
+      "normalized_ink_box": [
+        9,
+        4,
+        12,
+        26
+      ],
+      "native_width": 8.288,
+      "native_height": 16.585714285714285,
+      "native_aspect": 0.4997071490094746
+    },
+    {
+      "prediction": "0",
+      "vote": 0.3430371059264338,
+      "distance": 96.04186248779297,
+      "nonzero_hog": 158,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        8,
+        26
+      ],
+      "native_width": 4.320000000000001,
+      "native_height": 14.799999999999997,
+      "native_aspect": 0.291891891891892
+    },
+    {
+      "prediction": "0",
+      "vote": 0.665635973607088,
+      "distance": 96.08252716064453,
+      "nonzero_hog": 180,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        8,
+        26
+      ],
+      "native_width": 3.8880000000000026,
+      "native_height": 14.799999999999997,
+      "native_aspect": 0.2627027027027029
+    },
+    {
+      "prediction": "1",
+      "vote": 0.6888090566478428,
+      "distance": 100.09901428222656,
+      "nonzero_hog": 166,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "7",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        8,
+        26
+      ],
+      "native_width": 4.319999999999999,
+      "native_height": 14.799999999999997,
+      "native_aspect": 0.2918918918918919
+    },
+    {
+      "prediction": "1",
+      "vote": 0.6689082102864609,
+      "distance": 134.01560974121094,
+      "nonzero_hog": 190,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "P",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        8,
+        26
+      ],
+      "native_width": 4.8960000000000035,
+      "native_height": 15.064285714285711,
+      "native_aspect": 0.3250071123755337
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 117.62538146972656,
+      "nonzero_hog": 198,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "L",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        11,
+        4,
+        10,
+        25
+      ],
+      "native_width": 4.895999999999992,
+      "native_height": 15.064285714285711,
+      "native_aspect": 0.325007112375533
+    },
+    {
+      "prediction": "A",
+      "vote": 0.3349799571622335,
+      "distance": 138.782958984375,
+      "nonzero_hog": 178,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "A",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        11,
+        3,
+        10,
+        26
+      ],
+      "native_width": 5.472000000000001,
+      "native_height": 15.064285714285711,
+      "native_aspect": 0.3632432432432434
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 89.21256256103516,
+      "nonzero_hog": 132,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "T",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        8,
+        27
+      ],
+      "native_width": 4.463999999999998,
+      "native_height": 15.064285714285711,
+      "native_aspect": 0.29633001422475097
+    },
+    {
+      "prediction": "6",
+      "vote": 0.33564300107738587,
+      "distance": 163.48008728027344,
+      "nonzero_hog": 180,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "E",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        11,
+        3,
+        10,
+        26
+      ],
+      "native_width": 5.184000000000005,
+      "native_height": 15.064285714285711,
+      "native_aspect": 0.3441251778093887
+    },
+    {
+      "prediction": "0",
+      "vote": 0.6798944625686412,
+      "distance": 127.67626190185547,
+      "nonzero_hog": 182,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "C",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        10,
+        4,
+        12,
+        26
+      ],
+      "native_width": 6.047999999999999,
+      "native_height": 15.064285714285711,
+      "native_aspect": 0.4014793741109531
+    },
+    {
+      "prediction": "D",
+      "vote": 0.665085561015965,
+      "distance": 104.26434326171875,
+      "nonzero_hog": 174,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "O",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        11,
+        27
+      ],
+      "native_width": 5.760000000000003,
+      "native_height": 15.064285714285711,
+      "native_aspect": 0.38236130867709844
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 84.68318176269531,
+      "nonzero_hog": 200,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "M",
+      "plate": "Cars160_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        13,
+        26
+      ],
+      "native_width": 6.768000000000002,
+      "native_height": 15.064285714285711,
+      "native_aspect": 0.4492745376955905
+    },
+    {
+      "prediction": "N",
+      "vote": 0.6636430231311036,
+      "distance": 141.27566528320312,
+      "nonzero_hog": 206,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "T",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        10,
+        2,
+        12,
+        26
+      ],
+      "native_width": 5.040000000000002,
+      "native_height": 10.83571428571429,
+      "native_aspect": 0.4651285431773236
+    },
+    {
+      "prediction": "N",
+      "vote": 1.0,
+      "distance": 130.4361572265625,
+      "nonzero_hog": 200,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "N",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        9,
+        2,
+        15,
+        27
+      ],
+      "native_width": 6.0479999999999965,
+      "native_height": 10.835714285714287,
+      "native_aspect": 0.558154251812788
+    },
+    {
+      "prediction": "B",
+      "vote": 1.0,
+      "distance": 145.0664825439453,
+      "nonzero_hog": 204,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "2",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        10,
+        2,
+        12,
+        27
+      ],
+      "native_width": 4.367999999999999,
+      "native_height": 10.835714285714282,
+      "native_aspect": 0.40311140408701396
+    },
+    {
+      "prediction": "1",
+      "vote": 0.6677276628020749,
+      "distance": 156.42539978027344,
+      "nonzero_hog": 194,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        9,
+        2,
+        14,
+        28
+      ],
+      "native_width": 4.872000000000002,
+      "native_height": 10.571428571428571,
+      "native_aspect": 0.46086486486486505
+    },
+    {
+      "prediction": "A",
+      "vote": 1.0,
+      "distance": 146.39141845703125,
+      "nonzero_hog": 216,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "A",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        10,
+        2,
+        13,
+        27
+      ],
+      "native_width": 5.712,
+      "native_height": 11.100000000000001,
+      "native_aspect": 0.5145945945945946
+    },
+    {
+      "prediction": "D",
+      "vote": 0.6540570408228842,
+      "distance": 112.54423522949219,
+      "nonzero_hog": 188,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "U",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        14,
+        27
+      ],
+      "native_width": 5.879999999999996,
+      "native_height": 10.835714285714289,
+      "native_aspect": 0.5426499670402104
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 129.20858764648438,
+      "nonzero_hog": 184,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        12,
+        2,
+        10,
+        26
+      ],
+      "native_width": 4.535999999999997,
+      "native_height": 11.100000000000001,
+      "native_aspect": 0.4086486486486483
+    },
+    {
+      "prediction": "1",
+      "vote": 0.6726771269318272,
+      "distance": 133.21847534179688,
+      "nonzero_hog": 204,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        10,
+        2,
+        12,
+        27
+      ],
+      "native_width": 4.200000000000002,
+      "native_height": 10.835714285714289,
+      "native_aspect": 0.3876071193144365
+    },
+    {
+      "prediction": "5",
+      "vote": 1.0,
+      "distance": 158.90496826171875,
+      "nonzero_hog": 206,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "5",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        9,
+        2,
+        14,
+        28
+      ],
+      "native_width": 5.375999999999989,
+      "native_height": 11.100000000000001,
+      "native_aspect": 0.48432432432432326
+    },
+    {
+      "prediction": "3",
+      "vote": 0.6707547404122954,
+      "distance": 139.62779235839844,
+      "nonzero_hog": 220,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "3",
+      "plate": "Cars165_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        15,
+        27
+      ],
+      "native_width": 5.8800000000000185,
+      "native_height": 11.100000000000001,
+      "native_aspect": 0.5297297297297313
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 79.80083465576172,
+      "nonzero_hog": 173,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        13,
+        27
+      ],
+      "native_width": 9.06,
+      "native_height": 15.500000000000002,
+      "native_aspect": 0.584516129032258
+    },
+    {
+      "prediction": "5",
+      "vote": 1.0,
+      "distance": 185.3895721435547,
+      "nonzero_hog": 257,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "5",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        8,
+        4,
+        17,
+        26
+      ],
+      "native_width": 12.381999999999998,
+      "native_height": 15.27857142857143,
+      "native_aspect": 0.8104160822814397
+    },
+    {
+      "prediction": "L",
+      "vote": 1.0,
+      "distance": 196.21180725097656,
+      "nonzero_hog": 164,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "L",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        7,
+        3,
+        19,
+        27
+      ],
+      "native_width": 11.777999999999997,
+      "native_height": 15.500000000000002,
+      "native_aspect": 0.7598709677419352
+    },
+    {
+      "prediction": "K",
+      "vote": 1.0,
+      "distance": 225.77493286132812,
+      "nonzero_hog": 274,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "K",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        5,
+        4,
+        22,
+        26
+      ],
+      "native_width": 15.704000000000008,
+      "native_height": 15.721428571428573,
+      "native_aspect": 0.998891412994094
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 100.74634552001953,
+      "nonzero_hog": 200,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        11,
+        27
+      ],
+      "native_width": 9.966000000000012,
+      "native_height": 15.721428571428573,
+      "native_aspect": 0.6339118582462524
+    },
+    {
+      "prediction": "0",
+      "vote": 1.0,
+      "distance": 133.5811767578125,
+      "nonzero_hog": 188,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        7,
+        3,
+        17,
+        27
+      ],
+      "native_width": 11.475999999999994,
+      "native_height": 15.500000000000002,
+      "native_aspect": 0.740387096774193
+    },
+    {
+      "prediction": "8",
+      "vote": 1.0,
+      "distance": 137.91488647460938,
+      "nonzero_hog": 251,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "8",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        7,
+        3,
+        18,
+        27
+      ],
+      "native_width": 11.778000000000006,
+      "native_height": 15.500000000000002,
+      "native_aspect": 0.7598709677419357
+    },
+    {
+      "prediction": "9",
+      "vote": 0.6788268896989915,
+      "distance": 174.8241424560547,
+      "nonzero_hog": 257,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "9",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        18,
+        27
+      ],
+      "native_width": 12.381999999999993,
+      "native_height": 15.500000000000002,
+      "native_aspect": 0.7988387096774188
+    },
+    {
+      "prediction": "8",
+      "vote": 1.0,
+      "distance": 127.55342864990234,
+      "nonzero_hog": 265,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "8",
+      "plate": "Cars167_gt_0",
+      "normalized_ink_box": [
+        6,
+        4,
+        17,
+        26
+      ],
+      "native_width": 12.079999999999982,
+      "native_height": 15.721428571428573,
+      "native_aspect": 0.7683780099954554
+    },
+    {
+      "prediction": "E",
+      "vote": 1.0,
+      "distance": 124.97187042236328,
+      "nonzero_hog": 237,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "E",
+      "plate": "Cars192_gt_0",
+      "normalized_ink_box": [
+        7,
+        3,
+        17,
+        26
+      ],
+      "native_width": 11.947999999999999,
+      "native_height": 17.414285714285715,
+      "native_aspect": 0.6861033634126332
+    },
+    {
+      "prediction": "4",
+      "vote": 1.0,
+      "distance": 125.34190368652344,
+      "nonzero_hog": 278,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "4",
+      "plate": "Cars192_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        16,
+        26
+      ],
+      "native_width": 12.359999999999998,
+      "native_height": 17.414285714285715,
+      "native_aspect": 0.7097621000820343
+    },
+    {
+      "prediction": "G",
+      "vote": 0.7124701519795004,
+      "distance": 115.23509216308594,
+      "nonzero_hog": 211,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "G",
+      "plate": "Cars192_gt_0",
+      "normalized_ink_box": [
+        8,
+        4,
+        16,
+        25
+      ],
+      "native_width": 11.947999999999999,
+      "native_height": 17.414285714285715,
+      "native_aspect": 0.6861033634126332
+    },
+    {
+      "prediction": "L",
+      "vote": 1.0,
+      "distance": 164.24827575683594,
+      "nonzero_hog": 181,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "L",
+      "plate": "Cars192_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        16,
+        26
+      ],
+      "native_width": 12.359999999999992,
+      "native_height": 17.414285714285715,
+      "native_aspect": 0.709762100082034
+    },
+    {
+      "prediction": "E",
+      "vote": 1.0,
+      "distance": 133.5092010498047,
+      "nonzero_hog": 259,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "E",
+      "plate": "Cars192_gt_0",
+      "normalized_ink_box": [
+        7,
+        4,
+        17,
+        25
+      ],
+      "native_width": 12.154000000000003,
+      "native_height": 17.414285714285715,
+      "native_aspect": 0.6979327317473341
+    },
+    {
+      "prediction": "A",
+      "vote": 1.0,
+      "distance": 128.29843139648438,
+      "nonzero_hog": 260,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "A",
+      "plate": "Cars19_gt_0",
+      "normalized_ink_box": [
+        7,
+        4,
+        16,
+        26
+      ],
+      "native_width": 9.344000000000001,
+      "native_height": 14.00714285714286,
+      "native_aspect": 0.6670882202957674
+    },
+    {
+      "prediction": "E",
+      "vote": 0.6631199192045599,
+      "distance": 165.58448791503906,
+      "nonzero_hog": 246,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "F",
+      "plate": "Cars19_gt_0",
+      "normalized_ink_box": [
+        9,
+        4,
+        13,
+        26
+      ],
+      "native_width": 9.052,
+      "native_height": 15.064285714285717,
+      "native_aspect": 0.6008914177335228
+    },
+    {
+      "prediction": "R",
+      "vote": 1.0,
+      "distance": 128.223876953125,
+      "nonzero_hog": 220,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "R",
+      "plate": "Cars19_gt_0",
+      "normalized_ink_box": [
+        9,
+        4,
+        14,
+        26
+      ],
+      "native_width": 8.759999999999996,
+      "native_height": 15.592857142857143,
+      "native_aspect": 0.5617956939990836
+    },
+    {
+      "prediction": "2",
+      "vote": 1.0,
+      "distance": 116.32051849365234,
+      "nonzero_hog": 208,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "2",
+      "plate": "Cars19_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        14,
+        27
+      ],
+      "native_width": 8.760000000000003,
+      "native_height": 15.064285714285717,
+      "native_aspect": 0.581507823613087
+    },
+    {
+      "prediction": "0",
+      "vote": 1.0,
+      "distance": 111.98821258544922,
+      "nonzero_hog": 195,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars19_gt_0",
+      "normalized_ink_box": [
+        8,
+        4,
+        14,
+        25
+      ],
+      "native_width": 9.198000000000002,
+      "native_height": 15.85714285714286,
+      "native_aspect": 0.5800540540540541
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 97.96773529052734,
+      "nonzero_hog": 170,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars19_gt_0",
+      "normalized_ink_box": [
+        12,
+        4,
+        7,
+        25
+      ],
+      "native_width": 6.1320000000000014,
+      "native_height": 16.12142857142857,
+      "native_aspect": 0.3803633141338061
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 86.99870300292969,
+      "nonzero_hog": 174,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars19_gt_0",
+      "normalized_ink_box": [
+        12,
+        5,
+        6,
+        24
+      ],
+      "native_width": 6.277999999999996,
+      "native_height": 16.38571428571429,
+      "native_aspect": 0.38313862249346087
+    },
+    {
+      "prediction": "P",
+      "vote": 1.0,
+      "distance": 118.037109375,
+      "nonzero_hog": 218,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "P",
+      "plate": "Cars1_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        16,
+        27
+      ],
+      "native_width": 12.031999999999998,
+      "native_height": 20.57142857142857,
+      "native_aspect": 0.5848888888888889
+    },
+    {
+      "prediction": "G",
+      "vote": 0.6838998975016922,
+      "distance": 131.69512939453125,
+      "nonzero_hog": 212,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "G",
+      "plate": "Cars1_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        16,
+        26
+      ],
+      "native_width": 13.055999999999997,
+      "native_height": 20.57142857142857,
+      "native_aspect": 0.6346666666666666
+    },
+    {
+      "prediction": "M",
+      "vote": 1.0,
+      "distance": 117.7923355102539,
+      "nonzero_hog": 214,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "M",
+      "plate": "Cars1_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        15,
+        26
+      ],
+      "native_width": 12.800000000000002,
+      "native_height": 20.799999999999997,
+      "native_aspect": 0.6153846153846156
+    },
+    {
+      "prediction": "N",
+      "vote": 1.0,
+      "distance": 115.49857330322266,
+      "nonzero_hog": 215,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "N",
+      "plate": "Cars1_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        16,
+        26
+      ],
+      "native_width": 13.567999999999993,
+      "native_height": 20.799999999999997,
+      "native_aspect": 0.652307692307692
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 115.14476776123047,
+      "nonzero_hog": 231,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars1_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        15,
+        26
+      ],
+      "native_width": 12.799999999999992,
+      "native_height": 20.799999999999997,
+      "native_aspect": 0.6153846153846151
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 131.07937622070312,
+      "nonzero_hog": 230,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars1_gt_0",
+      "normalized_ink_box": [
+        8,
+        2,
+        15,
+        27
+      ],
+      "native_width": 12.543999999999983,
+      "native_height": 20.799999999999997,
+      "native_aspect": 0.6030769230769223
+    },
+    {
+      "prediction": "2",
+      "vote": 1.0,
+      "distance": 140.761474609375,
+      "nonzero_hog": 229,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "2",
+      "plate": "Cars1_gt_0",
+      "normalized_ink_box": [
+        8,
+        3,
+        16,
+        26
+      ],
+      "native_width": 13.568000000000003,
+      "native_height": 21.02857142857143,
+      "native_aspect": 0.645217391304348
+    },
+    {
+      "prediction": "5",
+      "vote": 0.6680263994070073,
+      "distance": 423.3297424316406,
+      "nonzero_hog": 202,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "D",
+      "plate": "Cars213_gt_0",
+      "normalized_ink_box": [
+        4,
+        9,
+        26,
+        14
+      ],
+      "native_width": 20.750000000000004,
+      "native_height": 11.414285714285713,
+      "native_aspect": 1.8178973717146438
+    },
+    {
+      "prediction": "7",
+      "vote": 1.0,
+      "distance": 172.2318115234375,
+      "nonzero_hog": 216,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "I",
+      "plate": "Cars213_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        19,
+        24
+      ],
+      "native_width": 10.292000000000002,
+      "native_height": 11.414285714285713,
+      "native_aspect": 0.9016770963704633
+    },
+    {
+      "prediction": "5",
+      "vote": 0.34152222700852514,
+      "distance": 422.03021240234375,
+      "nonzero_hog": 180,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "D",
+      "plate": "Cars213_gt_0",
+      "normalized_ink_box": [
+        3,
+        8,
+        27,
+        14
+      ],
+      "native_width": 22.077999999999992,
+      "native_height": 11.414285714285713,
+      "native_aspect": 1.9342428035043802
+    },
+    {
+      "prediction": "2",
+      "vote": 1.0,
+      "distance": 266.4454345703125,
+      "nonzero_hog": 259,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "2",
+      "plate": "Cars213_gt_0",
+      "normalized_ink_box": [
+        3,
+        5,
+        27,
+        22
+      ],
+      "native_width": 20.085999999999995,
+      "native_height": 16.02857142857143,
+      "native_aspect": 1.2531372549019604
+    },
+    {
+      "prediction": "9",
+      "vote": 1.0,
+      "distance": 212.60214233398438,
+      "nonzero_hog": 264,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "9",
+      "plate": "Cars23_gt_0",
+      "normalized_ink_box": [
+        5,
+        4,
+        22,
+        24
+      ],
+      "native_width": 15.12,
+      "native_height": 17.55,
+      "native_aspect": 0.8615384615384615
+    },
+    {
+      "prediction": "2",
+      "vote": 1.0,
+      "distance": 296.538330078125,
+      "nonzero_hog": 268,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "2",
+      "plate": "Cars23_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        20,
+        25
+      ],
+      "native_width": 14.700000000000006,
+      "native_height": 18.107142857142858,
+      "native_aspect": 0.8118343195266275
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 132.61163330078125,
+      "nonzero_hog": 208,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars23_gt_0",
+      "normalized_ink_box": [
+        9,
+        4,
+        14,
+        24
+      ],
+      "native_width": 10.08,
+      "native_height": 17.82857142857143,
+      "native_aspect": 0.5653846153846154
+    },
+    {
+      "prediction": "4",
+      "vote": 1.0,
+      "distance": 272.1728820800781,
+      "nonzero_hog": 302,
+      "finite": true,
+      "hog_norm": 3.000000238418579,
+      "label": "4",
+      "plate": "Cars23_gt_0",
+      "normalized_ink_box": [
+        4,
+        5,
+        22,
+        24
+      ],
+      "native_width": 15.12,
+      "native_height": 18.385714285714286,
+      "native_aspect": 0.8223776223776224
+    },
+    {
+      "prediction": "T",
+      "vote": 1.0,
+      "distance": 153.13380432128906,
+      "nonzero_hog": 263,
+      "finite": true,
+      "hog_norm": 3.000000238418579,
+      "label": "T",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        5,
+        2,
+        21,
+        28
+      ],
+      "native_width": 45.37399999999999,
+      "native_height": 61.7142857142857,
+      "native_aspect": 0.7352268518518518
+    },
+    {
+      "prediction": "5",
+      "vote": 0.691522778992558,
+      "distance": 162.34759521484375,
+      "nonzero_hog": 260,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "S",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        6,
+        2,
+        19,
+        28
+      ],
+      "native_width": 42.59600000000003,
+      "native_height": 63.42857142857142,
+      "native_aspect": 0.6715585585585592
+    },
+    {
+      "prediction": "D",
+      "vote": 0.6666083686794952,
+      "distance": 111.21937561035156,
+      "nonzero_hog": 227,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        7,
+        2,
+        18,
+        28
+      ],
+      "native_width": 39.818000000000005,
+      "native_height": 61.714285714285694,
+      "native_aspect": 0.6451990740740744
+    },
+    {
+      "prediction": "8",
+      "vote": 0.6494836384556151,
+      "distance": 160.26072692871094,
+      "nonzero_hog": 236,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "8",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        6,
+        2,
+        19,
+        28
+      ],
+      "native_width": 41.670000000000016,
+      "native_height": 62.857142857142854,
+      "native_aspect": 0.6629318181818185
+    },
+    {
+      "prediction": "E",
+      "vote": 1.0,
+      "distance": 148.6999969482422,
+      "nonzero_hog": 232,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "E",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        6,
+        2,
+        19,
+        28
+      ],
+      "native_width": 42.59600000000003,
+      "native_height": 62.85714285714286,
+      "native_aspect": 0.6776636363636368
+    },
+    {
+      "prediction": "R",
+      "vote": 1.0,
+      "distance": 162.47006225585938,
+      "nonzero_hog": 271,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "R",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        5,
+        2,
+        21,
+        28
+      ],
+      "native_width": 47.226000000000035,
+      "native_height": 62.285714285714285,
+      "native_aspect": 0.7582155963302758
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 124.33902740478516,
+      "nonzero_hog": 200,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        8,
+        2,
+        16,
+        28
+      ],
+      "native_width": 33.335999999999984,
+      "native_height": 60.57142857142858,
+      "native_aspect": 0.5503584905660375
+    },
+    {
+      "prediction": "6",
+      "vote": 1.0,
+      "distance": 113.25022888183594,
+      "nonzero_hog": 244,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "6",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        6,
+        2,
+        19,
+        27
+      ],
+      "native_width": 38.89200000000001,
+      "native_height": 57.71428571428572,
+      "native_aspect": 0.6738712871287129
+    },
+    {
+      "prediction": "4",
+      "vote": 0.33723059699333696,
+      "distance": 206.6634063720703,
+      "nonzero_hog": 263,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "4",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        6,
+        2,
+        20,
+        28
+      ],
+      "native_width": 39.818000000000026,
+      "native_height": 57.71428571428572,
+      "native_aspect": 0.6899158415841588
+    },
+    {
+      "prediction": "3",
+      "vote": 0.6839741935035016,
+      "distance": 156.7896728515625,
+      "nonzero_hog": 256,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "3",
+      "plate": "Cars261_gt_0",
+      "normalized_ink_box": [
+        6,
+        2,
+        19,
+        27
+      ],
+      "native_width": 39.81799999999998,
+      "native_height": 57.71428571428572,
+      "native_aspect": 0.6899158415841579
+    },
+    {
+      "prediction": "4",
+      "vote": 1.0,
+      "distance": 287.083740234375,
+      "nonzero_hog": 219,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "F",
+      "plate": "Cars264_gt_0",
+      "normalized_ink_box": [
+        7,
+        4,
+        20,
+        24
+      ],
+      "native_width": 11.242,
+      "native_height": 14.271428571428572,
+      "native_aspect": 0.7877277277277277
+    },
+    {
+      "prediction": "7",
+      "vote": 0.6647911501131041,
+      "distance": 225.30499267578125,
+      "nonzero_hog": 236,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "A",
+      "plate": "Cars264_gt_0",
+      "normalized_ink_box": [
+        9,
+        5,
+        17,
+        24
+      ],
+      "native_width": 10.074000000000002,
+      "native_height": 14.53571428571429,
+      "native_aspect": 0.6930515970515969
+    },
+    {
+      "prediction": "7",
+      "vote": 1.0,
+      "distance": 215.92872619628906,
+      "nonzero_hog": 230,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "M",
+      "plate": "Cars264_gt_0",
+      "normalized_ink_box": [
+        5,
+        5,
+        20,
+        22
+      ],
+      "native_width": 11.680000000000001,
+      "native_height": 15.328571428571424,
+      "native_aspect": 0.7619757688723209
+    },
+    {
+      "prediction": "2",
+      "vote": 0.6707765383708056,
+      "distance": 162.99554443359375,
+      "nonzero_hog": 226,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "U",
+      "plate": "Cars264_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        19,
+        25
+      ],
+      "native_width": 11.826000000000002,
+      "native_height": 15.592857142857142,
+      "native_aspect": 0.7584241868987633
+    },
+    {
+      "prediction": "2",
+      "vote": 1.0,
+      "distance": 173.27407836914062,
+      "nonzero_hog": 239,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "2",
+      "plate": "Cars264_gt_0",
+      "normalized_ink_box": [
+        6,
+        4,
+        19,
+        25
+      ],
+      "native_width": 10.512000000000002,
+      "native_height": 13.47857142857143,
+      "native_aspect": 0.7799046104928459
+    },
+    {
+      "prediction": "7",
+      "vote": 0.3490335583031651,
+      "distance": 196.41677856445312,
+      "nonzero_hog": 232,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars264_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        19,
+        24
+      ],
+      "native_width": 9.927999999999997,
+      "native_height": 13.742857142857149,
+      "native_aspect": 0.7224116424116419
+    },
+    {
+      "prediction": "2",
+      "vote": 0.6605731130895268,
+      "distance": 219.45379638671875,
+      "nonzero_hog": 223,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars264_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        20,
+        23
+      ],
+      "native_width": 9.928000000000003,
+      "native_height": 13.478571428571426,
+      "native_aspect": 0.7365765765765769
+    },
+    {
+      "prediction": "2",
+      "vote": 0.6652945569270184,
+      "distance": 198.32843017578125,
+      "nonzero_hog": 228,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars264_gt_0",
+      "normalized_ink_box": [
+        6,
+        2,
+        15,
+        24
+      ],
+      "native_width": 9.343999999999992,
+      "native_height": 12.949999999999994,
+      "native_aspect": 0.7215444015444012
+    },
+    {
+      "prediction": "1",
+      "vote": 0.6757298747381008,
+      "distance": 151.1622772216797,
+      "nonzero_hog": 172,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "E",
+      "plate": "Cars309_gt_0",
+      "normalized_ink_box": [
+        12,
+        4,
+        8,
+        26
+      ],
+      "native_width": 10.600000000000003,
+      "native_height": 35.214285714285715,
+      "native_aspect": 0.30101419878296154
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 126.87178039550781,
+      "nonzero_hog": 178,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "A",
+      "plate": "Cars309_gt_0",
+      "normalized_ink_box": [
+        11,
+        4,
+        10,
+        26
+      ],
+      "native_width": 11.6,
+      "native_height": 35.214285714285715,
+      "native_aspect": 0.32941176470588235
+    },
+    {
+      "prediction": "D",
+      "vote": 0.6731642392617943,
+      "distance": 129.17724609375,
+      "nonzero_hog": 164,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "B",
+      "plate": "Cars309_gt_0",
+      "normalized_ink_box": [
+        11,
+        3,
+        8,
+        25
+      ],
+      "native_width": 12.200000000000001,
+      "native_height": 36.42857142857142,
+      "native_aspect": 0.3349019607843138
+    },
+    {
+      "prediction": "0",
+      "vote": 1.0,
+      "distance": 78.41062927246094,
+      "nonzero_hog": 126,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars309_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        7,
+        25
+      ],
+      "native_width": 11.399999999999991,
+      "native_height": 37.03571428571428,
+      "native_aspect": 0.30781099324975875
+    },
+    {
+      "prediction": "0",
+      "vote": 0.6957025823677436,
+      "distance": 78.803955078125,
+      "nonzero_hog": 132,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars309_gt_0",
+      "normalized_ink_box": [
+        11,
+        4,
+        8,
+        24
+      ],
+      "native_width": 11.200000000000005,
+      "native_height": 38.85714285714287,
+      "native_aspect": 0.2882352941176471
+    },
+    {
+      "prediction": "0",
+      "vote": 0.6844279965821021,
+      "distance": 88.12327575683594,
+      "nonzero_hog": 154,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "0",
+      "plate": "Cars309_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        8,
+        24
+      ],
+      "native_width": 12.6,
+      "native_height": 40.07142857142857,
+      "native_aspect": 0.3144385026737968
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 78.24024963378906,
+      "nonzero_hog": 114,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars309_gt_0",
+      "normalized_ink_box": [
+        13,
+        4,
+        6,
+        23
+      ],
+      "native_width": 11.600000000000003,
+      "native_height": 40.67857142857144,
+      "native_aspect": 0.28516242317822654
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 104.42141723632812,
+      "nonzero_hog": 132,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "1",
+      "plate": "Cars329_gt_0",
+      "normalized_ink_box": [
+        12,
+        5,
+        8,
+        23
+      ],
+      "native_width": 5.451999999999999,
+      "native_height": 16.27142857142857,
+      "native_aspect": 0.3350658472344162
+    },
+    {
+      "prediction": "6",
+      "vote": 1.0,
+      "distance": 176.63084411621094,
+      "nonzero_hog": 188,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "6",
+      "plate": "Cars329_gt_0",
+      "normalized_ink_box": [
+        11,
+        5,
+        11,
+        24
+      ],
+      "native_width": 6.495999999999993,
+      "native_height": 16.27142857142857,
+      "native_aspect": 0.39922739244951677
+    },
+    {
+      "prediction": "H",
+      "vote": 0.664638324863109,
+      "distance": 139.61082458496094,
+      "nonzero_hog": 204,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "M",
+      "plate": "Cars329_gt_0",
+      "normalized_ink_box": [
+        9,
+        5,
+        13,
+        23
+      ],
+      "native_width": 7.656000000000009,
+      "native_height": 16.02857142857143,
+      "native_aspect": 0.4776470588235299
+    },
+    {
+      "prediction": "V",
+      "vote": 1.0,
+      "distance": 119.21678924560547,
+      "nonzero_hog": 198,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "V",
+      "plate": "Cars340_gt_0",
+      "normalized_ink_box": [
+        9,
+        2,
+        14,
+        27
+      ],
+      "native_width": 5.4060000000000015,
+      "native_height": 9.228571428571428,
+      "native_aspect": 0.5857894736842107
+    },
+    {
+      "prediction": "X",
+      "vote": 1.0,
+      "distance": 138.84991455078125,
+      "nonzero_hog": 240,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "X",
+      "plate": "Cars340_gt_0",
+      "normalized_ink_box": [
+        9,
+        2,
+        16,
+        27
+      ],
+      "native_width": 5.814000000000002,
+      "native_height": 9.471428571428572,
+      "native_aspect": 0.613846153846154
+    },
+    {
+      "prediction": "5",
+      "vote": 1.0,
+      "distance": 124.77326202392578,
+      "nonzero_hog": 220,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "5",
+      "plate": "Cars340_gt_0",
+      "normalized_ink_box": [
+        10,
+        2,
+        14,
+        27
+      ],
+      "native_width": 5.508000000000005,
+      "native_height": 9.592857142857143,
+      "native_aspect": 0.574177215189874
+    },
+    {
+      "prediction": "4",
+      "vote": 1.0,
+      "distance": 140.88229370117188,
+      "nonzero_hog": 241,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "4",
+      "plate": "Cars340_gt_0",
+      "normalized_ink_box": [
+        7,
+        2,
+        17,
+        27
+      ],
+      "native_width": 5.711999999999995,
+      "native_height": 9.471428571428572,
+      "native_aspect": 0.6030769230769226
+    },
+    {
+      "prediction": "F",
+      "vote": 1.0,
+      "distance": 121.20088195800781,
+      "nonzero_hog": 228,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "F",
+      "plate": "Cars340_gt_0",
+      "normalized_ink_box": [
+        7,
+        2,
+        17,
+        27
+      ],
+      "native_width": 5.610000000000001,
+      "native_height": 9.471428571428572,
+      "native_aspect": 0.5923076923076924
+    },
+    {
+      "prediction": "V",
+      "vote": 0.667119391367077,
+      "distance": 130.7604522705078,
+      "nonzero_hog": 204,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "V",
+      "plate": "Cars340_gt_0",
+      "normalized_ink_box": [
+        10,
+        2,
+        14,
+        27
+      ],
+      "native_width": 5.4059999999999935,
+      "native_height": 9.471428571428572,
+      "native_aspect": 0.57076923076923
+    },
+    {
+      "prediction": "L",
+      "vote": 1.0,
+      "distance": 124.20279693603516,
+      "nonzero_hog": 211,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "L",
+      "plate": "Cars340_gt_0",
+      "normalized_ink_box": [
+        7,
+        2,
+        15,
+        27
+      ],
+      "native_width": 5.711999999999995,
+      "native_height": 9.592857142857143,
+      "native_aspect": 0.595443037974683
+    },
+    {
+      "prediction": "P",
+      "vote": 0.3401909164831528,
+      "distance": 156.7812042236328,
+      "nonzero_hog": 196,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "F",
+      "plate": "Cars37_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        11,
+        26
+      ],
+      "native_width": 11.8,
+      "native_height": 23.799999999999997,
+      "native_aspect": 0.49579831932773116
+    },
+    {
+      "prediction": "A",
+      "vote": 1.0,
+      "distance": 109.39259338378906,
+      "nonzero_hog": 216,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "A",
+      "plate": "Cars37_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        11,
+        26
+      ],
+      "native_width": 13.000000000000009,
+      "native_height": 24.149999999999995,
+      "native_aspect": 0.5383022774327126
+    },
+    {
+      "prediction": "S",
+      "vote": 1.0,
+      "distance": 128.3812713623047,
+      "nonzero_hog": 180,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "S",
+      "plate": "Cars37_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        12,
+        26
+      ],
+      "native_width": 12.4,
+      "native_height": 24.149999999999995,
+      "native_aspect": 0.513457556935818
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 97.70233917236328,
+      "nonzero_hog": 178,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "T",
+      "plate": "Cars37_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        11,
+        26
+      ],
+      "native_width": 11.800000000000022,
+      "native_height": 24.149999999999995,
+      "native_aspect": 0.4886128364389244
+    },
+    {
+      "prediction": "C",
+      "vote": 1.0,
+      "distance": 153.99159240722656,
+      "nonzero_hog": 257,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "C",
+      "plate": "Cars382_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        19,
+        26
+      ],
+      "native_width": 16.863999999999994,
+      "native_height": 22.34285714285714,
+      "native_aspect": 0.754782608695652
+    },
+    {
+      "prediction": "R",
+      "vote": 1.0,
+      "distance": 134.3641815185547,
+      "nonzero_hog": 248,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "R",
+      "plate": "Cars382_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        19,
+        26
+      ],
+      "native_width": 17.136000000000006,
+      "native_height": 22.58571428571429,
+      "native_aspect": 0.758709677419355
+    },
+    {
+      "prediction": "A",
+      "vote": 1.0,
+      "distance": 141.0185546875,
+      "nonzero_hog": 286,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "A",
+      "plate": "Cars382_gt_0",
+      "normalized_ink_box": [
+        7,
+        4,
+        18,
+        25
+      ],
+      "native_width": 17.679999999999986,
+      "native_height": 22.828571428571426,
+      "native_aspect": 0.7744680851063824
+    },
+    {
+      "prediction": "1",
+      "vote": 1.0,
+      "distance": 45.320274353027344,
+      "nonzero_hog": 132,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "I",
+      "plate": "Cars382_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        5,
+        25
+      ],
+      "native_width": 8.703999999999988,
+      "native_height": 22.828571428571426,
+      "native_aspect": 0.38127659574468037
+    },
+    {
+      "prediction": "G",
+      "vote": 0.6779822281213491,
+      "distance": 138.5215301513672,
+      "nonzero_hog": 246,
+      "finite": true,
+      "hog_norm": 2.999999761581421,
+      "label": "G",
+      "plate": "Cars382_gt_0",
+      "normalized_ink_box": [
+        6,
+        3,
+        19,
+        26
+      ],
+      "native_width": 18.767999999999986,
+      "native_height": 22.828571428571426,
+      "native_aspect": 0.8221276595744677
+    },
+    {
+      "prediction": "D",
+      "vote": 0.6610535077643558,
+      "distance": 58.69599151611328,
+      "nonzero_hog": 128,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "D",
+      "plate": "Cars392_gt_0",
+      "normalized_ink_box": [
+        11,
+        3,
+        10,
+        26
+      ],
+      "native_width": 13.456,
+      "native_height": 29.499999999999996,
+      "native_aspect": 0.45613559322033903
+    },
+    {
+      "prediction": "2",
+      "vote": 0.6707325382569269,
+      "distance": 96.9130859375,
+      "nonzero_hog": 182,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "Z",
+      "plate": "Cars392_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        11,
+        26
+      ],
+      "native_width": 12.992,
+      "native_height": 29.078571428571426,
+      "native_aspect": 0.44678948661262596
+    },
+    {
+      "prediction": "V",
+      "vote": 0.6806083778902325,
+      "distance": 101.78287506103516,
+      "nonzero_hog": 158,
+      "finite": true,
+      "hog_norm": 3.000000238418579,
+      "label": "V",
+      "plate": "Cars392_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        11,
+        26
+      ],
+      "native_width": 12.760000000000003,
+      "native_height": 29.499999999999996,
+      "native_aspect": 0.4325423728813561
+    },
+    {
+      "prediction": "6",
+      "vote": 1.0,
+      "distance": 116.10659790039062,
+      "nonzero_hog": 164,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "G",
+      "plate": "Cars392_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        13,
+        27
+      ],
+      "native_width": 13.687999999999995,
+      "native_height": 27.814285714285717,
+      "native_aspect": 0.4921212121212119
+    },
+    {
+      "prediction": "4",
+      "vote": 1.0,
+      "distance": 128.908447265625,
+      "nonzero_hog": 182,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "4",
+      "plate": "Cars392_gt_0",
+      "normalized_ink_box": [
+        10,
+        3,
+        12,
+        27
+      ],
+      "native_width": 12.064000000000002,
+      "native_height": 28.65714285714286,
+      "native_aspect": 0.4209770687936192
+    },
+    {
+      "prediction": "0",
+      "vote": 0.6694008199857431,
+      "distance": 132.80722045898438,
+      "nonzero_hog": 180,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "9",
+      "plate": "Cars392_gt_0",
+      "normalized_ink_box": [
+        9,
+        3,
+        12,
+        27
+      ],
+      "native_width": 14.848000000000004,
+      "native_height": 28.65714285714286,
+      "native_aspect": 0.5181256231306083
+    },
+    {
+      "prediction": "7",
+      "vote": 1.0,
+      "distance": 123.46734619140625,
+      "nonzero_hog": 186,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "I",
+      "plate": "Cars45_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        11,
+        26
+      ],
+      "native_width": 13.072,
+      "native_height": 27.257142857142863,
+      "native_aspect": 0.4795807127882598
+    },
+    {
+      "prediction": "7",
+      "vote": 1.0,
+      "distance": 148.3463897705078,
+      "nonzero_hog": 214,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "M",
+      "plate": "Cars45_gt_0",
+      "normalized_ink_box": [
+        9,
+        2,
+        15,
+        27
+      ],
+      "native_width": 15.048000000000004,
+      "native_height": 26.742857142857147,
+      "native_aspect": 0.5626923076923077
+    },
+    {
+      "prediction": "7",
+      "vote": 0.34450218305264335,
+      "distance": 163.56138610839844,
+      "nonzero_hog": 200,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "G",
+      "plate": "Cars45_gt_0",
+      "normalized_ink_box": [
+        9,
+        2,
+        15,
+        27
+      ],
+      "native_width": 14.591999999999997,
+      "native_height": 27.257142857142856,
+      "native_aspect": 0.5353459119496854
+    },
+    {
+      "prediction": "7",
+      "vote": 1.0,
+      "distance": 128.73593139648438,
+      "nonzero_hog": 196,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "R",
+      "plate": "Cars45_gt_0",
+      "normalized_ink_box": [
+        9,
+        2,
+        14,
+        26
+      ],
+      "native_width": 15.047999999999996,
+      "native_height": 27.77142857142856,
+      "native_aspect": 0.5418518518518519
+    },
+    {
+      "prediction": "7",
+      "vote": 1.0,
+      "distance": 129.07972717285156,
+      "nonzero_hog": 184,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "O",
+      "plate": "Cars45_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        11,
+        25
+      ],
+      "native_width": 14.896000000000006,
+      "native_height": 28.28571428571428,
+      "native_aspect": 0.5266262626262629
+    },
+    {
+      "prediction": "7",
+      "vote": 0.6791682817987249,
+      "distance": 113.51555633544922,
+      "nonzero_hog": 174,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "O",
+      "plate": "Cars45_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        11,
+        25
+      ],
+      "native_width": 14.440000000000003,
+      "native_height": 29.314285714285717,
+      "native_aspect": 0.49259259259259264
+    },
+    {
+      "prediction": "7",
+      "vote": 1.0,
+      "distance": 116.029541015625,
+      "nonzero_hog": 192,
+      "finite": true,
+      "hog_norm": 3.0,
+      "label": "T",
+      "plate": "Cars45_gt_0",
+      "normalized_ink_box": [
+        12,
+        3,
+        11,
+        24
+      ],
+      "native_width": 16.56799999999999,
+      "native_height": 29.828571428571433,
+      "native_aspect": 0.5554406130268196
+    }
+  ],
+  "cars2": [
+    {
+      "text": "PBBBNDP1",
+      "confidence": 0.7287,
+      "size": [
+        41,
+        22
+      ],
+      "polarity": "dark_on_light",
+      "threshold": "adaptive_fine"
+    }
+  ]
+}

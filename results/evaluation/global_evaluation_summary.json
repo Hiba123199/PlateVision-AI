@@ -1,0 +1,411 @@
+{
+  "evaluation_scope": {
+    "split": "test",
+    "num_images": 65,
+    "total_gt_plates": 73,
+    "readable_gt_plates": 67,
+    "unreadable_gt_plates": 6,
+    "models_used": {
+      "detector": "models/best.pt",
+      "yolo_conf_threshold": 0.28,
+      "recognizer": "models/knn_character_classifier.joblib",
+      "easyocr_used_for_inference": false
+    }
+  },
+  "detection_yolov8n": {
+    "ultralytics_test": {
+      "precision": 0.9399,
+      "recall": 0.7534,
+      "f1_score": 0.8364,
+      "mAP50": 0.8615,
+      "mAP50_95": 0.4882,
+      "ultralytics_speed_ms_per_img": {
+        "preprocess": 0.34,
+        "inference": 30.72,
+        "loss": 0.0,
+        "postprocess": 0.64
+      }
+    },
+    "pipeline_test_iou50": {
+      "TP": 60,
+      "FP": 11,
+      "FN": 13,
+      "precision": 0.8451,
+      "recall": 0.8219,
+      "f1_score": 0.8333
+    }
+  },
+  "segmentation_opencv": {
+    "gt_plates_total": 73,
+    "gt_plates_segmented_ge2_chars": 67,
+    "gt_plates_segmentation_failed": 0,
+    "gt_plates_skipped_too_small": 6,
+    "gt_plate_segmentation_success_rate": 0.9178,
+    "gt_plate_segmentation_failure_rate": 0.0822,
+    "gt_segmentation_stages": {
+      "primary": 65,
+      "fallback_projection": 1,
+      "fallback_trimmed_erosion": 1
+    },
+    "readable_plates_count": 67,
+    "exact_char_count_match_rate": 0.4478,
+    "under_segmented_rate": 0.1045,
+    "over_segmented_rate": 0.4478,
+    "correctly_segmented_char_rate_by_count": 0.8387
+  },
+  "character_recognition_knn": {
+    "num_samples": 235,
+    "accuracy": 0.7702,
+    "precision_macro": 0.7032,
+    "precision_weighted": 0.8307,
+    "recall_macro": 0.6879,
+    "recall_weighted": 0.7702,
+    "f1_macro": 0.6652,
+    "f1_weighted": 0.7768
+  },
+  "end_to_end_recognition": {
+    "detected_readable_plates_count": 59,
+    "exact_plate_match_detected": 0,
+    "exact_plate_match_rate_detected": 0.0,
+    "within_1_char_rate_detected": 0.0339,
+    "within_2_chars_rate_detected": 0.2373,
+    "cer_detected_readable_plates": {
+      "cer": 0.5266,
+      "char_accuracy_1_minus_cer": 0.4734,
+      "total_edits": 228,
+      "total_ref_chars": 433,
+      "S": 151,
+      "D": 16,
+      "I": 61
+    },
+    "exact_plate_match_all_readable": 0,
+    "exact_plate_match_rate_all_readable": 0.0,
+    "cer_all_readable_plates": {
+      "cer": 0.5867,
+      "char_accuracy_1_minus_cer": 0.4133,
+      "total_edits": 291,
+      "total_ref_chars": 496,
+      "S": 151,
+      "D": 79,
+      "I": 61
+    },
+    "gt_crop_isolated_exact_match_rate": 0.0149,
+    "gt_crop_isolated_cer": {
+      "cer": 0.5665,
+      "char_accuracy_1_minus_cer": 0.4335,
+      "total_edits": 281,
+      "total_ref_chars": 496,
+      "S": 197,
+      "D": 23,
+      "I": 61
+    }
+  },
+  "cpu_timing_ms": {
+    "mean_detection_ms": 66.02,
+    "mean_extraction_ms": 0.05,
+    "mean_segmentation_ms": 9.26,
+    "mean_recognition_ms": 17.83,
+    "mean_total_ms": 96.95,
+    "median_total_ms": 94.16,
+    "p95_total_ms": 138.19,
+    "fps_cpu": 10.31
+  },
+  "failure_and_condition_analysis": {
+    "normal_plates_h_gt_25": {
+      "count": 40,
+      "detection_recall": 0.9,
+      "cer_all": 0.5421,
+      "cer_detected_only": 0.4944,
+      "exact_match_all": 0.0
+    },
+    "small_plates_h_le_25": {
+      "count": 27,
+      "detection_recall": 0.8519,
+      "cer_all": 0.6533,
+      "cer_detected_only": 0.5793,
+      "exact_match_all": 0.0
+    },
+    "low_light_or_dark_plates": {
+      "count": 5,
+      "detection_recall": 0.8,
+      "cer_all": 0.5278,
+      "cer_detected_only": 0.4333,
+      "exact_match_all": 0.0
+    },
+    "false_positives_count": 11,
+    "false_positives": [
+      {
+        "image_stem": "Cars173",
+        "confidence": 0.4022,
+        "bbox_xyxy": [
+          182.0,
+          141.0,
+          400.0,
+          216.0
+        ],
+        "crop_size": [
+          218,
+          75
+        ],
+        "pred_status": "recognized",
+        "pred_text": "4AD11S1H"
+      },
+      {
+        "image_stem": "Cars344",
+        "confidence": 0.3738,
+        "bbox_xyxy": [
+          5.0,
+          152.0,
+          137.0,
+          196.0
+        ],
+        "crop_size": [
+          132,
+          44
+        ],
+        "pred_status": "recognized",
+        "pred_text": "M06D5"
+      },
+      {
+        "image_stem": "Cars367",
+        "confidence": 0.3738,
+        "bbox_xyxy": [
+          5.0,
+          152.0,
+          137.0,
+          196.0
+        ],
+        "crop_size": [
+          132,
+          44
+        ],
+        "pred_status": "recognized",
+        "pred_text": "M06D5"
+      },
+      {
+        "image_stem": "Cars207",
+        "confidence": 0.4629,
+        "bbox_xyxy": [
+          248.0,
+          258.0,
+          380.0,
+          287.0
+        ],
+        "crop_size": [
+          132,
+          29
+        ],
+        "pred_status": "recognized",
+        "pred_text": "60N0F150N6"
+      },
+      {
+        "image_stem": "Cars138",
+        "confidence": 0.2838,
+        "bbox_xyxy": [
+          64.0,
+          230.0,
+          344.0,
+          287.0
+        ],
+        "crop_size": [
+          280,
+          57
+        ],
+        "pred_status": "recognized",
+        "pred_text": "1NE1"
+      },
+      {
+        "image_stem": "Cars119",
+        "confidence": 0.4476,
+        "bbox_xyxy": [
+          0.0,
+          133.0,
+          26.0,
+          145.0
+        ],
+        "crop_size": [
+          26,
+          12
+        ],
+        "pred_status": "plate_too_small",
+        "pred_text": ""
+      },
+      {
+        "image_stem": "Cars302",
+        "confidence": 0.6388,
+        "bbox_xyxy": [
+          73.0,
+          49.0,
+          145.0,
+          90.0
+        ],
+        "crop_size": [
+          72,
+          41
+        ],
+        "pred_status": "recognized",
+        "pred_text": "BBBH5"
+      },
+      {
+        "image_stem": "Cars76",
+        "confidence": 0.3915,
+        "bbox_xyxy": [
+          44.0,
+          100.0,
+          216.0,
+          218.0
+        ],
+        "crop_size": [
+          172,
+          118
+        ],
+        "pred_status": "recognized",
+        "pred_text": "MH81"
+      },
+      {
+        "image_stem": "Cars215",
+        "confidence": 0.598,
+        "bbox_xyxy": [
+          20.0,
+          147.0,
+          75.0,
+          179.0
+        ],
+        "crop_size": [
+          55,
+          32
+        ],
+        "pred_status": "recognized",
+        "pred_text": "6TN0507265"
+      },
+      {
+        "image_stem": "Cars316",
+        "confidence": 0.3164,
+        "bbox_xyxy": [
+          377.0,
+          405.0,
+          425.0,
+          430.0
+        ],
+        "crop_size": [
+          48,
+          25
+        ],
+        "pred_status": "recognized",
+        "pred_text": "14CL2"
+      },
+      {
+        "image_stem": "Cars316",
+        "confidence": 0.2879,
+        "bbox_xyxy": [
+          420.0,
+          411.0,
+          467.0,
+          431.0
+        ],
+        "crop_size": [
+          47,
+          20
+        ],
+        "pred_status": "recognized",
+        "pred_text": "3A"
+      }
+    ],
+    "top_character_confusions_knn_test": [
+      {
+        "true_char": "0",
+        "predicted_char": "D",
+        "count": 4,
+        "example_paths": [
+          "data/characters/test/0/Cars129_gt_0_c05_88.png",
+          "data/characters/test/0/Cars216_gt_0_c00_100.png",
+          "data/characters/test/0/Cars216_gt_0_c05_100.png"
+        ]
+      },
+      {
+        "true_char": "8",
+        "predicted_char": "B",
+        "count": 4,
+        "example_paths": [
+          "data/characters/test/8/Cars111_gt_0_c09_97.png",
+          "data/characters/test/8/Cars259_gt_0_c09_99.png",
+          "data/characters/test/8/Cars4_gt_0_c03_96.png"
+        ]
+      },
+      {
+        "true_char": "R",
+        "predicted_char": "8",
+        "count": 4,
+        "example_paths": [
+          "data/characters/test/R/Cars130_gt_0_c01_100.png",
+          "data/characters/test/R/Cars245_gt_0_c05_100.png",
+          "data/characters/test/R/Cars285_gt_0_c05_100.png"
+        ]
+      },
+      {
+        "true_char": "M",
+        "predicted_char": "1",
+        "count": 3,
+        "example_paths": [
+          "data/characters/test/M/Cars113_gt_0_c01_74.png",
+          "data/characters/test/M/Cars180_gt_0_c00_82.png",
+          "data/characters/test/M/Cars361_gt_0_c01_97.png"
+        ]
+      },
+      {
+        "true_char": "1",
+        "predicted_char": "7",
+        "count": 2,
+        "example_paths": [
+          "data/characters/test/1/Cars136_gt_0_c10_91.png",
+          "data/characters/test/1/Cars384_gt_0_c02_91.png"
+        ]
+      },
+      {
+        "true_char": "3",
+        "predicted_char": "8",
+        "count": 2,
+        "example_paths": [
+          "data/characters/test/3/Cars212_gt_0_c06_100.png",
+          "data/characters/test/3/Cars212_gt_0_c08_100.png"
+        ]
+      },
+      {
+        "true_char": "3",
+        "predicted_char": "B",
+        "count": 2,
+        "example_paths": [
+          "data/characters/test/3/Cars384_gt_0_c04_96.png",
+          "data/characters/test/3/Cars388_gt_0_c04_91.png"
+        ]
+      },
+      {
+        "true_char": "4",
+        "predicted_char": "A",
+        "count": 2,
+        "example_paths": [
+          "data/characters/test/4/Cars244_gt_0_c02_70.png",
+          "data/characters/test/4/Cars76_gt_0_c09_89.png"
+        ]
+      },
+      {
+        "true_char": "6",
+        "predicted_char": "1",
+        "count": 2,
+        "example_paths": [
+          "data/characters/test/6/Cars13_gt_0_c05_100.png",
+          "data/characters/test/6/Cars68_gt_0_c05_99.png"
+        ]
+      },
+      {
+        "true_char": "6",
+        "predicted_char": "8",
+        "count": 2,
+        "example_paths": [
+          "data/characters/test/6/Cars245_gt_0_c03_99.png",
+          "data/characters/test/6/Cars285_gt_0_c03_100.png"
+        ]
+      }
+    ]
+  }
+}

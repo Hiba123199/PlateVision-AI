@@ -1,0 +1,854 @@
+{
+  "archive": {
+    "image_files": 433,
+    "xml_files": 433,
+    "unpaired_names": [],
+    "same_image_inventory_as_kaggle": true,
+    "same_xml_inventory_as_kaggle": true,
+    "inspected_splits": {
+      "train": {
+        "counts": {
+          "items": 303,
+          "identical_images": 303,
+          "identical_xml": 303,
+          "xml_image_size_mismatch": 0,
+          "xml_filename_mismatch": 0
+        },
+        "annotation_classes": {
+          "licence": 331
+        },
+        "character_annotations": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0,
+          "H": 0,
+          "I": 0,
+          "J": 0,
+          "K": 0,
+          "L": 0,
+          "M": 0,
+          "N": 0,
+          "O": 0,
+          "P": 0,
+          "Q": 0,
+          "R": 0,
+          "S": 0,
+          "T": 0,
+          "U": 0,
+          "V": 0,
+          "W": 0,
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "valid_plate_boxes": 331,
+        "plate_width_min_median_max": [
+          9.0,
+          76.0,
+          412.0
+        ],
+        "plate_height_min_median_max": [
+          5.0,
+          27.0,
+          143.0
+        ],
+        "plate_height_under_20px": 101,
+        "plate_contrast_p95_minus_p05_median": 158.0
+      },
+      "val": {
+        "counts": {
+          "items": 65,
+          "identical_images": 65,
+          "identical_xml": 65,
+          "xml_image_size_mismatch": 0,
+          "xml_filename_mismatch": 0
+        },
+        "annotation_classes": {
+          "licence": 67
+        },
+        "character_annotations": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0,
+          "E": 0,
+          "F": 0,
+          "G": 0,
+          "H": 0,
+          "I": 0,
+          "J": 0,
+          "K": 0,
+          "L": 0,
+          "M": 0,
+          "N": 0,
+          "O": 0,
+          "P": 0,
+          "Q": 0,
+          "R": 0,
+          "S": 0,
+          "T": 0,
+          "U": 0,
+          "V": 0,
+          "W": 0,
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "valid_plate_boxes": 67,
+        "plate_width_min_median_max": [
+          16.0,
+          74.0,
+          486.0
+        ],
+        "plate_height_min_median_max": [
+          10.0,
+          32.0,
+          240.0
+        ],
+        "plate_height_under_20px": 15,
+        "plate_contrast_p95_minus_p05_median": 168.0
+      }
+    }
+  },
+  "kaggle_only": {
+    "kaggle_crop_counts": {
+      "on_disk": 1179,
+      "used": 1176,
+      "train_groups": 167,
+      "counts_by_class": {
+        "0": 58,
+        "1": 148,
+        "2": 96,
+        "3": 50,
+        "4": 45,
+        "5": 58,
+        "6": 72,
+        "7": 34,
+        "8": 42,
+        "9": 20,
+        "A": 39,
+        "B": 44,
+        "C": 27,
+        "D": 40,
+        "E": 32,
+        "F": 11,
+        "G": 11,
+        "H": 34,
+        "I": 12,
+        "J": 13,
+        "K": 19,
+        "L": 22,
+        "M": 33,
+        "N": 23,
+        "O": 26,
+        "P": 19,
+        "Q": 2,
+        "R": 37,
+        "S": 13,
+        "T": 20,
+        "U": 9,
+        "V": 16,
+        "W": 12,
+        "X": 13,
+        "Y": 16,
+        "Z": 10
+      }
+    },
+    "fixed_knn": {
+      "n_neighbors": 3,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": true
+    },
+    "validation_coverage": {
+      "readable": 50,
+      "uncertain": 13,
+      "training_overlap": 2,
+      "multiple_registrations": 1,
+      "badge": 1
+    },
+    "matched_yolo": 47,
+    "scores": {
+      "active": {
+        "classification": {
+          "existing_glyphs": {
+            "samples": 176,
+            "correct": 162,
+            "accuracy": 0.9204545454545454,
+            "macro_f1": 0.7840561694325453
+          },
+          "manual_boxes": {
+            "samples": 140,
+            "correct": 85,
+            "accuracy": 0.6071428571428571,
+            "macro_f1": 0.5370833224900211
+          }
+        },
+        "reference_crop": {
+          "selection": {
+            "plates": 25,
+            "registrations": 16,
+            "exact": 0,
+            "cer": 0.7624309392265194,
+            "group_exact": 0.0,
+            "group_cer": 0.824707454004329,
+            "over": 13,
+            "under": 6,
+            "correct_length": 6,
+            "registrations_any_exact": 0,
+            "registrations_all_exact": 0
+          },
+          "confirmation": {
+            "plates": 25,
+            "registrations": 14,
+            "exact": 4,
+            "cer": 0.5087719298245614,
+            "group_exact": 0.13333333333333333,
+            "group_cer": 0.6764928193499623,
+            "over": 11,
+            "under": 2,
+            "correct_length": 12,
+            "registrations_any_exact": 3,
+            "registrations_all_exact": 1
+          },
+          "all": {
+            "plates": 50,
+            "registrations": 30,
+            "exact": 4,
+            "cer": 0.6392045454545454,
+            "group_exact": 0.06222222222222222,
+            "group_cer": 0.7555406244989578,
+            "over": 24,
+            "under": 8,
+            "correct_length": 18,
+            "registrations_any_exact": 3,
+            "registrations_all_exact": 1
+          }
+        },
+        "end_to_end": {
+          "selection": {
+            "plates": 25,
+            "registrations": 16,
+            "exact": 2,
+            "cer": 0.6685082872928176,
+            "group_exact": 0.125,
+            "group_cer": 0.6803030303030303,
+            "over": 12,
+            "under": 7,
+            "correct_length": 6,
+            "registrations_any_exact": 2,
+            "registrations_all_exact": 2
+          },
+          "confirmation": {
+            "plates": 25,
+            "registrations": 14,
+            "exact": 4,
+            "cer": 0.5029239766081871,
+            "group_exact": 0.14285714285714285,
+            "group_cer": 0.6472222222222223,
+            "over": 12,
+            "under": 3,
+            "correct_length": 10,
+            "registrations_any_exact": 2,
+            "registrations_all_exact": 2
+          },
+          "all": {
+            "plates": 50,
+            "registrations": 30,
+            "exact": 6,
+            "cer": 0.5880681818181818,
+            "group_exact": 0.13333333333333333,
+            "group_cer": 0.6648653198653199,
+            "over": 24,
+            "under": 10,
+            "correct_length": 16,
+            "registrations_any_exact": 4,
+            "registrations_all_exact": 4
+          }
+        }
+      },
+      "retrained_kaggle_only": {
+        "classification": {
+          "existing_glyphs": {
+            "samples": 176,
+            "correct": 154,
+            "accuracy": 0.875,
+            "macro_f1": 0.6516651203897545
+          },
+          "manual_boxes": {
+            "samples": 140,
+            "correct": 86,
+            "accuracy": 0.6142857142857143,
+            "macro_f1": 0.521074310588377
+          }
+        },
+        "reference_crop": {
+          "selection": {
+            "plates": 25,
+            "registrations": 16,
+            "exact": 0,
+            "cer": 0.7237569060773481,
+            "group_exact": 0.0,
+            "group_cer": 0.7984628652597403,
+            "over": 13,
+            "under": 6,
+            "correct_length": 6,
+            "registrations_any_exact": 0,
+            "registrations_all_exact": 0
+          },
+          "confirmation": {
+            "plates": 25,
+            "registrations": 14,
+            "exact": 3,
+            "cer": 0.49122807017543857,
+            "group_exact": 0.06190476190476191,
+            "group_cer": 0.6625472411186697,
+            "over": 11,
+            "under": 2,
+            "correct_length": 12,
+            "registrations_any_exact": 2,
+            "registrations_all_exact": 0
+          },
+          "all": {
+            "plates": 50,
+            "registrations": 30,
+            "exact": 3,
+            "cer": 0.6107954545454546,
+            "group_exact": 0.02888888888888889,
+            "group_cer": 0.7350355739939073,
+            "over": 24,
+            "under": 8,
+            "correct_length": 18,
+            "registrations_any_exact": 2,
+            "registrations_all_exact": 0
+          }
+        },
+        "end_to_end": {
+          "selection": {
+            "plates": 25,
+            "registrations": 16,
+            "exact": 1,
+            "cer": 0.6022099447513812,
+            "group_exact": 0.0625,
+            "group_cer": 0.6034361471861471,
+            "over": 12,
+            "under": 7,
+            "correct_length": 6,
+            "registrations_any_exact": 1,
+            "registrations_all_exact": 1
+          },
+          "confirmation": {
+            "plates": 25,
+            "registrations": 14,
+            "exact": 4,
+            "cer": 0.4853801169590643,
+            "group_exact": 0.14285714285714285,
+            "group_cer": 0.6300453514739228,
+            "over": 12,
+            "under": 3,
+            "correct_length": 10,
+            "registrations_any_exact": 2,
+            "registrations_all_exact": 2
+          },
+          "all": {
+            "plates": 50,
+            "registrations": 30,
+            "exact": 5,
+            "cer": 0.5454545454545454,
+            "group_exact": 0.1,
+            "group_cer": 0.6158537758537758,
+            "over": 24,
+            "under": 10,
+            "correct_length": 16,
+            "registrations_any_exact": 3,
+            "registrations_all_exact": 3
+          }
+        }
+      }
+    },
+    "group_cer_delta_ci_95": [
+      -0.09997204184704185,
+      0.003175595238095221
+    ],
+    "per_plate": [
+      {
+        "plate": "Cars107_gt_0",
+        "text": "MH20BQ20",
+        "status": "readable",
+        "partition": "selection",
+        "height": 51,
+        "active": "B3",
+        "retrained_kaggle_only": "B3"
+      },
+      {
+        "plate": "Cars114_gt_0",
+        "text": "AP29BP585",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 240,
+        "active": "",
+        "retrained_kaggle_only": ""
+      },
+      {
+        "plate": "Cars131_gt_0",
+        "text": "AP29BP585",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 216,
+        "active": "",
+        "retrained_kaggle_only": ""
+      },
+      {
+        "plate": "Cars149_gt_0",
+        "text": "7VIG263",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 21,
+        "active": "7V16269",
+        "retrained_kaggle_only": "7W16269"
+      },
+      {
+        "plate": "Cars153_gt_0",
+        "text": "MH20BQ20",
+        "status": "readable",
+        "partition": "selection",
+        "height": 52,
+        "active": "B3",
+        "retrained_kaggle_only": "B3"
+      },
+      {
+        "plate": "Cars159_gt_0",
+        "text": "DL7CN5617",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 27,
+        "active": "1DL7CN5617",
+        "retrained_kaggle_only": "1DL7CN5617"
+      },
+      {
+        "plate": "Cars160_gt_0",
+        "text": "007PLATECOM",
+        "status": "readable",
+        "partition": "selection",
+        "height": 37,
+        "active": "DMA1E0D1",
+        "retrained_kaggle_only": "DMATECO1"
+      },
+      {
+        "plate": "Cars165_gt_0",
+        "text": "TN21AU1153",
+        "status": "readable",
+        "partition": "selection",
+        "height": 37,
+        "active": "1NNBNAW1N53",
+        "retrained_kaggle_only": "1NNBNAU1N58"
+      },
+      {
+        "plate": "Cars167_gt_0",
+        "text": "15LK10898",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 31,
+        "active": "15LK10898",
+        "retrained_kaggle_only": "15LK10898"
+      },
+      {
+        "plate": "Cars170_gt_0",
+        "text": "983",
+        "status": "readable",
+        "partition": "selection",
+        "height": 34,
+        "active": "3BD1",
+        "retrained_kaggle_only": "9BD1"
+      },
+      {
+        "plate": "Cars192_gt_0",
+        "text": "E4GLE",
+        "status": "readable",
+        "partition": "selection",
+        "height": 23,
+        "active": "E4GLE",
+        "retrained_kaggle_only": "E4GLE"
+      },
+      {
+        "plate": "Cars19_gt_0",
+        "text": "AFR2011",
+        "status": "readable",
+        "partition": "selection",
+        "height": 37,
+        "active": "AEH2011",
+        "retrained_kaggle_only": "AEH2011"
+      },
+      {
+        "plate": "Cars1_gt_0",
+        "text": "PGMN112",
+        "status": "readable",
+        "partition": "selection",
+        "height": 32,
+        "active": "PG011N112",
+        "retrained_kaggle_only": "PG011N112"
+      },
+      {
+        "plate": "Cars213_gt_0",
+        "text": "DID2",
+        "status": "readable",
+        "partition": "selection",
+        "height": 34,
+        "active": "71",
+        "retrained_kaggle_only": "71"
+      },
+      {
+        "plate": "Cars217_gt_0",
+        "text": "AFR2011",
+        "status": "readable",
+        "partition": "selection",
+        "height": 35,
+        "active": "AEH2011",
+        "retrained_kaggle_only": "AEH2011"
+      },
+      {
+        "plate": "Cars220_gt_0",
+        "text": "PG55585",
+        "status": "readable",
+        "partition": "selection",
+        "height": 14,
+        "active": "119055565",
+        "retrained_kaggle_only": "T19055565"
+      },
+      {
+        "plate": "Cars22_gt_0",
+        "text": "YAMRAJ",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 12,
+        "active": "MB0D8D",
+        "retrained_kaggle_only": "YBOD3D"
+      },
+      {
+        "plate": "Cars239_gt_0",
+        "text": "15LK10898",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 30,
+        "active": "15LK10898",
+        "retrained_kaggle_only": "15LK10898"
+      },
+      {
+        "plate": "Cars23_gt_0",
+        "text": "9214",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 39,
+        "active": "9Y01E1",
+        "retrained_kaggle_only": "9Y01E1"
+      },
+      {
+        "plate": "Cars250_gt_0",
+        "text": "PGMN112",
+        "status": "readable",
+        "partition": "selection",
+        "height": 37,
+        "active": "PG011N112",
+        "retrained_kaggle_only": "PG011N112"
+      },
+      {
+        "plate": "Cars251_gt_0",
+        "text": "H982FKL",
+        "status": "readable",
+        "partition": "selection",
+        "height": 19,
+        "active": "H18B2F11L",
+        "retrained_kaggle_only": "H18B2F11L"
+      },
+      {
+        "plate": "Cars261_gt_0",
+        "text": "TS08ER1643",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 80,
+        "active": "1508ER164B",
+        "retrained_kaggle_only": "1S08ER164B"
+      },
+      {
+        "plate": "Cars264_gt_0",
+        "text": "FAMU2010",
+        "status": "readable",
+        "partition": "selection",
+        "height": 37,
+        "active": "7A4072727",
+        "retrained_kaggle_only": "7A4M72727"
+      },
+      {
+        "plate": "Cars287_gt_0",
+        "text": "DL7CN5617",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 33,
+        "active": "1DL7CN5617",
+        "retrained_kaggle_only": "1DL7CN5617"
+      },
+      {
+        "plate": "Cars29_gt_0",
+        "text": "9214",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 37,
+        "active": "9Y01E1",
+        "retrained_kaggle_only": "9Y01E1"
+      },
+      {
+        "plate": "Cars304_gt_0",
+        "text": "HNYCHIL3",
+        "status": "readable",
+        "partition": "selection",
+        "height": 42,
+        "active": "H1V01113",
+        "retrained_kaggle_only": "H1Y0HTL3"
+      },
+      {
+        "plate": "Cars309_gt_0",
+        "text": "EAB0001",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 85,
+        "active": "11B0111",
+        "retrained_kaggle_only": "NKB0111"
+      },
+      {
+        "plate": "Cars327_gt_0",
+        "text": "PGMN112",
+        "status": "readable",
+        "partition": "selection",
+        "height": 29,
+        "active": "PG011N112",
+        "retrained_kaggle_only": "PG011N112"
+      },
+      {
+        "plate": "Cars329_gt_0",
+        "text": "16M",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 34,
+        "active": "16M",
+        "retrained_kaggle_only": "16W"
+      },
+      {
+        "plate": "Cars339_gt_0",
+        "text": "007PLATECOM",
+        "status": "readable",
+        "partition": "selection",
+        "height": 34,
+        "active": "DMA1E0D1",
+        "retrained_kaggle_only": "DMATECO1"
+      },
+      {
+        "plate": "Cars340_gt_0",
+        "text": "VX54FVL",
+        "status": "readable",
+        "partition": "selection",
+        "height": 17,
+        "active": "VX54FVL",
+        "retrained_kaggle_only": "VX54FYL"
+      },
+      {
+        "plate": "Cars348_gt_0",
+        "text": "EAB0001",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 83,
+        "active": "11B0111",
+        "retrained_kaggle_only": "NKB0111"
+      },
+      {
+        "plate": "Cars34_gt_0",
+        "text": "DL7CN5617",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 25,
+        "active": "1DL7CN5617",
+        "retrained_kaggle_only": "1DL7CN5617"
+      },
+      {
+        "plate": "Cars366_gt_0",
+        "text": "MH20BQ20",
+        "status": "readable",
+        "partition": "selection",
+        "height": 48,
+        "active": "B3",
+        "retrained_kaggle_only": "B3"
+      },
+      {
+        "plate": "Cars369_gt_0",
+        "text": "15LK10898",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 27,
+        "active": "15LK10898",
+        "retrained_kaggle_only": "15LK10898"
+      },
+      {
+        "plate": "Cars37_gt_0",
+        "text": "FAST",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 49,
+        "active": "21PAST",
+        "retrained_kaggle_only": "2MPAST"
+      },
+      {
+        "plate": "Cars382_gt_0",
+        "text": "CRAIG",
+        "status": "readable",
+        "partition": "selection",
+        "height": 34,
+        "active": "E1RA18",
+        "retrained_kaggle_only": "E1RA1D"
+      },
+      {
+        "plate": "Cars392_gt_0",
+        "text": "DZVG49",
+        "status": "readable",
+        "partition": "selection",
+        "height": 59,
+        "active": "17V664B",
+        "retrained_kaggle_only": "O7Y6G49"
+      },
+      {
+        "plate": "Cars397_gt_0",
+        "text": "9214",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 43,
+        "active": "9Y01E1",
+        "retrained_kaggle_only": "9Y01E1"
+      },
+      {
+        "plate": "Cars407_gt_0",
+        "text": "PETES",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 19,
+        "active": "1PB1811",
+        "retrained_kaggle_only": "1PB1B11"
+      },
+      {
+        "plate": "Cars426_gt_0",
+        "text": "CRAIG",
+        "status": "readable",
+        "partition": "selection",
+        "height": 32,
+        "active": "E1RA18",
+        "retrained_kaggle_only": "E1RA1D"
+      },
+      {
+        "plate": "Cars43_gt_0",
+        "text": "MH20BQ20",
+        "status": "readable",
+        "partition": "selection",
+        "height": 50,
+        "active": "B3",
+        "retrained_kaggle_only": "B3"
+      },
+      {
+        "plate": "Cars45_gt_0",
+        "text": "IMGROOT",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 72,
+        "active": "",
+        "retrained_kaggle_only": ""
+      },
+      {
+        "plate": "Cars55_gt_0",
+        "text": "9214",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 37,
+        "active": "9Y01E1",
+        "retrained_kaggle_only": "9Y01E1"
+      },
+      {
+        "plate": "Cars66_gt_0",
+        "text": "9214",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 32,
+        "active": "9Y01E1",
+        "retrained_kaggle_only": "9Y01E1"
+      },
+      {
+        "plate": "Cars67_gt_0",
+        "text": "MH14BN7077",
+        "status": "readable",
+        "partition": "selection",
+        "height": 25,
+        "active": "1NM32CDEP6",
+        "retrained_kaggle_only": "1MM34CDEP6"
+      },
+      {
+        "plate": "Cars72_gt_0",
+        "text": "DL7CN5617",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 26,
+        "active": "1DL7CN5617",
+        "retrained_kaggle_only": "1DL7CN5617"
+      },
+      {
+        "plate": "Cars77_gt_0",
+        "text": "HR26CU6799",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 27,
+        "active": "HR26C06739",
+        "retrained_kaggle_only": "HR26CU6799"
+      },
+      {
+        "plate": "Cars81_gt_0",
+        "text": "ROY9",
+        "status": "readable",
+        "partition": "confirmation",
+        "height": 25,
+        "active": "11MV81",
+        "retrained_kaggle_only": "11MY81"
+      },
+      {
+        "plate": "Cars96_gt_0",
+        "text": "PGMN112",
+        "status": "readable",
+        "partition": "selection",
+        "height": 34,
+        "active": "PG011N112",
+        "retrained_kaggle_only": "PG011N112"
+      }
+    ]
+  },
+  "active_model_sha256": "9b96103573f5d1c0664059e90e67117a7c905186919aaa4bd3cb4c1f56abf7c8",
+  "new_dataset_training": null,
+  "combined_training": null,
+  "activated": false
+}

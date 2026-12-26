@@ -1,0 +1,72 @@
+{
+  "detection_test_e2e": {
+    "before": {
+      "conf_threshold": 0.25,
+      "precision": 0.8026,
+      "recall": 0.8356,
+      "f1_score": 0.8188,
+      "TP": 61,
+      "FP": 15,
+      "FN": 12
+    },
+    "after": {
+      "conf_threshold": 0.28,
+      "precision": 0.8451,
+      "recall": 0.8219,
+      "f1_score": 0.8333,
+      "TP": 60,
+      "FP": 11,
+      "FN": 13
+    }
+  },
+  "knn_validation": {
+    "before": {
+      "accuracy": 0.8807,
+      "f1_macro": 0.793,
+      "f1_weighted": 0.8795
+    },
+    "after": {
+      "accuracy": 0.9205,
+      "f1_macro": 0.7841,
+      "f1_weighted": 0.9277
+    }
+  },
+  "knn_test": {
+    "before": {
+      "accuracy": 0.7702,
+      "precision_macro": 0.7043,
+      "recall_macro": 0.627,
+      "f1_macro": 0.6313,
+      "f1_weighted": 0.7741,
+      "total_errors": 54
+    },
+    "after": {
+      "accuracy": 0.7702,
+      "precision_macro": 0.7032,
+      "recall_macro": 0.6879,
+      "f1_macro": 0.6652,
+      "f1_weighted": 0.7768,
+      "total_errors": 54
+    }
+  },
+  "pipeline_test_batch": {
+    "before": {
+      "num_images": 12,
+      "plates_detected": 13,
+      "plates_recognized": 12,
+      "mean_total_ms": 88.27,
+      "Cars248_text": "1H121E1433",
+      "Cars130_text": "HR28BR9044",
+      "Cars275_status": "segmentation_failed"
+    },
+    "after": {
+      "num_images": 12,
+      "plates_detected": 12,
+      "plates_recognized": 12,
+      "mean_total_ms": 85.5,
+      "Cars248_text": "1H121E1433",
+      "Cars130_text": "H826BR90441",
+      "Cars275_status": "success"
+    }
+  }
+}

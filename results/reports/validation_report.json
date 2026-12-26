@@ -1,0 +1,70 @@
+{
+  "status": "PASSED",
+  "data_yaml_path": "data\\yolo\\data.yaml",
+  "data_yaml_content": {
+    "path": "data/yolo",
+    "train": "images/train",
+    "val": "images/val",
+    "test": "images/test",
+    "nc": 1,
+    "names": {
+      "0": "licence"
+    }
+  },
+  "total_images_prepared": 433,
+  "split_percentages": {
+    "train": 69.98,
+    "val": 15.01,
+    "test": 15.01
+  },
+  "splits": {
+    "train": {
+      "images_count": 303,
+      "labels_count": 303,
+      "total_boxes": 331,
+      "missing_labels": [],
+      "missing_images": [],
+      "bad_image_dimensions": 0,
+      "bad_labels": 0,
+      "max_roundtrip_pixel_error": 0.000226
+    },
+    "val": {
+      "images_count": 65,
+      "labels_count": 65,
+      "total_boxes": 67,
+      "missing_labels": [],
+      "missing_images": [],
+      "bad_image_dimensions": 0,
+      "bad_labels": 0,
+      "max_roundtrip_pixel_error": 0.000216
+    },
+    "test": {
+      "images_count": 65,
+      "labels_count": 65,
+      "total_boxes": 73,
+      "missing_labels": [],
+      "missing_images": [],
+      "bad_image_dimensions": 0,
+      "bad_labels": 0,
+      "max_roundtrip_pixel_error": 0.000215
+    }
+  },
+  "leakage_check": {
+    "train_vs_val": {
+      "stem_overlap": 0,
+      "md5_overlap": 0,
+      "dhash_overlap": 0
+    },
+    "train_vs_test": {
+      "stem_overlap": 0,
+      "md5_overlap": 0,
+      "dhash_overlap": 0
+    },
+    "val_vs_test": {
+      "stem_overlap": 0,
+      "md5_overlap": 0,
+      "dhash_overlap": 0
+    }
+  },
+  "errors": []
+}

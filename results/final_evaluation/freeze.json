@@ -1,0 +1,154 @@
+{
+  "frozen_utc": "2026-12-19T15:15:40.136857+00:00",
+  "sha256": {
+    "models/best.pt": "fcd013e811933fe1082e3a5441ab06d8307e71b58a1c0436173e133dc82c588f",
+    "models/knn_character_classifier.joblib": "9b96103573f5d1c0664059e90e67117a7c905186919aaa4bd3cb4c1f56abf7c8",
+    "configs/config.yaml": "413594c30372330f0147e9624b4c5d59a90539051f47ddfb7bccf3fd4c2ac3d0",
+    "data/yolo/data.yaml": "6af052ed3f7552281acd54ddc4acfeb6482fcc84584e44945c9ab84abcee5035",
+    "data/processed/split_manifest.json": "4a021d86b9bbc3b21c3f227740eba1bf59be156e24cd01585420cab90525801e",
+    "models/easyocr/english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8",
+    "models/ocr/en_PP-OCRv5_mobile_rec_onnx/inference.onnx": "b5f833dfc5d0eb71da397b4efa06ebeee9b431b690a47d6af40d77d8eabc557f",
+    "models/ocr/en_PP-OCRv5_mobile_rec_onnx/inference.yml": "27e91d0582f40168aa218303c76e184bc78fa7a5d105aad0cfbad8458b441067",
+    "app/analysis.py": "c55077a5068cd2a7faf63d66904ba3359997b208f807fc7b9cadf784581e04ff",
+    "app/app.py": "6dc9d6d02964b0ea1cd0e58833cb3d37e5e31c133427017f49f079362ee2436f",
+    "app/presentation.py": "3b4c4f5dba2657e531f1619ab32da1855900bcf49456ca2e731cadb9db8cb44f",
+    "app/style.css": "b6d3adf49b3332bc7523caf458a96a0d1f38f80c7976173ca99380c7cf70f859",
+    ".streamlit/config.toml": "907efe623fa7e830baef0dd86a40d810706612eef0084dc794c6f0cd45565c81",
+    "src/detection/detector.py": "34b7b8d45feb10f31db502265f1643a329b66002738ae93947fcc7656ae76e0e",
+    "src/detection/plate_extractor.py": "9f0ff0b4c8114ec2c9a73d4b6f802903ba3b8695ce99b1ce61947ac55408e53b",
+    "src/preprocessing/image_preprocessing.py": "7d236e3b58d7e0f07a94de6b13628a2554a11341e0e825a30313ae978d520439",
+    "src/recognition/plate_ocr.py": "b07c18ef91abce97696fc4be4e7323851dd1527c5ef318aa5d9cc2f15c0c13e2",
+    "src/recognition/pipeline.py": "6e3f6b39d256fa8df16efdaf2df89599e072b4f5ddc161a6e5580b8d4013128b",
+    "src/recognition/glyph_postprocess.py": "69f09f504269754a49b86eb3f40717bfd1582530b8a8a57cface9490e0f2ec58",
+    "src/recognition/hog_features.py": "cdeb3e9ed89c2c3490ee5daadc285dcdfbc3e322dcddf944cc76632b5fcd08fd",
+    "src/segmentation/char_segmenter.py": "9d091d1986e751d92a4cb123d17135f9e91ebd9721b9d46c06da26b2bca258d3",
+    "src/segmentation/plate_artifacts.py": "e1ee3c31a80f788fe2822d103fdf7238f2d13a046b41b0b832a895a1bb8c615c",
+    "src/segmentation/layout_segmenter.py": "2d8024bf07ee4321c58d23c38936f657214d1f8472475254c6ef186a7c3c896d"
+  },
+  "versions": {
+    "ultralytics": "8.4.235",
+    "torch": "2.13.0",
+    "onnxruntime": "1.28.0",
+    "easyocr": "1.7.2",
+    "opencv-python": "5.0.0.93",
+    "scikit-learn": "1.8.0",
+    "scikit-image": "0.26.0",
+    "numpy": "2.4.0",
+    "streamlit": "1.66.1"
+  },
+  "python": "3.11.1",
+  "device": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+  },
+  "yolo": {
+    "model_variant": "yolov8n.pt",
+    "imgsz": 320,
+    "device": "cpu",
+    "cpu_threads": 4,
+    "conf_threshold": 0.28,
+    "iou_threshold": 0.45
+  },
+  "extraction": {
+    "predicted_dir": "data/plates/predicted",
+    "ground_truth_dir": "data/plates/ground_truth",
+    "padding_px": 0,
+    "min_crop_size": 4
+  },
+  "ocr": {
+    "paddleocr": "en_PP-OCRv5_mobile_rec_onnx (PaddlePaddle 3fafbc3)",
+    "easyocr": "english_g2 (recognition only, greedy)",
+    "primary_view": "native",
+    "views": [
+      "native",
+      "opencv"
+    ],
+    "thresholds": {
+      "paddleocr": 0.9,
+      "easyocr": 1.01
+    },
+    "yolo_gate": 0.4,
+    "length_range": [
+      3,
+      12
+    ],
+    "agreement_required": true,
+    "paddle_onnx_threads": 2
+  },
+  "knn": {
+    "parameters": {
+      "n_neighbors": 3,
+      "metric": "manhattan",
+      "weights": "distance",
+      "use_scaler": true
+    },
+    "hog": {
+      "image_size": [
+        32,
+        32
+      ],
+      "orientations": 9,
+      "pixels_per_cell": [
+        8,
+        8
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys",
+      "transform_sqrt": true,
+      "augment_train": true,
+      "min_train_samples_per_class": 8,
+      "features_output_npz": "data/characters/hog_features.npz"
+    },
+    "classes": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "P",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y"
+    ],
+    "segmentation_override": {
+      "filter_plate_artifacts": true
+    }
+  },
+  "test_protocol": {
+    "partition": "Kaggle test, original full-resolution images and existing manual transcriptions",
+    "detection": "class licence, descending confidence, unique best IoU match",
+    "iou_match": 0.5,
+    "ap": "Ultralytics standard score sweep on prepared test partition, separate from production threshold",
+    "ocr_denominator": "readable plates including unmatched detections as empty strings",
+    "acceptance_denominator": "all readable plates for coverage, accepted readable plates for precision",
+    "timing": "warmed on validation only, shared detector, per-image CPU contributions by mode, no disk I/O",
+    "training_or_tuning": false
+  }
+}

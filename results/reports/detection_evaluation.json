@@ -1,0 +1,61 @@
+{
+  "weights_path": "models/best.pt",
+  "imgsz": 320,
+  "device": "cpu",
+  "ultralytics_eval": {
+    "val": {
+      "precision": 0.8939,
+      "recall": 0.8799,
+      "f1_score": 0.8868,
+      "mAP50": 0.9287,
+      "mAP50_95": 0.5231,
+      "ultralytics_speed_ms_per_img": {
+        "preprocess": 0.56,
+        "inference": 44.08,
+        "loss": 0.0,
+        "postprocess": 1.62
+      }
+    },
+    "test": {
+      "precision": 0.9399,
+      "recall": 0.7534,
+      "f1_score": 0.8364,
+      "mAP50": 0.8615,
+      "mAP50_95": 0.4882,
+      "ultralytics_speed_ms_per_img": {
+        "preprocess": 0.34,
+        "inference": 30.72,
+        "loss": 0.0,
+        "postprocess": 0.64
+      }
+    }
+  },
+  "end_to_end_test_eval": {
+    "split": "test",
+    "num_images": 65,
+    "conf_threshold": 0.28,
+    "iou_match_threshold": 0.5,
+    "total_ground_truth_plates": 73,
+    "total_predicted_plates": 71,
+    "confusion_counts": {
+      "TP": 60,
+      "FP": 11,
+      "FN": 13
+    },
+    "precision": 0.8451,
+    "recall": 0.8219,
+    "f1_score": 0.8333,
+    "inference_latency_ms": {
+      "mean": 47.32,
+      "median": 45.31,
+      "p95": 56.09,
+      "min": 41.58,
+      "max": 100.39
+    },
+    "fps_cpu": 21.13
+  },
+  "figures": {
+    "learning_curves": "results\\figures\\yolov8_learning_curves.png",
+    "confusion_matrix": "results\\figures\\yolov8_confusion_matrix.png"
+  }
+}

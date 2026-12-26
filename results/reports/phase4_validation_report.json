@@ -1,0 +1,39 @@
+{
+  "status": "PASSED",
+  "npz_path": "data/characters/hog_features.npz",
+  "feature_dimension": 324,
+  "num_classes": 33,
+  "splits": {
+    "train": {
+      "X_shape": [
+        1072,
+        324
+      ],
+      "y_shape": [
+        1072
+      ],
+      "dtype": "float32"
+    },
+    "val": {
+      "X_shape": [
+        176,
+        324
+      ],
+      "y_shape": [
+        176
+      ],
+      "dtype": "float32"
+    },
+    "test": {
+      "X_shape": [
+        235,
+        324
+      ],
+      "y_shape": [
+        235
+      ],
+      "dtype": "float32"
+    }
+  },
+  "errors": []
+}

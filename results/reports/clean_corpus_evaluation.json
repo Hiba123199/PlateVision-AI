@@ -1,0 +1,814 @@
+{
+  "audited_roboflow": 9382,
+  "roboflow_geometry": {
+    "truncated_at_edge": 842,
+    "fused_or_foreign": 3750,
+    "kept": 3071,
+    "recovered": 785,
+    "ambiguous_components": 529,
+    "partial_or_unreadable": 200,
+    "low_contrast": 204,
+    "no_isolated_component": 1
+  },
+  "roboflow_after_all_checks": {
+    "truncated_at_edge": 842,
+    "fused_or_foreign": 3750,
+    "kept": 3063,
+    "recovered": 780,
+    "ambiguous_components": 529,
+    "strong_label_disagreement": 13,
+    "partial_or_unreadable": 200,
+    "low_contrast": 204,
+    "no_isolated_component": 1
+  },
+  "initial_kaggle_crops": 1179,
+  "kaggle_eligible": 1175,
+  "kaggle_geometry_rejections": {
+    "validation_identity_quarantine": 1
+  },
+  "cross_label_quarantine": {
+    "Kaggle/strong_label_disagreement": 8,
+    "Roboflow/strong_label_disagreement": 13
+  },
+  "balanced_counts": {
+    "0": {
+      "Kaggle": 54,
+      "Roboflow": 18
+    },
+    "1": {
+      "Kaggle": 54,
+      "Roboflow": 18
+    },
+    "2": {
+      "Kaggle": 54,
+      "Roboflow": 18
+    },
+    "3": {
+      "Kaggle": 50,
+      "Roboflow": 22
+    },
+    "4": {
+      "Kaggle": 45,
+      "Roboflow": 27
+    },
+    "5": {
+      "Kaggle": 54,
+      "Roboflow": 18
+    },
+    "6": {
+      "Kaggle": 54,
+      "Roboflow": 18
+    },
+    "7": {
+      "Kaggle": 33,
+      "Roboflow": 39
+    },
+    "8": {
+      "Kaggle": 42,
+      "Roboflow": 30
+    },
+    "9": {
+      "Kaggle": 20,
+      "Roboflow": 52
+    },
+    "A": {
+      "Kaggle": 39,
+      "Roboflow": 33
+    },
+    "B": {
+      "Kaggle": 44,
+      "Roboflow": 28
+    },
+    "C": {
+      "Kaggle": 27,
+      "Roboflow": 45
+    },
+    "D": {
+      "Kaggle": 40,
+      "Roboflow": 32
+    },
+    "E": {
+      "Kaggle": 32,
+      "Roboflow": 40
+    },
+    "F": {
+      "Kaggle": 11,
+      "Roboflow": 61
+    },
+    "G": {
+      "Kaggle": 11,
+      "Roboflow": 61
+    },
+    "H": {
+      "Kaggle": 34,
+      "Roboflow": 38
+    },
+    "I": {
+      "Kaggle": 12,
+      "Roboflow": 31
+    },
+    "J": {
+      "Kaggle": 13,
+      "Roboflow": 51
+    },
+    "K": {
+      "Kaggle": 19,
+      "Roboflow": 53
+    },
+    "L": {
+      "Kaggle": 22,
+      "Roboflow": 50
+    },
+    "M": {
+      "Kaggle": 33,
+      "Roboflow": 39
+    },
+    "N": {
+      "Kaggle": 23,
+      "Roboflow": 49
+    },
+    "O": {
+      "Kaggle": 24,
+      "Roboflow": 48
+    },
+    "P": {
+      "Kaggle": 19,
+      "Roboflow": 53
+    },
+    "Q": {
+      "Kaggle": 2,
+      "Roboflow": 33
+    },
+    "R": {
+      "Kaggle": 37,
+      "Roboflow": 35
+    },
+    "S": {
+      "Kaggle": 13,
+      "Roboflow": 59
+    },
+    "T": {
+      "Kaggle": 20,
+      "Roboflow": 52
+    },
+    "U": {
+      "Kaggle": 9,
+      "Roboflow": 41
+    },
+    "V": {
+      "Kaggle": 16,
+      "Roboflow": 56
+    },
+    "W": {
+      "Kaggle": 10,
+      "Roboflow": 21
+    },
+    "X": {
+      "Kaggle": 13,
+      "Roboflow": 42
+    },
+    "Y": {
+      "Kaggle": 16,
+      "Roboflow": 31
+    },
+    "Z": {
+      "Kaggle": 10,
+      "Roboflow": 62
+    }
+  },
+  "training_count": 2413,
+  "training_model_parameters": {
+    "n_neighbors": 3,
+    "metric": "manhattan",
+    "weights": "distance",
+    "use_scaler": true
+  },
+  "classification": {
+    "historical_manual": {
+      "active": {
+        "accuracy": 0.6071428571428571,
+        "n": 140,
+        "correct": 85,
+        "macro_f1": 0.5370833224900211,
+        "confusions": {
+          "0→6": 2,
+          "T→1": 2,
+          "D→5": 2,
+          "I→7": 2,
+          "M→7": 2,
+          "O→7": 2,
+          "H→2": 1,
+          "Q→6": 1,
+          "A→E": 1,
+          "P→F": 1,
+          "2→E": 1,
+          "9→5": 1,
+          "B→E": 1,
+          "P→E": 1,
+          "5→E": 1,
+          "8→B": 1,
+          "C→6": 1,
+          "7→2": 1,
+          "7→1": 1,
+          "P→1": 1
+        }
+      },
+      "clean": {
+        "accuracy": 0.6142857142857143,
+        "n": 140,
+        "correct": 86,
+        "macro_f1": 0.5934627216712778,
+        "confusions": {
+          "2→E": 2,
+          "8→B": 2,
+          "0→O": 2,
+          "U→D": 2,
+          "0→7": 2,
+          "O→D": 2,
+          "M→L": 1,
+          "H→B": 1,
+          "0→6": 1,
+          "B→L": 1,
+          "Q→6": 1,
+          "2→L": 1,
+          "0→B": 1,
+          "A→E": 1,
+          "P→F": 1,
+          "9→5": 1,
+          "B→E": 1,
+          "P→E": 1,
+          "5→E": 1,
+          "5→F": 1
+        }
+      }
+    },
+    "historical_character_split": {
+      "active": {
+        "accuracy": 0.9204545454545454,
+        "n": 176,
+        "correct": 162,
+        "macro_f1": 0.8781429097644508,
+        "confusions": {
+          "0→B": 2,
+          "F→E": 2,
+          "0→7": 1,
+          "1→D": 1,
+          "1→2": 1,
+          "3→5": 1,
+          "6→G": 1,
+          "B→8": 1,
+          "E→1": 1,
+          "F→T": 1,
+          "N→M": 1,
+          "V→0": 1
+        }
+      },
+      "clean": {
+        "accuracy": 0.8181818181818182,
+        "n": 176,
+        "correct": 144,
+        "macro_f1": 0.8066609950788449,
+        "confusions": {
+          "1→I": 5,
+          "6→G": 4,
+          "1→D": 3,
+          "0→B": 2,
+          "1→U": 2,
+          "2→Z": 2,
+          "0→O": 1,
+          "1→Y": 1,
+          "1→O": 1,
+          "1→H": 1,
+          "1→7": 1,
+          "3→5": 1,
+          "5→S": 1,
+          "9→0": 1,
+          "B→8": 1,
+          "E→M": 1,
+          "H→M": 1,
+          "N→M": 1,
+          "V→Y": 1,
+          "V→0": 1
+        }
+      }
+    }
+  },
+  "previous_diagnostic_manual": {
+    "active": {
+      "accuracy": 0.8,
+      "n": 15,
+      "correct": 12,
+      "macro_f1": 0.7857142857142858,
+      "confusions": {
+        "Z→2": 1,
+        "0→D": 1,
+        "5→3": 1
+      }
+    },
+    "clean": {
+      "accuracy": 0.8,
+      "n": 15,
+      "correct": 12,
+      "macro_f1": 0.7466666666666667,
+      "confusions": {
+        "4→8": 1,
+        "8→6": 1,
+        "5→3": 1
+      }
+    }
+  },
+  "historical_end_to_end": {
+    "active": {
+      "plates": 41,
+      "registrations": 21,
+      "exact": 6,
+      "cer": 0.5445205479452054,
+      "group_exact": 0.19047619047619047,
+      "group_cer": 0.5628461485604344,
+      "over": 20,
+      "under": 10,
+      "correct_length": 11,
+      "registrations_any_exact": 4,
+      "registrations_all_exact": 4
+    },
+    "clean": {
+      "plates": 41,
+      "registrations": 21,
+      "exact": 5,
+      "cer": 0.5171232876712328,
+      "group_exact": 0.14285714285714285,
+      "group_cer": 0.5166580773723631,
+      "over": 20,
+      "under": 10,
+      "correct_length": 11,
+      "registrations_any_exact": 3,
+      "registrations_all_exact": 3
+    }
+  },
+  "mean_group_cer_delta_ci95": [
+    -0.12965488215488216,
+    0.025793650793650792
+  ],
+  "previous_diagnostic_geometry": {
+    "reference": 15,
+    "segments": 21,
+    "matches": 11,
+    "iou_sum": 7.167344,
+    "exact_layout": 0,
+    "split_glyphs": 0,
+    "merged_segments": 0,
+    "missing_glyphs": 0,
+    "parasites": 6,
+    "order_inversions": 0,
+    "plates": 2,
+    "precision": 0.5238095238095238,
+    "recall": 0.7333333333333333,
+    "f1": 0.6111111111111112,
+    "mean_matched_iou": 0.6515767272727273
+  },
+  "per_image": [
+    {
+      "plate": "Cars107_gt_0",
+      "text": "MH20BQ20",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "B3",
+        "clean": "B3"
+      }
+    },
+    {
+      "plate": "Cars114_gt_0",
+      "text": "AP29BP585",
+      "scope": "historical",
+      "has_segmentation": false,
+      "predictions": {
+        "active": "",
+        "clean": ""
+      }
+    },
+    {
+      "plate": "Cars131_gt_0",
+      "text": "AP29BP585",
+      "scope": "historical",
+      "has_segmentation": false,
+      "predictions": {
+        "active": "",
+        "clean": ""
+      }
+    },
+    {
+      "plate": "Cars153_gt_0",
+      "text": "MH20BQ20",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "B3",
+        "clean": "B3"
+      }
+    },
+    {
+      "plate": "Cars159_gt_0",
+      "text": "DL7CN5617",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "1DL7CN5617",
+        "clean": "1DL7CN56H7"
+      }
+    },
+    {
+      "plate": "Cars160_gt_0",
+      "text": "007PLATECOM",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "DMA1E0D1",
+        "clean": "DMATECOI"
+      }
+    },
+    {
+      "plate": "Cars165_gt_0",
+      "text": "TN21AU1153",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "1NNBNAW1N53",
+        "clean": "1NNBNAU1N58"
+      }
+    },
+    {
+      "plate": "Cars167_gt_0",
+      "text": "15LK10898",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "15LK10898",
+        "clean": "15LK10898"
+      }
+    },
+    {
+      "plate": "Cars192_gt_0",
+      "text": "E4GLE",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "E4GLE",
+        "clean": "E4GLE"
+      }
+    },
+    {
+      "plate": "Cars19_gt_0",
+      "text": "AFR2011",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "AEH2011",
+        "clean": "AEH2011"
+      }
+    },
+    {
+      "plate": "Cars1_gt_0",
+      "text": "PGMN112",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "PG011N112",
+        "clean": "PG011N112"
+      }
+    },
+    {
+      "plate": "Cars213_gt_0",
+      "text": "DID2",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "71",
+        "clean": "71"
+      }
+    },
+    {
+      "plate": "Cars217_gt_0",
+      "text": "AFR2011",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "AEH2011",
+        "clean": "AEH2011"
+      }
+    },
+    {
+      "plate": "Cars239_gt_0",
+      "text": "15LK10898",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "15LK10898",
+        "clean": "15LK10898"
+      }
+    },
+    {
+      "plate": "Cars23_gt_0",
+      "text": "9214",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "9Y01E1",
+        "clean": "9P01E1"
+      }
+    },
+    {
+      "plate": "Cars250_gt_0",
+      "text": "PGMN112",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "PG011N112",
+        "clean": "PG011N112"
+      }
+    },
+    {
+      "plate": "Cars251_gt_0",
+      "text": "H982FKL",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "H18B2F11L",
+        "clean": "H18B2FDOL"
+      }
+    },
+    {
+      "plate": "Cars261_gt_0",
+      "text": "TS08ER1643",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "1508ER164B",
+        "clean": "YS08ER164B"
+      }
+    },
+    {
+      "plate": "Cars264_gt_0",
+      "text": "FAMU2010",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "7A4072727",
+        "clean": "7A4M72777"
+      }
+    },
+    {
+      "plate": "Cars287_gt_0",
+      "text": "DL7CN5617",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "1DL7CN5617",
+        "clean": "1DL7CN56H7"
+      }
+    },
+    {
+      "plate": "Cars29_gt_0",
+      "text": "9214",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "9Y01E1",
+        "clean": "9P01E1"
+      }
+    },
+    {
+      "plate": "Cars309_gt_0",
+      "text": "EAB0001",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "11B0111",
+        "clean": "NKB01D1"
+      }
+    },
+    {
+      "plate": "Cars327_gt_0",
+      "text": "PGMN112",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "PG011N112",
+        "clean": "PG011N112"
+      }
+    },
+    {
+      "plate": "Cars329_gt_0",
+      "text": "16M",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "16M",
+        "clean": "16W"
+      }
+    },
+    {
+      "plate": "Cars339_gt_0",
+      "text": "007PLATECOM",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "DMA1E0D1",
+        "clean": "DMATECOI"
+      }
+    },
+    {
+      "plate": "Cars340_gt_0",
+      "text": "VX54FVL",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "VX54FVL",
+        "clean": "VX54FVL"
+      }
+    },
+    {
+      "plate": "Cars348_gt_0",
+      "text": "EAB0001",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "11B0111",
+        "clean": "NKB01D1"
+      }
+    },
+    {
+      "plate": "Cars34_gt_0",
+      "text": "DL7CN5617",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "1DL7CN5617",
+        "clean": "1DL7CN56H7"
+      }
+    },
+    {
+      "plate": "Cars366_gt_0",
+      "text": "MH20BQ20",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "B3",
+        "clean": "B3"
+      }
+    },
+    {
+      "plate": "Cars369_gt_0",
+      "text": "15LK10898",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "15LK10898",
+        "clean": "15LK10898"
+      }
+    },
+    {
+      "plate": "Cars37_gt_0",
+      "text": "FAST",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "21PAST",
+        "clean": "2TFAST"
+      }
+    },
+    {
+      "plate": "Cars382_gt_0",
+      "text": "CRAIG",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "E1RA18",
+        "clean": "EIRA1D"
+      }
+    },
+    {
+      "plate": "Cars392_gt_0",
+      "text": "DZVG49",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "17V664B",
+        "clean": "DZVBG49"
+      }
+    },
+    {
+      "plate": "Cars397_gt_0",
+      "text": "9214",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "9Y01E1",
+        "clean": "9P01E1"
+      }
+    },
+    {
+      "plate": "Cars426_gt_0",
+      "text": "CRAIG",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "E1RA18",
+        "clean": "EIRA1D"
+      }
+    },
+    {
+      "plate": "Cars43_gt_0",
+      "text": "MH20BQ20",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "B3",
+        "clean": "B3"
+      }
+    },
+    {
+      "plate": "Cars45_gt_0",
+      "text": "IMGROOT",
+      "scope": "historical",
+      "has_segmentation": false,
+      "predictions": {
+        "active": "",
+        "clean": ""
+      }
+    },
+    {
+      "plate": "Cars55_gt_0",
+      "text": "9214",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "9Y01E1",
+        "clean": "9P01E1"
+      }
+    },
+    {
+      "plate": "Cars66_gt_0",
+      "text": "9214",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "9Y01E1",
+        "clean": "9P01E1"
+      }
+    },
+    {
+      "plate": "Cars72_gt_0",
+      "text": "DL7CN5617",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "1DL7CN5617",
+        "clean": "1DL7CN56H7"
+      }
+    },
+    {
+      "plate": "Cars96_gt_0",
+      "text": "PGMN112",
+      "scope": "historical",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "PG011N112",
+        "clean": "PG011N112"
+      }
+    },
+    {
+      "plate": "Cars185_gt_0",
+      "text": "ZB064MF9000",
+      "scope": "paired_registrations",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "52DV6441BMF90001",
+        "clean": "52D06441BMF9000D"
+      }
+    },
+    {
+      "plate": "Cars295_gt_1",
+      "text": "8544",
+      "scope": "main_digits_only",
+      "has_segmentation": true,
+      "predictions": {
+        "active": "V8544",
+        "clean": "Y8544"
+      }
+    }
+  ],
+  "excluded_previous_nine": [
+    "7VIG263",
+    "983",
+    "HNYCHIL3",
+    "HR26CU6799",
+    "MH14BN7077",
+    "PETES",
+    "PG55585",
+    "ROY9",
+    "YAMRAJ"
+  ],
+  "active_sha256": "9b96103573f5d1c0664059e90e67117a7c905186919aaa4bd3cb4c1f56abf7c8",
+  "activated": false
+}
